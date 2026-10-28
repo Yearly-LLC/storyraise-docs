@@ -19,7 +19,7 @@ Analytics has two tabs:
 - **The Numbers** — every metric, chart, and list, for when you want the detail. That's what the rest of this page covers.
 - **The Story** — a plain-English summary of your report's performance: what stood out, people worth a follow-up, and ideas for next time. Download it as a PDF to read aloud in a staff meeting or share with your board.
 
-Reports with a reader feedback card also get a **Reader Feedback** tab — see [Analytics overview](analytics-overview.md).
+Reports with [likes and comments](likes-and-comments.md) turned on also get a **Reader Feedback** tab.
 
 ## Highlights
 

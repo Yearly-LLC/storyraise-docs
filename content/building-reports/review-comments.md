@@ -2,15 +2,17 @@
 title: Review comments
 section: Building Reports
 status: draft
-keywords: comments, comment, review, feedback, approval, sign off, collaborate, collaboration, team, drawer, notes, proofing, markup
+keywords: comments, comment, review comments, team comments, review, feedback, approval, sign off, collaborate, collaboration, team, drawer, notes, proofing, markup
 last_reviewed: 2026-10-15
 ---
 
 # Review comments
 
-Comments let your team review a report inside the builder instead of in a separate email thread. Everyone reads the same draft, and the note sits on the section it's about.
+Review comments let your team discuss a report inside the builder instead of in a separate email thread. Everyone reads the same draft, and each comment sits on the section it's about.
 
-Comments are private to your team. They live in the builder only — readers never see them, and they don't travel to the published report.
+Review comments are for your team only. They stay in the builder, so readers never see them and they aren't part of the published report.
+
+> **Looking for comments from readers?** To let readers like your report and send your team a note, see [Likes and comments](../distribution-and-engagement/likes-and-comments.md).
 
 ## Opening the comments panel
 

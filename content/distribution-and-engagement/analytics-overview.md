@@ -43,7 +43,7 @@ For the deeper story on a single report, select **Analytics** in the sidebar and
 - **The Numbers** — where readers are, when they visit, what they click, how they move through your report, and where they stop. See [Understanding report metrics](understanding-report-metrics.md).
 - **The Story** — everything brought together in a plain-English summary you can download as a PDF, including key takeaways, people worth contacting, and recommended next steps. It's ready to read aloud in a staff meeting or hand to your board.
 
-If the report contains a reader feedback card, you'll also see a **Reader Feedback** tab with a **Download CSV** button.
+If the report has [likes and comments](likes-and-comments.md) turned on, you'll also see a **Reader Feedback** tab with a **Download CSV** button.
 
 ## How fresh the data is
 

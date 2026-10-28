@@ -164,7 +164,8 @@ const SECTIONS = [
     order: [
       'sharing-reports', 'pdf-export', 'embedding-in-wordpress', 'personalized-links',
       'proofing-personalized-reports', 'email-distribution',
-      'sms-distribution', 'analytics-overview', 'tracking-engagement', 'analytics-exclusion',
+      'sms-distribution', 'analytics-overview', 'tracking-engagement', 'likes-and-comments',
+      'analytics-exclusion',
       'understanding-report-metrics', 'acting-on-analytics', 'reporting-to-leadership',
       'analytics-for-older-reports', 'video-analytics',
     ],
