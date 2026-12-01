@@ -2,8 +2,8 @@
 title: Personalized links
 section: Sharing & Analytics
 status: draft
-keywords: qr, qr code, merge tags, for parameter, unique url, honor roll, major donor, stewardship, endowment report, gift acknowledgment, salutation, pledge, personalization
-last_reviewed: 2026-10-22
+keywords: qr, qr code, merge tags, for parameter, unique url, honor roll, major donor, stewardship, endowment report, gift acknowledgment, salutation, pledge, personalization, check before you send, leave them out, turn off links, salesforce, pardot, marketing cloud, show to
+last_reviewed: 2026-12-01
 ---
 
 # Personalized links
@@ -41,6 +41,8 @@ Any field on your constituent records can be a merge tag. Open a constituent fro
 
 If you send through Mailchimp, Constant Contact, Bloomerang, Raiser's Edge NXT, Salesforce, or another email platform, you only need **one** link. In the dashboard, open a published report's menu and choose **Send in an email**, then pick your **Email tool** (or choose **Other** and paste your tool's email merge tag). You can also click **Get personalized link** on the **Your report is live!** page that opens after you publish. Storyraise formats the link with that platform's own email merge field after `?for=`, so the platform fills in each recipient's address when it sends. Leave the merge field exactly as it is.
 
+**Sending through Salesforce?** In the builder's **Share** window, type *Salesforce* or *Pardot* as your platform. On the Precision plan, Storyraise gives you three links, each with **Copy link**: **Salesforce (Default)** for Salesforce email templates, **Salesforce (Pardot)** for Account Engagement, and **Salesforce (Marketing Cloud)** for Email Studio. Not sure which one? Use the one for the tool that actually sends the email, or ask your Salesforce admin.
+
 Each of these places also has a **Sending to my team, so their visits won't count** tickbox. Tick it only when the link is going to your own staff; leave it unticked for your constituents, or their visits won't be counted. See [Analytics exclusion](analytics-exclusion.md).
 
 ## Generating personalized links and QR codes at scale
@@ -56,10 +58,31 @@ Both work the same way:
 2. **Choose your report.** Select one of your published reports, or paste a link. The tool appends `?for=email` to it for each constituent.
 3. **Preview and download.** Review the per-constituent URLs, then download.
 
+### Check before you send
+
+When you generate report links, the **Check before you send** card shows what each recipient will see in the published report — for example, **444 of 458 people have data for this report.**
+
+- **N would get a report without their data**, such as an empty letter. Click **Leave them out** to drop them from the download.
+- **N are missing some of it**, so part of their report will be empty. Click **Leave them out too** to drop them as well.
+
+People you leave out are marked **Left out** and aren't in the CSV. Click **Put them back** to include them again. The check never stops you downloading; it's there so you look first. See [Proofing a personalized report](proofing-personalized-reports.md).
+
+### Turning off one person's link
+
+Need to stop one person's link working — say, someone who asked not to be contacted, or a link sent to the wrong address? On the **Generate Report Links** page, choose the report, then use the **Turn off links** card: search by name or type a full email address, and click **Turn off**.
+
+That person sees a short note instead of the report. Their record isn't changed, and other reports aren't affected. People you've turned off are listed under **Turned off for this report**; click **Turn on** to restore a link.
+
 You get:
 
 - From **Generate QR codes**, a **ZIP of QR codes** (**Download ZIP**) — one folder per constituent, each containing a print-ready SVG QR code that opens their personalized report.
 - From **Generate Report Links**, a **CSV of links** (**Download CSV**) — the columns you choose plus a `report_url_used` column with each constituent's personalized URL, ready to mail-merge into your email platform.
+
+## Different words for different readers
+
+Many ready-made blocks can show one version to personal-link readers and another to everyone else, or one version to donors with a gift on file and another to those without. Select a heading or text in the block and use **Show to**. See [Finding and adding blocks](../building-reports/block-library.md).
+
+To fill a whole section from your data — names, funds, and lists that repeat for each reader — see [Filling a section from your data](../building-reports/connecting-data-to-a-section.md).
 
 ## Where personalized links shine
 

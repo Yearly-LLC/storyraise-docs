@@ -2,8 +2,8 @@
 title: Your profile and security
 section: Account & Settings
 status: draft
-keywords: mfa, 2fa, two-step verification, sms, text message, password reset, login, sign in, session timeout, idle, inactivity, signed out, sso
-last_reviewed: 2026-10-15
+keywords: mfa, 2fa, two-step verification, sms, text message, password reset, login, sign in, session timeout, idle, inactivity, signed out, sign-out after inactivity, still there, 30 minutes, 60 minutes, sso
+last_reviewed: 2026-12-01
 ---
 
 # Your profile and security
@@ -50,9 +50,17 @@ Two-step verification is set per person: each teammate turns it on for their own
 
 ## Session timeout
 
-Storyraise signs you out after **15 minutes** of inactivity, so an unattended machine doesn't leave your reports and constituent data open.
+Storyraise signs you out after a period of inactivity — **15 minutes** unless your organization has chosen otherwise — so an unattended machine doesn't leave your reports and constituent data open.
 
-Two minutes before that you get a warning with a countdown, and any activity clears it — nothing in the builder is lost without you being told first. Activity counts across every Storyraise tab you have open, so working in one tab won't get you signed out by another sitting idle.
+Two minutes before that you get a **Still there?** warning with a countdown (the browser tab's title flashes it too). Click **Stay signed in**, or do anything in Storyraise, and it clears — nothing in the builder is lost without you being told first. Activity counts across every Storyraise tab you have open, so working in one tab won't get you signed out by another sitting idle.
+
+If you are signed out, every open Storyraise tab goes to the sign-in page. Sign in once and each tab returns to the page it was on.
+
+### Changing the time limit
+
+Owners and Admins can choose the limit for the whole organization: open **Account**, stay on the **General** tab, and under **Sign-out after inactivity**, set **Sign people out after** to **15 minutes (recommended)**, **30 minutes**, or **60 minutes**. Other team members see the setting but can't change it.
+
+If your organization has a security agreement with Storyraise that requires 15 minutes, the setting is locked and says so. Contact Storyraise to change it.
 
 ## Tips
 

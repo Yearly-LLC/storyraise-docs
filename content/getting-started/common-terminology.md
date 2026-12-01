@@ -2,7 +2,7 @@
 title: Common terminology
 section: Getting Started
 status: draft
-last_reviewed: 2026-09-04
+last_reviewed: 2026-12-01
 ---
 
 # Common terminology
@@ -24,10 +24,16 @@ A quick reference for the words you'll see throughout Storyraise.
 |---|---|
 | **Report** | A single publishable document — an annual report, impact report, thank-you message, and so on. |
 | **Section** | One chapter of a report. A section appears in the report's navigation and is built from one or more blocks. |
-| **Block** | A building block of a section — an intro, letter, story, stats spread, and so on (the "block types" you choose when adding content). Each block has its own style and layout, and becomes a single page when a report is exported to PDF. |
+| **Subsection** | A chapter inside a section, one level deep. Subsections are indented under their section in the report's menu. |
+| **Block** | A building block of a section — an intro, letter, story, stats spread, and so on. Each block has its own style and layout, and starts a new page when a report is exported to PDF. |
+| **Ready-made blocks** | The 200+ designed blocks in the Blocks panel, grouped into categories like Openers, Story, and Closers. |
+| **Classic blocks** | The original 17 block types (Intro, Letter, Story, and so on), under the **Classic** chip in the Blocks panel. |
+| **Saved block** | A block your team saved to reuse in other reports. Find it under the **Saved** chip. |
 | **Element** | An individual piece of content inside a block — text, an image, a video, an infographic, a button, a counter, and more. |
 | **Infographic** | A data graphic built inside the report builder from data you type in — a chart, visual list, sequence, or word cloud. Previously called a **Visualization**. |
 | **Template** | A pre-designed, complete report you can copy as a starting point. |
+| **Quick look** | The preview that opens when you click a template in the gallery, with desktop and phone views and your colors and fonts applied. |
+| **Team comments** | Notes your team leaves on a section in the builder. Readers never see them. |
 | **Table of contents** | The ordered list of a report's sections; it drives the reader-facing navigation menu. |
 
 ## Branding
@@ -46,6 +52,7 @@ A quick reference for the words you'll see throughout Storyraise.
 | **Draft** | A report that hasn't been published — only your team can see it. |
 | **Publish / Republish** | Putting your report (or its latest edits) live on the web at its public link. |
 | **Report link** | The public web address of a published report: `your-organization.yearly.report/your-report`. |
+| **Likes and comments** | Reader feedback on a published report: a like, and an optional private note to your team. |
 | **Embed** | Displaying your published report inside a page on your own website. |
 | **Views** | Every visit to a published report, including repeat visits from the same reader. Views count visits to the report itself, not email opens. |
 | **Constituents Opened** | How many people you sent a personalized link to opened it. **Constituent Returns** are the ones who came back for another visit. |

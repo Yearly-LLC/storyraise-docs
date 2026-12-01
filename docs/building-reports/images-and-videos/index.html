@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -302,20 +307,27 @@
 <p>There are a few ways to get an image into your report:</p>
 <ul>
 <li><strong>Upload from your device</strong> — click an image element and choose a file, or drag and drop straight onto the uploader.</li>
-<li><strong>Your image library</strong> — every upload joins your organization&#39;s library, so teammates can reuse photos without re-uploading. Brand kit <strong>Logos</strong> and <strong>Images</strong> panels are available right in the editing sidebar.</li>
+<li><strong>Your images and logos</strong> — every upload joins your organization&#39;s library, so teammates can reuse photos without re-uploading. In the sidebar&#39;s <strong>Assets</strong> tab, choose <strong>Your images</strong> or <strong>Your logos</strong>. If your team uses <a href="/docs/building-reports/brand-kit/">brand kit folders</a>, pick one from the <strong>All folders</strong> menu to narrow the list.</li>
+<li><strong>Stock photos</strong> — in the <strong>Assets</strong> tab, choose <strong>Stock photos</strong> and search free photos from Unsplash, like <em>volunteers</em> or <em>campus</em>. Click <strong>Load more</strong> for more results. Each photo shows its photographer.</li>
+<li><strong>Icons</strong> — in the <strong>Assets</strong> tab, choose <strong>Icons</strong> and search, like <em>heart</em> or <em>school</em>. On an icon inside a ready-made block, use the <strong>Replace icon</strong> card to search for a different one.</li>
 <li><strong>Generate with AI</strong> — describe the image you want and let Storyraise create it. See <a href="/docs/building-reports/ai-content-generation/">AI content generation</a>.</li>
 </ul>
 <p>Storyraise serves images through a CDN and optimizes them automatically, so you can upload high-resolution originals without slowing your report down. For the shape and size each block type expects, see <a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a>.</p>
+<h3>Photo credits for stock photos</h3>
+<p>Unsplash photos are free to use, and their license asks that photographers be credited. So a published page that shows an Unsplash photo gets a small <strong>Photo credits</strong> button at the very bottom, above &quot;Powered by Storyraise&quot;. It opens a list of the photographers on that page, each linked to their Unsplash profile. Pages without an Unsplash photo don&#39;t show it.</p>
+<p>The credit can&#39;t be turned off. To remove it from a page, replace the Unsplash photos on that page with your own.</p>
 <h2>Image settings</h2>
 <p>Select an image to adjust:</p>
 <ul>
-<li><strong>Width and justification</strong> — how much space it takes and where it sits</li>
-<li><strong>Fill space</strong> — let the image expand to fill its container</li>
-<li><strong>Corner roundness</strong> — square to fully rounded</li>
-<li><strong>Shadow and margins</strong> — depth and breathing room</li>
+<li><strong>Size</strong> — set the width (<strong>W</strong>) in <strong>px</strong> (an exact size, which still shrinks to fit a narrower screen), <strong>%</strong> (a share of its column), or <strong>auto</strong> (the block&#39;s default size). The lock between <strong>W</strong> and <strong>H</strong> keeps the original proportions. Under the fields, Storyraise shows the size the image appears at and its original size.</li>
+<li><strong>Shape</strong> — <strong>Original</strong>, <strong>Rounded</strong>, or <strong>Circle</strong>. Circle crops the image to a square first. Your uploaded file isn&#39;t changed. Fine-tune with <strong>Corner Roundness (px)</strong>.</li>
+<li><strong>Pin to Block</strong> — fix the image to a spot in its block (top left, center, bottom right, and so on), with an <strong>X offset (px)</strong> and <strong>Y offset (px)</strong>. Other content stays put. <strong>None</strong> unpins it.</li>
+<li><strong>Shadow and margins</strong> — depth and breathing room.</li>
 </ul>
-<p><strong>What wins when two settings disagree.</strong> A width you set explicitly beats <strong>Fill space</strong>, and a margin you set explicitly beats <strong>Justification</strong>. Both used to be the other way round, which made the width and margin controls look broken. Set a value and it holds.</p>
+<p><strong>Different sizes on tablets and phones.</strong> Switch the top bar&#39;s <strong>View</strong> to tablet or phone and set a <strong>Size</strong> there. Until you do, the size reads <strong>Same as Desktop</strong>; once you have, <strong>Use the Desktop size</strong> puts it back. <strong>Pin to Block</strong> works the same way. See <a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a>.</p>
 <p><strong>Margins can go negative.</strong> Every margin control accepts a negative value, which is how you pull an element outward or overlap it with the one above. Padding can&#39;t — a negative padding isn&#39;t a real thing — and the shorthand margin on Gallery and Stats blocks stays at zero or above, because a negative value there breaks their grid.</p>
+<h3>Background images</h3>
+<p>For a block&#39;s background image, <strong>Position &amp; zoom</strong> sets where the image sits and how far it&#39;s zoomed. Use the <strong>−</strong> and <strong>+</strong> buttons or your mouse wheel. Zoom goes below 100% (down to 10%), so you can show more of a photo than fits.</p>
 <h2>Editing images</h2>
 <p>Storyraise includes a built-in image editor — crop, rotate, apply filters, and annotate without leaving the builder or round-tripping through other software. Select the image (or the block whose background you want to change) and click <strong>Edit media</strong> — the tune icon — in the settings panel.</p>
 <h2>Adding video</h2>
@@ -325,6 +337,8 @@
 <li>Pick an aspect ratio that fits your layout: widescreen 16:9, square 1:1, vertical 9:16, and several in between.</li>
 </ol>
 <p>The video plays right inside your report. Host the file on YouTube or Vimeo (an unlisted video works fine if you don&#39;t want it discoverable there).</p>
+<p>In a <strong>Video</strong> block, <strong>Video Fill</strong> chooses <strong>Fill Space</strong> (the video covers its whole area, trimming the edges if needed) or <strong>Scale to Fit</strong> (the whole video shows, with space around it if needed).</p>
+<p>In a PDF, a YouTube or Vimeo video becomes a still image with a link and a QR code. See <a href="/docs/distribution-and-engagement/pdf-export/">PDF and print</a>.</p>
 <h2>Personalizing images and video</h2>
 <p>On the <strong>Use Data</strong> tab of the settings panel, <strong>Override Media</strong> swaps a piece of media out per reader, using a merge tag rather than a fixed file. The <strong>Use Data</strong> tab is available on the Precision plan.</p>
 <p>It works on images, on section backgrounds, and on video elements — for a video you can override both the file it plays and its poster frame. The static media you placed is what everyone else sees; the merge tag only takes over when the report is opened through a <a href="/docs/distribution-and-engagement/personalized-links/">personalized link</a> and the tag resolves to a real URL.</p>
@@ -367,6 +381,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

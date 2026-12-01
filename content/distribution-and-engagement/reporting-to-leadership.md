@@ -3,7 +3,7 @@ title: Reporting your numbers to leadership
 section: Sharing & Analytics
 keywords: export, board report, CMO, leadership, metrics, UTM, google analytics, GA4, data export, quarterly, comparison, benchmark
 status: draft
-last_reviewed: 2026-10-22
+last_reviewed: 2026-12-01
 ---
 
 # Reporting your numbers to leadership
@@ -15,20 +15,19 @@ At some point someone asks for the numbers in a deck. This page covers what you 
 | You want | Available? | How |
 |---|---|---|
 | A narrative summary of a report's performance | **Yes** | **The Story** — a plain-English PDF summary. See [Analytics overview](analytics-overview.md) |
-| Per-constituent engagement | **Yes, in the dashboard** | [Tracking engagement](tracking-engagement.md) |
+| Per-constituent engagement | **Yes** | In the dashboard, and as a CSV from **All Constituents by Engagement** — see [Analytics overview](analytics-overview.md) and [Tracking engagement](tracking-engagement.md) |
 | Poll and quiz results as data | **Yes** | **Download CSV** on the report's **Poll Results** tab (**Polls & Quizzes** when the report has a quiz) in Analytics — see [Adding a poll](../building-reports/adding-a-poll.md) and [Adding a quiz](../building-reports/adding-a-quiz.md) |
 | Form responses as data | **Yes** | CSV export from the collection — see [Managing responses](../storyraise-collect/managing-responses.md) |
-| A raw analytics export (CSV of opens, sessions, engagement) | **No** | — |
+| The report's analytics as a file | **Yes** | **Export** on **The Numbers** downloads a PDF (headline numbers, visits, locations, clicks, and your constituents) or a CSV (locations, and every constituent ranked by engagement with % read and sessions). **Label constituents by** names people by any field. See [Analytics overview](analytics-overview.md) |
+| Reader likes and private notes | **Yes** | **Download CSV** on the **Reader Feedback** tab — see [Reader likes and comments](likes-and-comments.md) |
 | Email open and click rates | **No** | Not available; see [Email distribution](email-distribution.md) |
 | Engagement written back to your CRM | **Salesforce and Raiser's Edge NXT** | Optional, opt-in write-back — see [Salesforce](../crm-and-data/integrations/salesforce.md) and [Raiser's Edge NXT](../crm-and-data/integrations/blackbaud-raisers-edge-nxt.md) |
 
-<!-- TEAM REVIEW: confirm the "No" rows. If any analytics export or API exists,
-     it belongs at the top of this page — the absence of a data export is the
-     single most common objection from marketing and advancement-services
-     evaluators, and if it exists and is simply undocumented we are losing deals
-     to a documentation gap. Also confirm whether UTM parameters can be appended
-     to a report URL alongside ?for=, and whether a GA4 or GTM tag can be added
-     to a published report; both are currently unanswered anywhere. -->
+<!-- TEAM REVIEW: the analytics export now exists (The Numbers > Export, PDF/CSV, and
+     All Constituents by Engagement > Export CSV) and is documented above. Still open:
+     whether there is an analytics API, whether UTM parameters can be appended to a
+     report URL alongside ?for=, and whether a GA4 or GTM tag can be added to a
+     published report; all are currently unanswered anywhere. -->
 
 ## Define your metrics before you present them
 

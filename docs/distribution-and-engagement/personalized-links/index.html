@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/" class="active" aria-current="page">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -316,6 +321,7 @@
 <div class="tip"><p><strong>A field that&#39;s missing on a constituent&#39;s record can&#39;t be filled in</strong> — check your data for gaps (especially custom fields) before a big personalized mailing. See <a href="/docs/crm-and-data/troubleshooting-sync-issues/">Troubleshooting sync issues</a>.</p></div>
 <h2>Getting a link for your email platform</h2>
 <p>If you send through Mailchimp, Constant Contact, Bloomerang, Raiser&#39;s Edge NXT, Salesforce, or another email platform, you only need <strong>one</strong> link. In the dashboard, open a published report&#39;s menu and choose <strong>Send in an email</strong>, then pick your <strong>Email tool</strong> (or choose <strong>Other</strong> and paste your tool&#39;s email merge tag). You can also click <strong>Get personalized link</strong> on the <strong>Your report is live!</strong> page that opens after you publish. Storyraise formats the link with that platform&#39;s own email merge field after <code>?for=</code>, so the platform fills in each recipient&#39;s address when it sends. Leave the merge field exactly as it is.</p>
+<p><strong>Sending through Salesforce?</strong> In the builder&#39;s <strong>Share</strong> window, type <em>Salesforce</em> or <em>Pardot</em> as your platform. On the Precision plan, Storyraise gives you three links, each with <strong>Copy link</strong>: <strong>Salesforce (Default)</strong> for Salesforce email templates, <strong>Salesforce (Pardot)</strong> for Account Engagement, and <strong>Salesforce (Marketing Cloud)</strong> for Email Studio. Not sure which one? Use the one for the tool that actually sends the email, or ask your Salesforce admin.</p>
 <p>Each of these places also has a <strong>Sending to my team, so their visits won&#39;t count</strong> tickbox. Tick it only when the link is going to your own staff; leave it unticked for your constituents, or their visits won&#39;t be counted. See <a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a>.</p>
 <h2>Generating personalized links and QR codes at scale</h2>
 <p>For a mailing, you don&#39;t build links by hand. Two tools under <strong>Tools</strong> in the dashboard do it for every constituent at once:</p>
@@ -329,11 +335,24 @@
 <li><strong>Choose your report.</strong> Select one of your published reports, or paste a link. The tool appends <code>?for=email</code> to it for each constituent.</li>
 <li><strong>Preview and download.</strong> Review the per-constituent URLs, then download.</li>
 </ol>
+<h3>Check before you send</h3>
+<p>When you generate report links, the <strong>Check before you send</strong> card shows what each recipient will see in the published report — for example, <strong>444 of 458 people have data for this report.</strong></p>
+<ul>
+<li><strong>N would get a report without their data</strong>, such as an empty letter. Click <strong>Leave them out</strong> to drop them from the download.</li>
+<li><strong>N are missing some of it</strong>, so part of their report will be empty. Click <strong>Leave them out too</strong> to drop them as well.</li>
+</ul>
+<p>People you leave out are marked <strong>Left out</strong> and aren&#39;t in the CSV. Click <strong>Put them back</strong> to include them again. The check never stops you downloading; it&#39;s there so you look first. See <a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a>.</p>
+<h3>Turning off one person&#39;s link</h3>
+<p>Need to stop one person&#39;s link working — say, someone who asked not to be contacted, or a link sent to the wrong address? On the <strong>Generate Report Links</strong> page, choose the report, then use the <strong>Turn off links</strong> card: search by name or type a full email address, and click <strong>Turn off</strong>.</p>
+<p>That person sees a short note instead of the report. Their record isn&#39;t changed, and other reports aren&#39;t affected. People you&#39;ve turned off are listed under <strong>Turned off for this report</strong>; click <strong>Turn on</strong> to restore a link.</p>
 <p>You get:</p>
 <ul>
 <li>From <strong>Generate QR codes</strong>, a <strong>ZIP of QR codes</strong> (<strong>Download ZIP</strong>) — one folder per constituent, each containing a print-ready SVG QR code that opens their personalized report.</li>
 <li>From <strong>Generate Report Links</strong>, a <strong>CSV of links</strong> (<strong>Download CSV</strong>) — the columns you choose plus a <code>report_url_used</code> column with each constituent&#39;s personalized URL, ready to mail-merge into your email platform.</li>
 </ul>
+<h2>Different words for different readers</h2>
+<p>Many ready-made blocks can show one version to personal-link readers and another to everyone else, or one version to donors with a gift on file and another to those without. Select a heading or text in the block and use <strong>Show to</strong>. See <a href="/docs/building-reports/block-library/">Finding and adding blocks</a>.</p>
+<p>To fill a whole section from your data — names, funds, and lists that repeat for each reader — see <a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a>.</p>
 <h2>Where personalized links shine</h2>
 <ul>
 <li><strong>Donor thank-yous</strong> — a year-end report that greets each donor by name and reflects their giving.</li>
@@ -379,6 +398,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

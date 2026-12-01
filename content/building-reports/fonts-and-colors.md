@@ -12,7 +12,7 @@ Typography and color do most of the visual work in a report. This page covers ho
 
 ## Block styles
 
-**Block styles** sets the colors and fonts that every new block in a report starts with. In the builder's **Blocks** panel, click the palette icon next to **Standard** and **My Library** to open **Block styles**.
+**Block styles** sets the colors and fonts that every new block in a report starts with. In the builder's **Blocks** panel, click the palette icon (**Styles**) beside the search box to open **Block styles**.
 
 - **Preview:** a dark block and a light block drawn with the report's current colors and fonts, so you can see a change before you add anything.
 - **Colors:** your brand kit [palettes](report-palettes.md), with your default marked **Default**. Pick one, or pick **Custom colors** to set the five colors yourself for just this report. Click a color to change it; your brand colors are in the picker. A note under the colors tells you if your Light and Dark colors are too close for readable text.

@@ -1,9 +1,9 @@
 ---
 title: Understanding templates
-keywords: annual report, impact report, appeal, campaign, capital campaign, year end, donor update
+keywords: annual report, impact report, appeal, campaign, capital campaign, year end, donor update, gallery, quick look, your templates
 section: Getting Started
 status: draft
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Understanding templates
@@ -16,28 +16,26 @@ A template is a full report: a cover, a set of sections in a sensible order, sam
 
 ## Finding your way around the gallery
 
-The gallery opens on a row of three **entry points**, which answer "which part of my job is this for?"
+On the **Reports** page, click **Add new → From a template**. The tabs across the top answer "which part of my job is this for?"
 
-- **Fundraising** — appeals, solicitations, and donor reports
-- **Donor Relations & Stewardship** — impact, endowment, and philanthropy reports, plus thank yous
-- **Communications** — annual reports, newsletters, invitations, event recaps, and video
+- **For Fundraising** — appeals, solicitations, and donor reports
+- **For Donor Relations & Stewardship** — impact, endowment, and philanthropy reports, plus thank-yous
+- **For Communications** — annual reports, newsletters, invitations, event recaps, and video
 
-Picking one narrows the page to the shelves that belong to it. Leave them alone and you see everything.
+**All templates** shows everything. Once your team has saved a template of its own, a **Your templates** tab appears as well. Each tab shows how many templates it holds.
 
-Below that, templates sit on **shelves** by category: Fundraising, Donor Relations, Thank Yous, Communications, and Video. Each shelf scrolls sideways — drag it, or use the arrows at either end.
+Below the tabs, **Start here** suggests a few templates for the time of year. Then templates are grouped by what you want to do: **Ask for a gift**, **Say thank you**, **Report results**, **Steward donors and funds**, **Invite people**, **Share an update**, and **Video** (templates built around a Storyraise Video). **See all** opens every template for a goal, with older designs at the bottom under **More templates**.
 
-Any templates your own team has saved appear first, above the rest, under **Your templates**.
-
-> **Note:** The **Video** shelf only appears if your organization has Storyraise Video. Shelves with nothing on them are hidden rather than shown empty.
+Recent additions include **A Season of Thursdays** and two one-section impact reports, **Community Impact Report · Signal** and **Community Impact Report · Darkroom**.
 
 ## Choosing a template
 
-1. From the dashboard, start a new report and choose **From a template**.
-2. Pick an entry point, or browse the shelves.
-3. Click a template to preview it as a real report.
-4. When you've found the right one, create your report from it.
+1. On the **Reports** page, click **Add new → From a template**.
+2. Pick a tab or a goal, or type what you're making into the search box.
+3. Click a template to open **Quick look**, with desktop and phone previews and a strip of its pages.
+4. When you've found the right one, click **Use this template**.
 
-The preview shows the template in your default palette and font pair, because those are preselected. Click **Template colors** or **Template fonts** to see it as originally designed. See [Starting a report on brand](../building-reports/brand-kit-and-new-reports.md).
+Quick look shows the template in your default palette and font pair, because those are preselected under **Colors and fonts**. Click **Template colors** or **Template fonts** to see it as originally designed. See [Using templates](../building-reports/using-templates.md) and [Starting a report on brand](../building-reports/brand-kit-and-new-reports.md).
 
 ### Tips for picking
 

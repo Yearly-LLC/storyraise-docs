@@ -1,8 +1,9 @@
 ---
 title: Mobile optimization
+keywords: mobile, phone, tablet, responsive, device, control visibility, show on, mobile only, font size, weight, justification
 section: Building Reports
 status: draft
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Mobile optimization
@@ -13,17 +14,29 @@ Many of your readers will open your report on a phone — often from an email or
 
 Every block is built to adapt: columns stack, images scale, and the navigation menu collapses into a mobile dropdown. You don't build a separate mobile version.
 
-## Preview and adjust for mobile
+## Preview and adjust for phones and tablets
 
-The builder includes a mobile preview — **view and adjust styles for mobile**:
+The top bar's **View** buttons switch the canvas between desktop, tablet, phone, and PDF:
 
-1. In the top bar's **View** buttons, click the phone icon to switch the canvas to the mobile view.
-2. Scroll your report as a phone reader would.
-3. Select text that's too big or too tight and set its **Size** and **Line Height**. In mobile view, these two settings apply to phones only, so the desktop layout is unaffected.
+1. Click the phone icon (**View and adjust styles for mobile**) or the tablet icon.
+2. Scroll your report as a phone or tablet reader would.
+3. Select anything that looks off and adjust it. In tablet or phone view, the change applies to that device only, so the desktop layout is unaffected.
 
-<!-- TEAM REVIEW: the mobile text panel also shows Letter Spacing, Weight, and Justification (data-letter-spacing-m / data-font-weight-m / data-text-align-m, app.js ~6395), but nothing in css/report-base.css reads those attributes, so they have no effect on phones. Documented only Size and Line Height. Fix the traits or hide them? -->
+What you can set separately for each device:
 
-Some other settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**, and any element's **Show on...** setting can limit it to one device (including **Mobile Only** content).
+- **Text** — **Size**, **Line Height**, **Weight**, and **Justification**, plus **Letter Spacing** on tablets.
+- **Colors** — text, background, icon, overlay, and border colors.
+- **Spacing and size** — padding, margins, width, height, gaps, and corner roundness.
+- **Images** — the **Size** card and **Pin to Block**. See [Images and videos](images-and-videos.md).
+- **Charts** — **Phone Layout** and font size for bar, pie, and donut charts. See [Creating infographics](creating-infographics.md).
+
+Fonts are the exception: a font you choose applies on every device.
+
+Some settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**.
+
+## Showing a block on some devices only
+
+To show a block on desktop but not phones (or the other way round), select it and use the **Control Visibility** card in the sidebar. Under **Show on**, tick **Desktop**, **Tablet**, **Mobile**, and **PDF** as needed. A note under the editor's title, such as **Only on Mobile**, reminds you it's limited. See [PDF and print](../distribution-and-engagement/pdf-export.md).
 
 ## What to check in mobile view
 

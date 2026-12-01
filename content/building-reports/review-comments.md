@@ -1,26 +1,26 @@
 ---
-title: Review comments
+title: Team comments
 section: Building Reports
 status: draft
-keywords: comments, comment, review, feedback, approval, sign off, collaborate, collaboration, team, drawer, notes, proofing, markup
-last_reviewed: 2026-10-15
+keywords: team comments, review comments, comments, comment, review, feedback, approval, sign off, collaborate, collaboration, team, drawer, notes, proofing, markup
+last_reviewed: 2026-12-01
 ---
 
-# Review comments
+# Team comments
 
-Comments let your team review a report inside the builder instead of in a separate email thread. Everyone reads the same draft, and the note sits on the section it's about.
+Team comments let your team review a report inside the builder, not in an email thread. Each note sits on the section it's about.
 
-Comments are private to your team. They live in the builder only — readers never see them, and they don't travel to the published report.
+Team comments are private to your team. They live in the builder only — readers never see them, and they don't travel to the published report. (Looking for what readers say about a published report? See [Reader likes and comments](../distribution-and-engagement/likes-and-comments.md).)
 
 ## Opening the comments panel
 
-Open the **More actions** menu (**…**) at the top right of the builder and choose **Comments**. A panel slides in from the side. The menu item shows a count of the report's comments in parentheses.
+Open the app menu (**☰**) at the top left of the builder and choose **Team comments**. A panel slides in from the side. The menu item shows a count of the section's comments in parentheses — for example, **Team comments (2)**.
 
-<!-- TEAM REVIEW: needs a screenshot of the More actions menu showing Comments with a count. -->
+![The builder's app menu open, listing Reports home, Team comments (0), Take a tour, Need creative help? and Need live support?](/assets/img/howto/app_menu_team_comments.png)
 
-> **Note:** Comments are part of Platinum and Precision. On other plans, **Comments** opens an upgrade prompt instead.
+> **Note:** Team comments are part of Platinum and Precision. On other plans, **Team comments** opens an upgrade prompt instead.
 
-## Comments belong to a section
+## Team comments belong to a section
 
 The panel shows the comments for **the section you're looking at**, not the whole report. Move to another section and the panel changes with it.
 
@@ -31,7 +31,7 @@ That's the part worth knowing before you start: a note about the donor list won'
 ## Leaving a comment
 
 1. Open the section you want to comment on.
-2. Open the **Comments** panel from the **More actions** (**…**) menu.
+2. Open the app menu (**☰**) and choose **Team comments**.
 3. Write your note in the box at the bottom and click **Post comment**.
 
 Your name and the date and time are attached automatically. Your own comments appear on one side of the panel and your teammates' on the other, so a long thread stays readable.

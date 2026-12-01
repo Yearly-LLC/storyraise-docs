@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -304,22 +309,34 @@
 <li>In the builder, open <strong>Preview</strong> and choose <strong>Open PDF preview</strong>. This works before you publish.</li>
 <li>After publishing, click <strong>Get PDF</strong> in the <strong>Share</strong> menu or on the <strong>Your report is live!</strong> page — see <a href="/docs/distribution-and-engagement/sharing-reports/">Sharing reports</a>.</li>
 </ul>
-<p>The PDF view shows your report laid out page by page. Choose <strong>Landscape</strong> or <strong>Portrait</strong>, click <strong>Open Print Dialog</strong>, and save it from your browser&#39;s print dialog: choose <strong>Save to PDF</strong> as the destination, pick the paper size, set margins to <strong>None</strong>, and turn on <strong>Print Backgrounds</strong>. The on-screen <strong>Download Instructions</strong> walk through the same settings.</p>
+<p>The PDF view shows your report laid out page by page. Choose <strong>Landscape</strong> or <strong>Portrait</strong>, and tick <strong>Include page numbers</strong> if you want them. Wait while it says <strong>Preparing your pages…</strong>, then click <strong>Open Print Dialog</strong> and save it from your browser&#39;s print dialog: choose <strong>Save to PDF</strong> as the destination, pick the paper size, set margins to <strong>None</strong>, and turn on <strong>Print Backgrounds</strong>. The on-screen <strong>Download Instructions</strong> walk through the same settings.</p>
 <div class="tip"><p><strong>The PDF shows your latest saved edits, not necessarily what&#39;s published.</strong> If you&#39;ve changed the report since publishing, the PDF includes those changes. Republish if you want the web version and the PDF to match.</p></div>
 <p>For a personalized report, choose a constituent under <strong>Previewing as</strong> before you print, or you&#39;ll get the generic version.</p>
 <h2>One block, one page</h2>
-<p>When a report exports, <strong>each block becomes its own page</strong> in the PDF.</p>
-<p>That single rule is the whole trick to a good printed version. When you&#39;re planning something that will be printed, think of a block as a page:</p>
+<p>When a report exports, <strong>each block starts its own page</strong> in the PDF.</p>
+<p>That rule is the whole trick to a good printed version. When you&#39;re planning something that will be printed, think of a block as a page:</p>
 <ul>
 <li>A block holding one big statement makes a strong page. A block holding three unrelated things makes a cluttered one.</li>
-<li>Very long blocks — a donor list with 400 names, a long story — will run past a single page. Split them into several blocks if you want control over where the breaks land.</li>
-<li>Blocks you added purely for web rhythm (a thin spacer, a decorative divider) become their own near-empty pages. Select the block and set <strong>Show on...</strong> to <strong>Digital Only</strong> to keep it out of the PDF, or set a print-only block to <strong>PDF Only</strong>.</li>
+<li><strong>A block that runs a little long may be shrunk slightly</strong> to fit its page.</li>
+<li><strong>A block that runs well past a page continues onto extra pages.</strong> Storyraise breaks it between paragraphs, list items, rows, or images — never mid-line — keeps each heading with what follows it, and repeats the heading with &quot;(continued)&quot; at the top of the next page. A donor list with 400 names becomes several pages. Split it into several blocks yourself if you want control over where the breaks land.</li>
+<li><strong>YouTube and Vimeo videos become a still image</strong> with the video&#39;s title, its link, and a QR code that opens it, so a printed reader can still find it.</li>
+<li>Blocks you added purely for web rhythm (a thin spacer, a decorative divider) become their own near-empty pages. Keep them out of the PDF with <strong>Control Visibility</strong> (below).</li>
 </ul>
+<p>The page layout is worked out the same way every time, so the page count doesn&#39;t change with the size of your browser window or your zoom level.</p>
+<h2>Keeping blocks out of the PDF, or in it only</h2>
+<p>Select a block and find the <strong>Control Visibility</strong> card in the sidebar. Under <strong>Show on</strong>, tick where the block appears: <strong>Desktop</strong>, <strong>Tablet</strong>, <strong>Mobile</strong>, and <strong>PDF</strong>.</p>
+<p><img src="/assets/img/howto/control_visibility.png" alt="The Control Visibility card with Show on checkboxes: Desktop, Tablet and Mobile ticked, PDF unticked"></p>
+<ul>
+<li>Untick <strong>PDF</strong> to keep a web-only block out of the PDF.</li>
+<li>Tick only <strong>PDF</strong> for a block that should appear in print but not on screen — a printed reply address, say.</li>
+</ul>
+<p>A block that isn&#39;t shown everywhere gets a note under the editor&#39;s title, such as <strong>Only on Desktop, Tablet &amp; Mobile</strong>. Click it to jump back to the checkboxes. At least one box always stays ticked.</p>
+<p><img src="/assets/img/howto/control_visibility_note.png" alt="The top of a block&#39;s editor with the note &quot;Only on Desktop, Tablet &amp; Mobile&quot; under its title"></p>
 <h2>If print matters, make a print version</h2>
-<p>For small differences, the <strong>Show on...</strong> setting is enough: mark web-only blocks <strong>Digital Only</strong> and print-only blocks <strong>PDF Only</strong>, and one report serves both. When the print piece needs to differ a lot, duplicate the report and adapt the copy rather than trying to make one report perfect in both places:</p>
+<p>For small differences, <strong>Control Visibility</strong> is enough: untick <strong>PDF</strong> on web-only blocks, tick only <strong>PDF</strong> on print-only blocks, and one report serves both. When the print piece needs to differ a lot, duplicate the report and adapt the copy rather than trying to make one report perfect in both places:</p>
 <ol>
 <li>Duplicate the report (from its menu in the dashboard, choose <strong>Duplicate</strong>).</li>
-<li>Remove anything that only works on the web — polls, embedded forms, video, anything with a hover or a click.</li>
+<li>Remove anything that only works on the web — polls, embedded forms, anything with a hover or a click.</li>
 <li>Replace &quot;click here to give&quot; style calls to action with something a reader can act on from paper: a short URL, a QR code, a reply address.</li>
 <li>Split or merge blocks so the page breaks fall where you want them.</li>
 <li>Open the PDF view and save the PDF.</li>
@@ -368,6 +385,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

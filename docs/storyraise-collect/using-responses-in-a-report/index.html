@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -299,7 +304,7 @@
         <h1>Using responses in a report</h1>
 <p class="lead">Collecting stories is only half of it. This page traces one story from submission to a published report.</p>
 <div class="tip"><p><strong>Tip:</strong> Prefer to see it? <a href="/collect-stories/">Watch the walkthrough and explore the interactive demo</a>: build a form, collect stories and photos, and show each donor the stories their gift supports.</p></div>
-<p>There are two ways to get collected material into a report: copy it in by hand, which works on any plan, or bind a <strong>Repeater</strong> block to the collection, which keeps the report in step with the responses.</p>
+<p>There are two ways to get collected material into a report: copy it in by hand, which works on any plan, or connect a section to the collection with the builder&#39;s <strong>Data</strong> tab, which keeps the report in step with the responses.</p>
 <h2>Before you start</h2>
 <p>Tidy the response first. Raw submissions are rarely publishable as-is:</p>
 <ul>
@@ -316,20 +321,26 @@
 <li>Paste the quote, add the attribution the person agreed to, and add their photograph if they consented to it.</li>
 </ol>
 <p>There is no automatic &quot;insert from collection&quot; picker for Testimonial blocks; this is a copy-and-paste workflow. For two or three stories in an annual report, that&#39;s usually the right amount of control anyway.</p>
-<h2>Option 2 — bind a Repeater to the collection</h2>
-<p>Better when you have many similar items — a list of quotes, a roll of participants, a set of project summaries — and you&#39;d rather not paste each one.</p>
-<p>The <strong>Repeater</strong> block creates repeating blocks and elements from a list, so one layout renders once per item.</p>
-<div class="tip"><p><strong>Plan requirement.</strong> Repeater needs a <strong>Precision</strong> plan with Storyraise Collect active. If you don&#39;t have it, the block won&#39;t appear in the block list at all, and Option 1 is your route.</p></div>
-<p>A bound Repeater reads the collection each time someone opens the report, so responses you add, edit, or delete show up in the published report without republishing.</p>
-<h3>Choosing which responses repeat</h3>
-<p>Select the Repeater, open the <strong>Use Data</strong> tab, and pick the collection under <strong>Select a Collection</strong>. Then, under <strong>Repeat When..</strong>, set the rule that decides which rows appear:</p>
+<h2>Option 2 — connect a section to the collection</h2>
+<p>Better when you have many similar items — quotes, participants, project summaries — and you&#39;d rather not paste each one. It&#39;s built for personalized reports: each donor sees the stories connected to them, such as the students their scholarship supports.</p>
+<div class="tip"><p><strong>Plan requirement.</strong> The <strong>Data</strong> tab needs a <strong>Precision</strong> plan. Without it, Option 1 is your route.</p></div>
+<ol>
+<li>Lay out one item the way you want every item to look — for example, a quote card with <code>[quote]</code>, <code>[first name]</code>, and <code>[class year]</code> as placeholders.</li>
+<li>Open the builder&#39;s <strong>Data</strong> tab, tick your collection under <strong>Collections</strong>, and click <strong>Review the setup</strong>.</li>
+<li>Check that each placeholder points at the right column, and that the block is listed under <strong>Repeating parts</strong>. Use <strong>Change matching</strong> to say which stories belong to which reader — for example, stories whose fund matches the donor&#39;s fund.</li>
+<li>Click <strong>Apply</strong>, then preview the section as a few constituents.</li>
+</ol>
+<p>The full walkthrough is in <a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a>.</p>
+<p>The repeating part reads the collection each time someone opens the report, so responses you add, edit, or delete show up in the published report without republishing.</p>
+<h3>Fine-tuning which responses repeat</h3>
+<p>The Data tab sets up which items belong to which reader. For more control — a filter on another column, a sort order, or a maximum number of rows — select the repeating part on the canvas, open its <strong>Use Data</strong> tab, and pick the collection under <strong>Select a Collection</strong>. Then, under <strong>Repeat When..</strong>, set the rule that decides which rows appear:</p>
 <ul>
 <li><strong>Pick a column to check</strong> — the column to test.</li>
 <li><strong>Select Condition</strong> — <strong>is</strong>, <strong>is not</strong>, <strong>contains</strong>, <strong>does not contain</strong>, <strong>is one of</strong> (comma-separated values), <strong>greater than</strong>, <strong>greater than or equal</strong>, <strong>less than</strong>, or <strong>less than or equal</strong>.</li>
 <li><strong>Enter the value to look for</strong> — the value to compare against. It can be a merge tag such as <code>@@email@@</code>, so each reader sees only their own rows.</li>
 </ul>
 <p><strong>Sort and Limit</strong> sets the order (<strong>Sort by column</strong>, <strong>Sort direction</strong>) and a maximum number of rows.</p>
-<div class="tip"><p><strong>A Repeater with no Repeat When rule shows nothing.</strong> If the value is blank, or is a merge tag that has no value for this reader, the Repeater is removed from the page rather than listing every row. To show every response, give it a rule every row passes — for example, <strong>is not</strong> with a value no row has in that column.</p></div>
+<div class="tip"><p><strong>A repeating part with no Repeat When rule shows nothing.</strong> If the value is blank, or is a merge tag that has no value for this reader, it&#39;s removed from the page rather than listing every row. To show every response, give it a rule every row passes — for example, <strong>is not</strong> with a value no row has in that column.</p></div>
 <p><strong>is</strong> is an exact match, and it&#39;s case-sensitive: <code>Volunteer</code> doesn&#39;t match <code>volunteer</code>. <strong>Case-insensitive matching</strong> (on by default) applies to <strong>contains</strong> and <strong>does not contain</strong> only, so use <strong>contains</strong> when capitalization in your data varies.</p>
 <h2>Photographs submitted through a form</h2>
 <p>If you collected photographs alongside stories, check the consent record before using them — agreeing to share a story is not the same as agreeing to appear in a photograph.</p>
@@ -345,7 +356,8 @@
 <ul>
 <li><a href="/docs/storyraise-collect/managing-responses/">Managing responses</a> — reviewing and tidying submissions</li>
 <li><a href="/docs/storyraise-collect/consent-and-permissions/">Consent, releases, and dignity</a> — what you&#39;re allowed to publish</li>
-<li><a href="/docs/building-reports/adding-sections/">Adding sections</a> — Testimonial and Repeater blocks</li>
+<li><a href="/docs/building-reports/adding-sections/">Adding sections</a> — the Testimonial block</li>
+<li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a> — the Data tab</li>
 </ul>
 
 
@@ -372,6 +384,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -301,7 +306,7 @@
 <h2>What you&#39;ll need</h2>
 <ul>
 <li>A Blackbaud account with access to your organization&#39;s Raiser&#39;s Edge NXT environment and the constituent lists you want to sync.</li>
-<li>A <strong>constituent list</strong> in Raiser&#39;s Edge NXT containing the people you want in Storyraise. If you don&#39;t have one yet, create a list in RE NXT first — syncing works list by list, which keeps you in control of exactly who comes over.</li>
+<li>One or more <strong>constituent lists</strong> in Raiser&#39;s Edge NXT containing the people you want in Storyraise. If you don&#39;t have one yet, create a list in RE NXT first — syncing works list by list, which keeps you in control of exactly who comes over.</li>
 <li>The <strong>Storyraise app enabled in your Raiser&#39;s Edge NXT environment</strong>. This is a one-time step for an environment admin — see below.</li>
 </ul>
 <h2>Before you connect: enable Storyraise in your environment</h2>
@@ -319,15 +324,16 @@
 <li>Open the <strong><a href="/docs/crm-and-data/connections-overview/">Connections</a></strong> tab and find <strong>Raiser&#39;s Edge NXT</strong> under <strong>Add a connection</strong>.</li>
 <li>Click <strong>Connect</strong>. You&#39;ll be sent to Blackbaud to sign in and authorize Storyraise.</li>
 <li>If Blackbaud asks which environment to use, choose <strong>your organization&#39;s environment</strong>. Don&#39;t choose <strong>SKY Developer Cohort</strong> — that&#39;s Blackbaud&#39;s shared test environment for developers and holds only sample data.</li>
-<li>Approve the authorization. You&#39;ll return to Storyraise automatically, and a <strong>Select a list to import</strong> picker opens.</li>
-<li>Choose the <strong>constituent list</strong> you want to sync.</li>
+<li>Approve the authorization. You&#39;ll return to Storyraise automatically, and a picker opens: <strong>Which lists should sync from Raiser&#39;s Edge NXT?</strong></li>
+<li>Tick one or more <strong>constituent lists</strong>. Each shows how many records it holds.</li>
 <li>Click <strong>Sync Constituents</strong>.</li>
 </ol>
+<p>Each list becomes a Storyraise list of the same name. Someone on two lists is in both, and scheduled syncs follow the same lists.</p>
 <p>Synced constituents appear in your constituent list tagged <strong>Blackbaud</strong>, and the connection shows as <strong>Live</strong>.</p>
 <h2>What gets synced</h2>
 <p><strong>Into Storyraise</strong></p>
 <ul>
-<li>First name, last name, and email for each constituent in the selected list, along with their Raiser&#39;s Edge constituent id (so engagement can be sent back to the right record).</li>
+<li>First name, last name, and email for each constituent in the selected lists, along with their Raiser&#39;s Edge constituent id (so engagement can be sent back to the right record).</li>
 </ul>
 <p>That&#39;s it — custom fields from your RE NXT environment are <strong>not</strong> imported. Records are matched by email address — constituents without an email in RE NXT are skipped, and re-syncs update existing records rather than duplicating them.</p>
 <p>To bring giving into Storyraise, use <strong>Add data</strong> on the connection row to sync gifts into a collection, with fields for <strong>Amount</strong>, <strong>Date</strong>, <strong>Type</strong>, <strong>Fund</strong>, <strong>Campaign</strong>, and <strong>Appeal</strong>. See <a href="/docs/crm-and-data/syncing-data-to-collections/">Syncing data to collections</a>.</p>
@@ -337,10 +343,11 @@
 </ul>
 <h2>Keeping it fresh</h2>
 <ul>
-<li><strong>Sync now.</strong> Click the sync icon on the connection row to run a sync immediately. The list picker reopens, so you can confirm or change which list to pull.</li>
-<li><strong>Auto-sync.</strong> Open the connection&#39;s <strong>⋯ More</strong> menu and turn on <strong>Auto-sync</strong> (it&#39;s off by default), then set the <strong>Frequency</strong> to <strong>Daily</strong> or <strong>Weekly</strong> (weekly syncs run on Mondays). Scheduled syncs pull the list you chose most recently.</li>
+<li><strong>Sync now.</strong> Click the sync icon on the connection row to run a sync immediately. The list picker reopens, so you can confirm or change which lists to pull.</li>
+<li><strong>Auto-sync.</strong> Open the connection&#39;s <strong>⋯ More</strong> menu and turn on <strong>Auto-sync</strong> (it&#39;s off by default), then set the <strong>Frequency</strong> to <strong>Daily</strong> or <strong>Weekly</strong> (weekly syncs run on Mondays). Scheduled syncs pull the lists you chose most recently.</li>
 </ul>
-<p>Each sync re-pulls the whole chosen list and updates existing records in place. <strong>Constituents deleted in Raiser&#39;s Edge NXT are not removed from Storyraise</strong> — remove them in Storyraise yourself if they shouldn&#39;t stay. See <a href="/docs/crm-and-data/data-refreshes/">Data refreshes</a> and <a href="/docs/crm-and-data/managing-connections/">Managing connections</a>.</p>
+<p>Each sync re-pulls the chosen lists and updates existing records in place.</p>
+<p><strong>Removing people who left your lists.</strong> After a sync you run, if some constituents came from Raiser&#39;s Edge NXT but are no longer in any list you chose (for example, they were deleted in RE NXT or taken off the list), Storyraise asks whether to remove them. It tells you how many would be removed and how many stay. Click <strong>OK</strong> to remove them, or <strong>Cancel</strong> to keep them. Records you added by file or by hand are never touched, and someone who also came from another source is kept. Removal can&#39;t be undone. If it would remove most of your Raiser&#39;s Edge records, the message warns you — check that you connected the right environment before you agree. See <a href="/docs/crm-and-data/data-refreshes/">Data refreshes</a> and <a href="/docs/crm-and-data/managing-connections/">Managing connections</a>.</p>
 <p>Storyraise refreshes your Blackbaud authorization automatically; if it ever fully expires, just click <strong>Connect</strong> again.</p>
 <h2>Send engagement to Raiser&#39;s Edge</h2>
 <p>On the connected Raiser&#39;s Edge NXT row, choose <strong>Send to Raiser&#39;s Edge</strong> to configure write-back:</p>
@@ -389,6 +396,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

@@ -1,8 +1,9 @@
 ---
 title: Publishing and sharing reports
+keywords: publish, republish, publish to link, republish to link, unpublished changes, sample text, search engines, google, noindex
 section: Getting Started
 status: draft
-last_reviewed: 2026-10-22
+last_reviewed: 2026-12-01
 ---
 
 # Publishing and sharing reports
@@ -12,11 +13,19 @@ Until you publish, your report is a private draft only your team can see. Publis
 ## Publish your report
 
 1. Open your report in the builder.
-2. Click **Publish** in the top bar.
+2. Click **Publish** in the top bar and choose **Publish to link**.
 3. The **Ready to Publish?** dialog shows the link where your report will live.
 4. Click **Publish report!**
 
+![The Publish menu open in the builder's top bar, with Publish to link ("Share it at a link anyone can open.") and Publish as template ("Add it to Your templates so your team can start new reports from it.")](/assets/img/howto/publish_menu.png)
+
 Your report is now live. On the dashboard, its status changes from **Draft** to **Published**.
+
+**Publish as template**, in the same menu, saves the report to your team's templates instead of putting it on the web. See [Using templates](../building-reports/using-templates.md).
+
+### Leftover sample text
+
+If any blocks still have the placeholder words, links, or details they came with, the dialog warns you — for example, **3 blocks still have sample text** — and lists each one as a link, so you can jump to it and fix it. The warning never stops you publishing; it's there so a "Lorem ipsum" or a sample phone number doesn't reach your donors.
 
 ## Your report's link
 
@@ -32,19 +41,21 @@ This is the link you'll share everywhere. It works on desktop, tablet, and mobil
 
 ## Updating a published report
 
-Publishing isn't one-and-done. You can keep editing after you publish — your changes stay in draft until you push them live:
+Publishing isn't one-and-done. You can keep editing after you publish — your changes stay in draft until you push them live. While they're waiting, an **Unpublished changes** pill shows in the top bar.
 
 1. Make your edits in the builder.
-2. Click **Republish** in the top bar.
+2. Click **Republish** in the top bar and choose **Republish to link**.
 3. Confirm to publish your latest draft.
 
 Readers always see the most recently published version; works-in-progress stay private until you republish.
+
+The pill tracks changes to your words, section titles, and section order. Design-only changes, like a new color, don't turn it on, so republish after those too.
 
 ## Search engine visibility
 
 Published reports are hidden from Google and other search engines by default, so donor and supporter communications don't turn up in a search.
 
-To let the public find a report by searching, open the report's **Sharing & Privacy** settings and tick **Allow search engines to index this report**. It takes effect within a minute, and you don't need to republish.
+To let the public find a report by searching, open **Report settings** (the gear in the top bar), go to **Sharing & privacy**, and turn on **Let search engines find this report**. It applies straight away, and you don't need to republish.
 
 > **Note:** Hiding a report from search engines is not the same as making it private. Anyone with the link can still open it without signing in. If a report shouldn't be readable at all, don't publish it.
 
