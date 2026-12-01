@@ -2,7 +2,7 @@
 title: Creating a video message
 section: Storyraise Video
 status: draft
-last_reviewed: 2026-10-30
+last_reviewed: 2026-12-01
 keywords: new video, start from scratch, template, video template, appeal, impact update, event recap, social clip, recipients, editor
 ---
 
@@ -36,6 +36,10 @@ The first screen is **Pick a template**. Each one starts in your Brand Kit look 
 - **Impact update** — results first, with big numbers on side cards and a thank-you to close.
 - **Event recap** — names, moments, and the date, with a lower third for every person named.
 - **Social clip** — a hook in the first second and short, punchy lines. It opens in the Phone shape; Square and Wide are one click away.
+- **60-second thank-you** — who you are, what their gift did, one face, and thank you, all in a minute.
+- **Year in review** — the year in short scenes: a number in each, one story, and what comes next.
+- **Giving-day countdown** — urgent and short: the goal, the match, the deadline, and what a gift does today.
+- **Scholarship thank-you** — a scholar thanks the fund: who they are, what they study, what changed, and a goal.
 
 Templates your team saved appear here too, marked **Your org**. Pick one and click **Continue**.
 

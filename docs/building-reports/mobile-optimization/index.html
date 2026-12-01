@@ -147,6 +147,8 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
@@ -157,12 +159,13 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/" class="active" aria-current="page">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -176,11 +179,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -300,14 +305,25 @@
 <p class="lead">Many of your readers will open your report on a phone — often from an email or social link. Storyraise reports are responsive out of the box, and the builder gives you tools to fine-tune the mobile experience.</p>
 <h2>Responsive by default</h2>
 <p>Every block is built to adapt: columns stack, images scale, and the navigation menu collapses into a mobile dropdown. You don&#39;t build a separate mobile version.</p>
-<h2>Preview and adjust for mobile</h2>
-<p>The builder includes a mobile preview — <strong>view and adjust styles for mobile</strong>:</p>
+<h2>Preview and adjust for phones and tablets</h2>
+<p>The top bar&#39;s <strong>View</strong> buttons switch the canvas between desktop, tablet, phone, and PDF:</p>
 <ol>
-<li>In the top bar&#39;s <strong>View</strong> buttons, click the phone icon to switch the canvas to the mobile view.</li>
-<li>Scroll your report as a phone reader would.</li>
-<li>Select text that&#39;s too big or too tight and set its <strong>Size</strong> and <strong>Line Height</strong>. In mobile view, these two settings apply to phones only, so the desktop layout is unaffected.</li>
+<li>Click the phone icon (<strong>View and adjust styles for mobile</strong>) or the tablet icon.</li>
+<li>Scroll your report as a phone or tablet reader would.</li>
+<li>Select anything that looks off and adjust it. In tablet or phone view, the change applies to that device only, so the desktop layout is unaffected.</li>
 </ol>
-<p>Some other settings are mobile-specific by design — for example, the Intro block has <strong>Reduce height on mobile?</strong>, and any element&#39;s <strong>Show on...</strong> setting can limit it to one device (including <strong>Mobile Only</strong> content).</p>
+<p>What you can set separately for each device:</p>
+<ul>
+<li><strong>Text</strong> — <strong>Size</strong>, <strong>Line Height</strong>, <strong>Weight</strong>, and <strong>Justification</strong>, plus <strong>Letter Spacing</strong> on tablets.</li>
+<li><strong>Colors</strong> — text, background, icon, overlay, and border colors.</li>
+<li><strong>Spacing and size</strong> — padding, margins, width, height, gaps, and corner roundness.</li>
+<li><strong>Images</strong> — the <strong>Size</strong> card and <strong>Pin to Block</strong>. See <a href="/docs/building-reports/images-and-videos/">Images and videos</a>.</li>
+<li><strong>Charts</strong> — <strong>Phone Layout</strong> and font size for bar, pie, and donut charts. See <a href="/docs/building-reports/creating-infographics/">Creating infographics</a>.</li>
+</ul>
+<p>Fonts are the exception: a font you choose applies on every device.</p>
+<p>Some settings are mobile-specific by design — for example, the Intro block has <strong>Reduce height on mobile?</strong>.</p>
+<h2>Showing a block on some devices only</h2>
+<p>To show a block on desktop but not phones (or the other way round), select it and use the <strong>Control Visibility</strong> card in the sidebar. Under <strong>Show on</strong>, tick <strong>Desktop</strong>, <strong>Tablet</strong>, <strong>Mobile</strong>, and <strong>PDF</strong> as needed. A note under the editor&#39;s title, such as <strong>Only on Mobile</strong>, reminds you it&#39;s limited. See <a href="/docs/distribution-and-engagement/pdf-export/">PDF and print</a>.</p>
 <h2>What to check in mobile view</h2>
 <p>Walk the whole report in mobile preview before publishing, watching for:</p>
 <ul>
@@ -347,6 +363,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="4bbfc186" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="94267f91" data-engine-v="676be165" defer></script>
 </body>
 </html>

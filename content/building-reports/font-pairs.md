@@ -86,7 +86,7 @@ Click the **×** on a style's chip. The confirmation tells you exactly what will
 
 A report gets its fonts when it's created: the pair you choose in the **Fonts** cards becomes that report's heading and body fonts (see [Starting a report on brand](brand-kit-and-new-reports.md)). After that, the report's fonts are set in the builder:
 
-- **Block styles** (the palette icon at the top of the **Blocks** panel) lists your font pairs under **Fonts**, each in its own typeface. Pick one to make it the report's heading and body fonts. Picking a palette never changes fonts.
+- **Block styles** (the palette icon beside the search box in the **Blocks** panel) lists your font pairs under **Fonts**, each in its own typeface. Pick one to make it the report's heading and body fonts. Picking a palette never changes fonts.
 - **Custom fonts**, in the same list, lets you choose a heading font and a body font for just this report. Your uploaded fonts are listed first. **Save as a font pair in Brand Kit** saves the two as a pair for the whole team; this works for Google fonts and fonts already in your brand kit.
 - Each text element's own font, weight, and size can be adjusted in its settings — see [Fonts and colors](fonts-and-colors.md).
 

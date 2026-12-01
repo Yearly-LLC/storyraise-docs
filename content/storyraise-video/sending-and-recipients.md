@@ -2,7 +2,7 @@
 title: Sending, sharing, and downloading
 section: Storyraise Video
 status: draft
-last_reviewed: 2026-10-30
+last_reviewed: 2026-12-01
 keywords: send, share, send to constituents, storyraise send, copy link, copy for email, crm link, salesforce, blackbaud, gmail, outlook, download, mp4, reels, tiktok, linkedin, recipients
 ---
 
@@ -31,6 +31,7 @@ The **Send to constituents** list shows everyone on the video, each with a statu
 
 - **Preview** opens that person's page in a new tab — their name in the scenes, their data in every field. Step through people with the arrows or search for someone. Preview a few, especially those with the least complete records.
 - **Add constituents** adds more people: search your organization's constituents, tick them, and click **Add**.
+- **Add a list** adds a whole list at once. Under **Add a whole list**, pick **All constituents** or one of your lists, and click **Add everyone on this list**. Everyone on it with an email address or phone number is added, and Storyraise tells you how many were added and how many were skipped for having neither.
 - **Email them in Send** opens [Storyraise Send](../distribution-and-engagement/email-distribution.md) in a new tab with your video loaded. Each person gets an email with your message, your video's thumbnail, and a **Watch Video** button that opens their own page. Nothing goes out until you send it in Send.
 
 ![The Send to constituents list: each person with their email, a status such as Not sent yet, Sent, Viewed, Watched or Clicked, and a Preview button; Add constituents and Email them in Send at the bottom](/assets/img/howto/video_send_list.png)

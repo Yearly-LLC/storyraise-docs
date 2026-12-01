@@ -117,7 +117,7 @@ The **+** and **−** at the end of **Your brand colors** add the color you've p
 Changing a palette in the brand kit doesn't touch existing reports. To bring a palette into one:
 
 1. Open the report in the builder.
-2. In the **Blocks** panel, click the palette icon next to **Standard** and **My Library** to open **Block styles**.
+2. In the **Blocks** panel, click the palette icon (**Styles**) beside the search box to open **Block styles**.
 3. Under **Colors**, pick one of your palettes. Your default palette is marked **Default**.
 4. To recolor the blocks already in the section you're editing, turn on **Also restyle the blocks in this section**. This replaces colors, fonts and sizes set by hand on those blocks; words and images stay.
 5. Click **Done**.

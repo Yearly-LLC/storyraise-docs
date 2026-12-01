@@ -2,7 +2,7 @@
 title: Blackbaud (Raiser's Edge NXT)
 section: Donor Data & CRM
 status: draft
-last_reviewed: 2026-11-23
+last_reviewed: 2026-12-01
 ---
 
 # Blackbaud (Raiser's Edge NXT)
@@ -12,7 +12,7 @@ Connect Storyraise to Blackbaud to sync constituents from Raiser's Edge NXT, so 
 ## What you'll need
 
 - A Blackbaud account with access to your organization's Raiser's Edge NXT environment and the constituent lists you want to sync.
-- A **constituent list** in Raiser's Edge NXT containing the people you want in Storyraise. If you don't have one yet, create a list in RE NXT first — syncing works list by list, which keeps you in control of exactly who comes over.
+- One or more **constituent lists** in Raiser's Edge NXT containing the people you want in Storyraise. If you don't have one yet, create a list in RE NXT first — syncing works list by list, which keeps you in control of exactly who comes over.
 - The **Storyraise app enabled in your Raiser's Edge NXT environment**. This is a one-time step for an environment admin — see below.
 
 ## Before you connect: enable Storyraise in your environment
@@ -35,9 +35,11 @@ Raiser's Edge NXT uses sign-in (OAuth), so there's no API key to copy:
 1. Open the **[Connections](../connections-overview.md)** tab and find **Raiser's Edge NXT** under **Add a connection**.
 2. Click **Connect**. You'll be sent to Blackbaud to sign in and authorize Storyraise.
 3. If Blackbaud asks which environment to use, choose **your organization's environment**. Don't choose **SKY Developer Cohort** — that's Blackbaud's shared test environment for developers and holds only sample data.
-4. Approve the authorization. You'll return to Storyraise automatically, and a **Select a list to import** picker opens.
-5. Choose the **constituent list** you want to sync.
+4. Approve the authorization. You'll return to Storyraise automatically, and a picker opens: **Which lists should sync from Raiser's Edge NXT?**
+5. Tick one or more **constituent lists**. Each shows how many records it holds.
 6. Click **Sync Constituents**.
+
+Each list becomes a Storyraise list of the same name. Someone on two lists is in both, and scheduled syncs follow the same lists.
 
 Synced constituents appear in your constituent list tagged **Blackbaud**, and the connection shows as **Live**.
 
@@ -45,7 +47,7 @@ Synced constituents appear in your constituent list tagged **Blackbaud**, and th
 
 **Into Storyraise**
 
-- First name, last name, and email for each constituent in the selected list, along with their Raiser's Edge constituent id (so engagement can be sent back to the right record).
+- First name, last name, and email for each constituent in the selected lists, along with their Raiser's Edge constituent id (so engagement can be sent back to the right record).
 
 That's it — custom fields from your RE NXT environment are **not** imported. Records are matched by email address — constituents without an email in RE NXT are skipped, and re-syncs update existing records rather than duplicating them.
 
@@ -57,10 +59,12 @@ To bring giving into Storyraise, use **Add data** on the connection row to sync 
 
 ## Keeping it fresh
 
-- **Sync now.** Click the sync icon on the connection row to run a sync immediately. The list picker reopens, so you can confirm or change which list to pull.
-- **Auto-sync.** Open the connection's **⋯ More** menu and turn on **Auto-sync** (it's off by default), then set the **Frequency** to **Daily** or **Weekly** (weekly syncs run on Mondays). Scheduled syncs pull the list you chose most recently.
+- **Sync now.** Click the sync icon on the connection row to run a sync immediately. The list picker reopens, so you can confirm or change which lists to pull.
+- **Auto-sync.** Open the connection's **⋯ More** menu and turn on **Auto-sync** (it's off by default), then set the **Frequency** to **Daily** or **Weekly** (weekly syncs run on Mondays). Scheduled syncs pull the lists you chose most recently.
 
-Each sync re-pulls the whole chosen list and updates existing records in place. **Constituents deleted in Raiser's Edge NXT are not removed from Storyraise** — remove them in Storyraise yourself if they shouldn't stay. See [Data refreshes](../data-refreshes.md) and [Managing connections](../managing-connections.md).
+Each sync re-pulls the chosen lists and updates existing records in place.
+
+**Removing people who left your lists.** After a sync you run, if some constituents came from Raiser's Edge NXT but are no longer in any list you chose (for example, they were deleted in RE NXT or taken off the list), Storyraise asks whether to remove them. It tells you how many would be removed and how many stay. Click **OK** to remove them, or **Cancel** to keep them. Records you added by file or by hand are never touched, and someone who also came from another source is kept. Removal can't be undone. If it would remove most of your Raiser's Edge records, the message warns you — check that you connected the right environment before you agree. See [Data refreshes](../data-refreshes.md) and [Managing connections](../managing-connections.md).
 
 Storyraise refreshes your Blackbaud authorization automatically; if it ever fully expires, just click **Connect** again.
 

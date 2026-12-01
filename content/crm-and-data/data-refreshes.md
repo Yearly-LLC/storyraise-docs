@@ -20,7 +20,7 @@ To refresh a connection right now, open the **Connections** tab and click **Sync
 
 Because constituents are identified by email address, refreshed records **update** existing constituents rather than creating duplicates. New people in the source are added.
 
-**Deleted records aren't removed.** Each sync re-pulls the whole list or scope you chose, but someone deleted in your CRM stays in Storyraise. Remove them in Storyraise yourself if they shouldn't stay.
+**Deleted records aren't removed.** Each sync re-pulls the whole list or scope you chose, but someone deleted in your CRM stays in Storyraise. Remove them in Storyraise yourself if they shouldn't stay. The exception is Raiser's Edge NXT: after a sync you run, Storyraise offers to remove anyone who is no longer in the lists you chose — see [Raiser's Edge NXT](integrations/blackbaud-raisers-edge-nxt.md).
 
 ## When to refresh
 

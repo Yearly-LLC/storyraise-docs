@@ -2,8 +2,8 @@
 title: Email distribution
 section: Sharing & Analytics
 status: draft
-keywords: send, campaign, newsletter, blast, schedule, storyraise send
-last_reviewed: 2026-10-15
+keywords: send, campaign, newsletter, blast, schedule, storyraise send, limit, emails left today
+last_reviewed: 2026-12-01
 ---
 
 # Email distribution
@@ -47,6 +47,8 @@ If your organization hasn't set up a sending address yet, the button reads **Set
 
 Click **Send**, review the summary under **Ready to send?**, and click **Send now**. Keep the tab open until the progress bar finishes.
 
+The summary also shows how many emails your organization has left — for example, **4,200 of 5,000 emails left today · 21,300 of 25,000 this month**. If a send won't fit, **Email** is turned off and the window explains why. See [Email sending limits](email-sending-limits.md).
+
 Please send only to constituents who have agreed to hear from you by email.
 
 ## Sending addresses and your domain
@@ -55,7 +57,8 @@ Send is designed to deliver from your own domain, so messages arrive from an add
 
 ## Good to know
 
-- **Schedule ahead.** You can send right away or schedule groups of recipients for any future date and time.
+- **Schedule ahead.** You can send right away or schedule groups of recipients for any future date and time. A scheduled group counts toward the daily limit of the day it's sent.
+- **Daily and monthly limits.** How many emails you can send depends on whether your domain is verified and for how long. A send that bounces heavily or draws spam reports pauses new sends until support turns them back on. See [Email sending limits](email-sending-limits.md).
 - **Unsubscribes are handled for you.** Every email includes an unsubscribe link, and people who opt out are suppressed from future sends.
 - **Delivery status, not opens.** Open **Sent campaigns** to see each recipient's status: **Delivered**, **Processing**, **Failed**, or **Unsubscribed**, with a resend option for failures. Email **open and click tracking aren't available** — to measure engagement, link to a report and use its [Analytics](understanding-report-metrics.md), where personalized links attribute each open to its constituent.
 

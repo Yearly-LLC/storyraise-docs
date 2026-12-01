@@ -3,7 +3,7 @@ title: Proofing a personalized report
 section: Sharing & Analytics
 keywords: proof, preview, test, check before sending, merge tag, blank field, salutation, major donor, stewardship, quality check
 status: draft
-last_reviewed: 2026-10-22
+last_reviewed: 2026-12-01
 ---
 
 # Proofing a personalized report
@@ -47,6 +47,8 @@ Testing with your own record proves very little — your data is complete. The f
 
 Pick four or five real records that break in different ways and open the report as each.
 
+For the whole list at once, generate your links with **Generate Report Links** (under **Tools**). Its **Check before you send** card counts how many people have data for this report, flags anyone who would get an empty letter or a half-empty report, and lets you **Leave them out** of the download. See [Personalized links](personalized-links.md).
+
 ## Check the numbers, not just the names
 
 If the report merges giving data — an amount, a level, a fund name, a date — proof that separately and harder:
@@ -80,6 +82,7 @@ See the privacy note in [Personalized links](personalized-links.md).
 
 - [ ] Opened the report as at least four real constituents, including incomplete records
 - [ ] Opened the plain link with no `?for=`
+- [ ] Ran **Check before you send** and decided what to do about anyone without data
 - [ ] Every merged number checked for formatting and accuracy
 - [ ] `?for=` placed before any `#` in the URL you're actually sending
 - [ ] Reviewers sent team links (`/nr`), not live links

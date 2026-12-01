@@ -3,7 +3,7 @@ title: Brand kit
 section: Building Reports
 status: draft
 keywords: brand kit, brandkit, brand colors, hex codes, palette, font pair, logos, photos, block library, new reports start with, default palette, default fonts, get set up, save as my brand
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Brand kit
@@ -83,7 +83,19 @@ The **Logos and assets** tab holds images your team reuses across reports.
 - **Logos** — click **Add Logos** (or the upload area) and choose one or more image files. PNG or SVG with a transparent background works best — see [Image sizes and dimensions](image-sizes-and-dimensions.md).
 - **Photos** — click **Add Photos** for brand photography you use often.
 
-In the report builder, open the **Assets** tab in the sidebar, expand **Your Logos** or **Your Images**, and click one to use it. You don't need to upload it again. To remove an item, click the **✕** on its thumbnail. It's removed straight away, without a confirmation.
+### Folders
+
+Once you have more than a handful of logos or photos, group them in folders. Click **New folder**, type a **Folder name**, and click **Create**.
+
+- Open a folder and anything you upload goes into it.
+- Move a file by choosing a folder from the menu on the file (or **No folder**).
+- Each folder shows how many files it holds and has **Rename folder** and **Delete folder** buttons. Deleting a folder keeps its files — they move back to the top level.
+
+Only people who can edit the brand kit see these controls.
+
+### Using them in a report
+
+In the report builder, open the **Assets** tab in the sidebar, choose **Your logos** or **Your images**, and click one to use it. You don't need to upload it again. If you use folders, pick one from the **All folders** menu to see just its files. To remove an item, click the **✕** on its thumbnail. It's removed straight away, without a confirmation.
 
 > **Tip:** Upload a reversed (white) version of your logo as well as the full-color one. It's the one you'll want on photos and dark sections.
 
@@ -91,8 +103,8 @@ In the report builder, open the **Assets** tab in the sidebar, expand **Your Log
 
 The **Block library** tab lists blocks your team has saved from reports, so a section you've designed once — a donor thank-you, a stats row, a footer — can be reused anywhere.
 
-- **To save a block**, select it in the report builder and click **+** (**Add to library**) on the toolbar, then name it.
-- **To reuse one**, switch the builder's Blocks panel to **My Library** and add it from there. **Manage library** in the same panel lets you review or delete saved blocks.
+- **To save a block**, select it in the report builder and click the **+** button (**Save block**) at the top of the sidebar, then give it a **Block name** and click **Save block**.
+- **To reuse one**, click the **Saved** chip in the builder's Blocks panel and add it from there. To review or delete saved blocks from the builder, open **Block styles** (the palette icon beside the block search) and click **Manage block library**. See [Finding and adding blocks](block-library.md).
 - **To rename or delete one**, open the **⋯** menu on its card here and choose **edit label** or **delete**. Delete happens straight away, without a confirmation.
 
 Saved blocks usually keep the colors and fonts they were saved with, so check a reused block against the report's palette.
