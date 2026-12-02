@@ -65,8 +65,6 @@ You can also start from the left bar: click the pencil on a section's thumbnail 
 
 ![A story block in the Pavilion Look on the canvas, with capital headings and a photo on a flat yellow plane. The sidebar shows Design, Color theme set to Light, and Look set to Pavilion](/assets/img/howto/looks_block_sidebar.png)
 
-> **"Look" with Update and Origin is something else.** Some classic blocks (Intro, Story, and Letter) have a separate **Look** card in the sidebar with **Update** and **Origin** buttons. That switches between the block's updated design and the one it always had; it isn't one of these Looks.
-
 ## Keeping a photo as it is
 
 Most Looks change how photos print — a dot screen in Newsprint and Overprint, deep blue in Cyanotype. To keep one photo exactly as it was taken:
