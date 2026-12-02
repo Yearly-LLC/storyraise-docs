@@ -21,7 +21,9 @@ Typography and color do most of the visual work in a report. This page covers ho
 - **Also restyle the blocks in this section:** turn this on before clicking **Done** to apply the new colors and fonts to the blocks already in the section you're editing. It replaces colors, fonts and sizes set by hand on those blocks; words and images stay. Other sections aren't touched.
 - **Advanced text styles** opens the detailed settings for each text style (sizes, weights, colors). **Manage block library** opens your saved blocks.
 
-Colors and fonts are separate choices: picking a palette never changes your fonts. If your brand kit has no palettes or font pairs yet, Block styles offers a palette arranged from your brand colors and your brand's default fonts, with a link to the brand kit.
+Colors and fonts are separate choices: picking a palette never changes your fonts.
+
+For a whole style direction rather than a palette — type, colors, rules, tags, buttons, and how photos print — pick a [Look](looks.md) for the report, a chapter, or a single block. If your brand kit has no palettes or font pairs yet, Block styles offers a palette arranged from your brand colors and your brand's default fonts, with a link to the brand kit.
 
 ## Fonts
 
@@ -78,4 +80,5 @@ You can also restyle a whole block at once instead of coloring each element. Sel
 - [Brand kit](brand-kit.md)
 - [Report palettes](report-palettes.md)
 - [Font pairs](font-pairs.md)
+- [Looks](looks.md)
 - [Accessibility considerations](accessibility.md)

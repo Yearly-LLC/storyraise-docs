@@ -70,7 +70,7 @@ The **Classic** chip in the Blocks panel shows the original 17 block types:
 ## Managing blocks and sections
 
 - **Duplicate** or **delete** a single block: select it and use the buttons on [the element bar](element-bar.md). Deleted something by mistake? Use **Undo** in the top toolbar.
-- **Manage a whole section** from the pencil (**Edit section**) on its thumbnail in the left bar: **Add subsection**, **Add/edit thumbnail**, **Edit name**, **Duplicate section**, or **Delete section**.
+- **Manage a whole section** from the pencil (**Edit section**) on its thumbnail in the left bar: **Add subsection**, **Add/edit thumbnail**, **Edit name**, **Look: …** (see [Looks](looks.md)), **Duplicate section**, or **Delete section**.
 - **Deleting a section that has subsections** deletes the subsections too. Storyraise asks first: click **Delete section and subsections** to confirm. Deleted sections can be restored, along with their subsections.
 - **Reorder** your blocks and sections, or move a section in or out of another — see [Reordering sections](reordering-sections.md).
 - **Show a section only to some readers** — on the Precision plan, **Report settings → Sections → Who sees it** shows a section only when a reader's data matches a rule. See [Navigation options](navigation-options.md).

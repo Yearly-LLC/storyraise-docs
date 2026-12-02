@@ -149,7 +149,7 @@ const SECTIONS = [
       'using-templates', 'brand-kit', 'report-palettes', 'font-pairs',
       'brand-kit-and-new-reports', 'adding-sections', 'block-library',
       'interactive-and-media-blocks', 'editing-content',
-      'element-bar', 'fonts-and-colors', 'donor-lists',
+      'element-bar', 'fonts-and-colors', 'looks', 'donor-lists',
       'images-and-videos', 'creating-infographics', 'build-a-line-chart',
       'adding-a-poll', 'adding-a-quiz', 'embedding-a-collect-form',
       'connecting-data-to-a-section', 'image-sizes-and-dimensions', 'ai-content-generation',

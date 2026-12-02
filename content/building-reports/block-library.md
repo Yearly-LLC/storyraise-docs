@@ -69,6 +69,8 @@ Saved blocks usually keep the colors and fonts they were saved with, so check a 
 
 The palette icon beside the search box opens **Block styles**, which sets the colors and fonts every new block starts with. See [Fonts and colors](fonts-and-colors.md) and [Report palettes](report-palettes.md).
 
+To restyle the ready-made blocks you've already added — type, colors, rules, buttons, and how photos print — pick a [Look](looks.md) for the report, a chapter, or one block.
+
 ## Blocks that change for each reader
 
 Many ready-made blocks can show different words to different readers. Select a heading, a piece of text, or a group inside a ready-made block, and use **Show to** in the sidebar:
@@ -99,5 +101,6 @@ This setting is just for you — it doesn't change what your teammates see — a
 
 - [Interactive and media blocks](interactive-and-media-blocks.md) — blocks readers take part in, chapter covers, and photo and video blocks
 - [Adding sections](adding-sections.md) — sections, the classic blocks, and managing them
+- [Looks](looks.md) — restyle ready-made blocks for the report, a chapter, or one block
 - [AI content generation](ai-content-generation.md) — build a block from your words
 - [Filling a section from your data](connecting-data-to-a-section.md) — personal details and repeating parts
