@@ -223,7 +223,7 @@ const SECTIONS = [
     blurb: 'What makes a report people finish, plus FAQs, accessibility, security, and notes for your IT team.',
     icon: 'menu_book',
     order: [
-      'best-practices', 'faq', 'accessibility', 'accessibility-conformance',
+      'whats-new', 'best-practices', 'faq', 'accessibility', 'accessibility-conformance',
       'security-and-data', 'network-requirements',
     ],
   },
