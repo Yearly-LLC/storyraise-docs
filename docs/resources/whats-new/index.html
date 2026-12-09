@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's new — Storyraise</title>
+  <meta name="description" content="New features, improvements and fixes in Storyraise, newest first. We update this page as changes ship." />
+  <link rel="canonical" href="https://docs.storyraise.com/docs/resources/whats-new/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#803BB1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#16131c" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Storyraise Knowledge Base" />
+  <meta property="og:title" content="What's new — Storyraise" />
+  <meta property="og:description" content="New features, improvements and fixes in Storyraise, newest first. We update this page as changes ship." />
+  <meta property="og:url" content="https://docs.storyraise.com/docs/resources/whats-new/" />
+  <meta property="og:image" content="https://docs.storyraise.com/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Storyraise Knowledge Base" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="What's new — Storyraise" />
+  <meta name="twitter:description" content="New features, improvements and fixes in Storyraise, newest first. We update this page as changes ship." />
+  <meta name="twitter:image" content="https://docs.storyraise.com/assets/og-card.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "What's new — Storyraise",
+  "description": "New features, improvements and fixes in Storyraise, newest first. We update this page as changes ship.",
+  "url": "https://docs.storyraise.com/docs/resources/whats-new/",
+  "inLanguage": "en-US",
+  "isPartOf": {
+    "@id": "https://docs.storyraise.com/#site"
+  },
+  "publisher": {
+    "@id": "https://storyraise.com/#org"
+  }
+}
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css?v=44e25550" />
+  <script>
+    // Apply the theme before first paint: stored choice, else system setting.
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem('theme'); } catch (e) {}
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      function apply(theme) { document.documentElement.setAttribute('data-theme', theme); }
+      apply(stored === 'dark' || stored === 'light' ? stored : (mq.matches ? 'dark' : 'light'));
+      mq.addEventListener('change', function (e) {
+        var s = null;
+        try { s = localStorage.getItem('theme'); } catch (err) {}
+        if (s !== 'dark' && s !== 'light') apply(e.matches ? 'dark' : 'light');
+      });
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo-group">
+      <a href="/" class="logo">
+        <img
+          class="logo-light"
+          src="/assets/logo-light.svg"
+          alt="Storyraise Knowledge Base — home"
+        />
+        <img class="logo-dark" src="/assets/logo-dark.svg" alt="" />
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+    <div class="nav-right">
+      <!-- NAV-SEARCH -->
+      <div class="search-wrap nav-search" id="searchWrap">
+        <svg class="search-icon" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" focusable="false"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+        <input
+          type="search"
+          id="searchInput"
+          role="combobox"
+          aria-haspopup="listbox"
+          placeholder="Search docs…"
+          autocomplete="off"
+          aria-label="Search the knowledge base"
+          aria-autocomplete="list"
+          aria-controls="searchDropdown"
+          aria-expanded="false"
+        />
+        <div class="search-dropdown" id="searchDropdown" role="listbox"></div>
+      </div>
+      <!-- /NAV-SEARCH -->
+      <input type="checkbox" id="navmenu" class="navmenu-cb" />
+      <label for="navmenu" class="navmenu-btn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </label>
+      <div class="nav-menu">
+      <a href="/search/" class="nav-link nav-menu-search">Search</a>
+      <a href="https://storyraise.com" class="nav-link">Home</a>
+      <a href="https://storyraise.com/support" class="nav-link">Support</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="https://app.storyraise.com" class="nav-cta">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LAYOUT: sidebar tree + main column -->
+  <div class="layout">
+    <input type="checkbox" id="navtoggle" class="navtoggle-cb" />
+
+    <!-- SIDEBAR -->
+    <aside class="sidenav-wrap">
+      <nav class="sidenav" aria-label="Documentation">
+  <details class="sidenav-group">
+    <summary>Getting Started</summary>
+    <ul>
+      <li><a href="/docs/getting-started/">Overview</a></li>
+      <li><a href="/docs/getting-started/what-is-storyraise/">What is Storyraise?</a></li>
+      <li><a href="/docs/getting-started/creating-your-first-report/">Creating your first report</a></li>
+      <li><a href="/docs/getting-started/first-report-in-90-minutes/">Your first report in 90 minutes</a></li>
+      <li><a href="/docs/getting-started/what-goes-in-an-annual-report/">What goes in an annual report</a></li>
+      <li><a href="/docs/getting-started/understanding-templates/">Understanding templates</a></li>
+      <li><a href="/docs/getting-started/publishing-and-sharing/">Publishing and sharing reports</a></li>
+      <li><a href="/docs/getting-started/report-folders/">Report folders</a></li>
+      <li><a href="/docs/getting-started/user-roles-and-permissions/">User roles and permissions</a></li>
+      <li><a href="/docs/getting-started/common-terminology/">Common terminology</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Building Reports</summary>
+    <ul>
+      <li><a href="/docs/building-reports/">Overview</a></li>
+      <li><a href="/docs/building-reports/using-templates/">Using templates</a></li>
+      <li><a href="/docs/building-reports/brand-kit/">Brand kit</a></li>
+      <li><a href="/docs/building-reports/report-palettes/">Report palettes</a></li>
+      <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
+      <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
+      <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
+      <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
+      <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
+      <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
+      <li><a href="/docs/building-reports/looks/">Looks</a></li>
+      <li><a href="/docs/building-reports/donor-lists/">Donor lists and honor rolls</a></li>
+      <li><a href="/docs/building-reports/images-and-videos/">Images and videos</a></li>
+      <li><a href="/docs/building-reports/creating-infographics/">Creating infographics</a></li>
+      <li><a href="/docs/building-reports/build-a-line-chart/">Build a line chart</a></li>
+      <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
+      <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
+      <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
+      <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
+      <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
+      <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
+      <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
+      <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
+      <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Sharing &amp; Analytics</summary>
+    <ul>
+      <li><a href="/docs/distribution-and-engagement/">Overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/sharing-reports/">Sharing reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/pdf-export/">PDF and print</a></li>
+      <li><a href="/docs/distribution-and-engagement/embedding-in-wordpress/">Embedding in WordPress</a></li>
+      <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
+      <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
+      <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
+      <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
+      <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
+      <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/video-analytics/">Video analytics</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Collect</summary>
+    <ul>
+      <li><a href="/docs/storyraise-collect/">Overview</a></li>
+      <li><a href="/docs/storyraise-collect/what-is-storyraise-collect/">What is Storyraise Collect?</a></li>
+      <li><a href="/docs/storyraise-collect/creating-a-collection/">Creating a collection</a></li>
+      <li><a href="/docs/storyraise-collect/form-field-types/">Form field types</a></li>
+      <li><a href="/docs/storyraise-collect/multi-step-forms/">Multi-step forms</a></li>
+      <li><a href="/docs/storyraise-collect/sharing-your-form/">Sharing your form</a></li>
+      <li><a href="/docs/storyraise-collect/what-respondents-experience/">What respondents experience</a></li>
+      <li><a href="/docs/storyraise-collect/consent-and-permissions/">Consent, releases, and dignity</a></li>
+      <li><a href="/docs/storyraise-collect/managing-responses/">Managing responses</a></li>
+      <li><a href="/docs/storyraise-collect/using-responses-in-a-report/">Using responses in a report</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Video</summary>
+    <ul>
+      <li><a href="/docs/storyraise-video/">Overview</a></li>
+      <li><a href="/docs/storyraise-video/what-is-storyraise-video/">What is Storyraise Video?</a></li>
+      <li><a href="/docs/storyraise-video/creating-a-video-message/">Creating a video message</a></li>
+      <li><a href="/docs/storyraise-video/thanking-a-constituent/">Thanking a constituent</a></li>
+      <li><a href="/docs/storyraise-video/recording-your-video/">Recording your video</a></li>
+      <li><a href="/docs/storyraise-video/scenes-and-personalization/">Scenes and personalization</a></li>
+      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a></li>
+      <li><a href="/docs/storyraise-video/managing-your-videos/">Managing your videos</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Donor Data &amp; CRM</summary>
+    <ul>
+      <li><a href="/docs/crm-and-data/">Overview</a></li>
+      <li><a href="/docs/crm-and-data/connecting-a-crm/">Connecting a CRM</a></li>
+      <li><a href="/docs/crm-and-data/importing-constituent-data/">Importing constituent data</a></li>
+      <li><a href="/docs/crm-and-data/mapping-fields/">Mapping fields</a></li>
+      <li><a href="/docs/crm-and-data/data-refreshes/">Data refreshes</a></li>
+      <li><a href="/docs/crm-and-data/data-governance/">Data governance and CRM flags</a></li>
+      <li><a href="/docs/crm-and-data/troubleshooting-sync-issues/">Troubleshooting sync issues</a></li>
+      <li><a href="/docs/crm-and-data/supported-integrations/">Supported integrations</a></li>
+      <li><a href="/docs/crm-and-data/connections-overview/">The Connections tab</a></li>
+      <li><a href="/docs/crm-and-data/syncing-data-to-collections/">Syncing data to collections</a></li>
+      <li><a href="/docs/crm-and-data/managing-connections/">Managing connections</a></li>
+      <li><a href="/docs/crm-and-data/integrations/blackbaud-raisers-edge-nxt/">Blackbaud (Raiser's Edge NXT)</a></li>
+      <li><a href="/docs/crm-and-data/integrations/bloomerang/">Bloomerang</a></li>
+      <li><a href="/docs/crm-and-data/integrations/salesforce/">Salesforce / Nonprofit Cloud</a></li>
+      <li><a href="/docs/crm-and-data/integrations/virtuous/">Virtuous</a></li>
+      <li><a href="/docs/crm-and-data/integrations/civicrm/">CiviCRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/slate/">Slate for Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/ellucian/">Ellucian Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/little-green-light/">Little Green Light</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorperfect/">DonorPerfect</a></li>
+      <li><a href="/docs/crm-and-data/integrations/neon-crm/">Neon CRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/everyaction/">EveryAction</a></li>
+      <li><a href="/docs/crm-and-data/integrations/funraise/">Funraise</a></li>
+      <li><a href="/docs/crm-and-data/integrations/givebutter/">Givebutter</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorbox/">Donorbox</a></li>
+      <li><a href="/docs/crm-and-data/integrations/fundraise-up/">Fundraise Up</a></li>
+      <li><a href="/docs/crm-and-data/integrations/mailchimp/">Mailchimp</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Account &amp; Settings</summary>
+    <ul>
+      <li><a href="/docs/account-and-settings/">Overview</a></li>
+      <li><a href="/docs/account-and-settings/setting-up-your-account/">Setting up your account</a></li>
+      <li><a href="/docs/account-and-settings/organization-settings/">Organization settings</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-team/">Managing your team</a></li>
+      <li><a href="/docs/account-and-settings/single-sign-on/">Single sign-on (SSO)</a></li>
+      <li><a href="/docs/account-and-settings/profile-and-security/">Your profile and security</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-subscription/">Managing your subscription</a></li>
+      <li><a href="/docs/account-and-settings/email-subdomain-setup/">Setting up your email sending subdomain</a></li>
+      <li><a href="/docs/account-and-settings/custom-sending-domain/">Setting up a custom sending domain</a></li>
+      <li><a href="/docs/account-and-settings/email-compliance/">Email compliance and deliverability</a></li>
+      <li><a href="/docs/account-and-settings/custom-portal-subdomain/">Setting up a custom subdomain for your portal</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group" open>
+    <summary>Best Practices &amp; Reference</summary>
+    <ul>
+      <li><a href="/docs/resources/">Overview</a></li>
+      <li><a href="/docs/resources/whats-new/" class="active" aria-current="page">What's new</a></li>
+      <li><a href="/docs/resources/best-practices/">Best practices</a></li>
+      <li><a href="/docs/resources/faq/">Frequently asked questions</a></li>
+      <li><a href="/docs/resources/accessibility/">Accessibility at Storyraise</a></li>
+      <li><a href="/docs/resources/accessibility-conformance/">Accessibility conformance</a></li>
+      <li><a href="/docs/resources/security-and-data/">Security and data governance</a></li>
+      <li><a href="/docs/resources/network-requirements/">Network requirements and troubleshooting</a></li>
+    </ul>
+  </details>
+</nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="doc-main" id="main">
+      <label for="navtoggle" class="navtoggle-btn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        Documentation menu
+      </label>
+
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/">Knowledge Base</a>
+    <span>›</span>
+    <a href="/docs/resources/">Best Practices &amp; Reference</a>
+    <span>›</span>
+    What's new
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <h1>What&#39;s new</h1>
+<p class="lead">New features, improvements and fixes in Storyraise, newest first. We update this page as changes ship.</p>
+<p>Most changes reach every account automatically. A few depend on your plan or need to be switched on, and those are marked. If you have the builder open when something ships, refresh the page to pick it up. Questions about a change? <a href="https://storyraise.com/support">Contact our support team</a>.</p>
+<h2>December 2026</h2>
+<ul>
+<li><strong>Color for every word in library blocks.</strong> Every piece of text in a library block now has color controls, and the text toolbar has a <strong>Text color</strong> button that uses your report&#39;s palette.</li>
+<li><strong>Looks.</strong> Give library blocks a visual style for the whole report, one chapter or a single block, with styles like Newsprint, Cyanotype and Bauhaus. See <a href="/docs/building-reports/looks/">Looks</a>.</li>
+<li><strong>More library blocks.</strong> Dozens of new blocks in new styles, plus blocks for things reports often need: budget against actual, objectives and results, what didn&#39;t go to plan, a legacy gift story and a one-page summary.</li>
+<li><strong>Faster photos.</strong> Preview and published reports now serve each photo at the size the reader&#39;s screen needs, so pages load faster, especially on phones.</li>
+<li><strong>Better PDFs.</strong> Transparent logos stay transparent, background photos with unusual file names print, and the export tells you when a font couldn&#39;t be loaded. Animated backgrounds stay inside their block on phones and in the PDF.</li>
+<li><strong>Donor List spacing.</strong> Donor List blocks have settings for column spacing and side padding.</li>
+<li><strong>Storyraise Video.</strong> Pick constituents in one place, preview the video as anyone in your organization, and vertical videos play upright on phones.</li>
+<li><strong>Storyraise Send.</strong> Save drafts, edit long emails more easily, build layouts with column rows, and choose from redesigned templates. Every email now includes a plain-text version, which helps delivery.</li>
+<li><strong>Fixes.</strong><ul>
+<li>Animated headings keep the font&#39;s letter spacing and ligatures, so letters like &quot;fi&quot; no longer show a gap.</li>
+<li>The Share window no longer shows personalized options after personalization is removed from a report.</li>
+<li>The Story summary in Insights refreshes when it was written from far fewer readers than the report has now.</li>
+</ul>
+</li>
+</ul>
+<h2>November 2026</h2>
+<ul>
+<li><strong>Likes and comments.</strong> Readers can like your report and send your team a private comment. Turn it on under <strong>Report settings › Feedback</strong>, choose the look and wording, and read every note in the report&#39;s Analytics, or get an email when one arrives.</li>
+<li><strong>New block library.</strong> A large set of new blocks for openers, people, data, timelines and media is now on for everyone, including blocks designed to speak to one reader.</li>
+<li><strong>Block styles.</strong> A styles drawer applies your Brand Kit palettes and font pairs to blocks in a click. See <a href="/docs/building-reports/report-palettes/">Report palettes</a> and <a href="/docs/building-reports/font-pairs/">Font pairs</a>.</li>
+<li><strong>Build a block from your words.</strong> Describe a block, or paste your text, and Storyraise drafts it with the right layout, charts and elements.</li>
+<li><strong>Subsections.</strong> Nest sections under a section. Readers see them indented in the section menu, and you can drag them back to the top level in Sort Sections.</li>
+<li><strong>Link to any section or block.</strong> Buttons, text links and images can jump to a section or a specific block in the same report.</li>
+<li><strong>Publish as a template.</strong> Save a report as a template for your team, from a redesigned Report settings window.</li>
+<li><strong>&quot;Unpublished changes.&quot;</strong> The builder shows when your draft differs from the live report.</li>
+<li><strong>Connect data.</strong> A redesigned Data tab walks you through connecting data to a report.</li>
+<li><strong>Image sizing.</strong> Type an exact width and height in pixels, percent or auto in one Size card, see an image&#39;s size in the sidebar, pin an element to a spot in its block for each device, and zoom a background photo out below 100%.</li>
+<li><strong>Fonts and Brand Kit.</strong> Use your Adobe Fonts web project in the builder and in reports. Brand Kit has folders for logos and photos, and a Video tab with a live preview of your video look.</li>
+<li><strong>A faster builder.</strong> Large reports switch sections several times faster, autosave is quicker, and reports no longer hang on open.</li>
+<li><strong>Reliable delivery.</strong> Published reports load even behind strict corporate and healthcare firewalls, and reports can use your organization&#39;s own Storyraise address.</li>
+<li><strong>Report links.</strong><ul>
+<li>Check what each recipient will see before you send.</li>
+<li>See who has data for the report, and leave the rest out in one click.</li>
+<li>Turn off one person&#39;s report link.</li>
+<li>Salesforce users get a link for each email tool (Default, Pardot, Marketing Cloud).</li>
+</ul>
+</li>
+<li><strong>Analytics.</strong><ul>
+<li>Exports add % scrolled, % of sections read and sessions per constituent, and can label constituents by any field.</li>
+<li>Video plays, watch time and device type are now tracked.</li>
+<li>Text-link clicks are counted.</li>
+<li>A reload within 30 minutes no longer counts as a new visit.</li>
+</ul>
+</li>
+<li><strong>Charts.</strong> Bar, pie and donut infographics have phone layouts, and charts drawn from each reader&#39;s data keep their saved size and spacing.</li>
+<li><strong>Photo credits.</strong> Unsplash photographers are credited on the pages that show their photos, through a <strong>Photo credits</strong> link.</li>
+<li><strong>Accessibility.</strong> Each published page has one main landmark for screen readers, and preview allows zoom.</li>
+<li><strong>Sign-in.</strong> One sign-in restores every open tab after an idle sign-out, and a wrong password now says so.</li>
+<li><strong>Show on.</strong> Control Visibility uses simple checkboxes for desktop, tablet and phone.</li>
+<li><strong>Print.</strong> Printing works in Firefox and Safari, page counts no longer change with screen size, and page numbers are optional.</li>
+<li><strong>Storyraise Video and Send.</strong><ul>
+<li>Smooth scene transitions and four new video templates.</li>
+<li>Add a whole constituent list from the Send dialog.</li>
+<li>Video emails include your message, a preview GIF, a Watch button and your sign-off.</li>
+<li>Per-organization email limits pause a send automatically if it starts to bounce.</li>
+</ul>
+</li>
+<li><strong>Raiser&#39;s Edge NXT.</strong> Clearer guidance on choosing your environment and enabling Storyraise before you connect.</li>
+</ul>
+<h2>October 2026</h2>
+<ul>
+<li><strong>The new Storyraise Video.</strong> Video now runs inside the Storyraise app with a simpler editor, and it&#39;s on for every Video account.<ul>
+<li>Scene layouts for phone and square.</li>
+<li>Captions, music and photo scenes.</li>
+<li>Social versions and an MP4 download.</li>
+<li>Campaigns.</li>
+<li>A handoff to Storyraise Send.</li>
+<li>See <a href="/docs/storyraise-video/what-is-storyraise-video/">Storyraise Video</a>.</li>
+</ul>
+</li>
+<li><strong>Two-way CRM sync.</strong> Raiser&#39;s Edge NXT write-back is available to every customer, on par with Salesforce, and Raiser&#39;s Edge NXT can now sync several lists. EveryAction is ready to connect, and DonorPerfect imports, gift sync and API-key connection are fixed.</li>
+<li><strong>Data Mapping.</strong><ul>
+<li>See match rates, repeated rows and households.</li>
+<li>Review sample reports after a save.</li>
+<li>Get warned when people have more items than the report shows.</li>
+<li>Flag people who already exist under another email.</li>
+<li>Refresh a table in place.</li>
+<li>Match photos to people by file name.</li>
+</ul>
+</li>
+<li><strong>Data Health.</strong> Pre-send checks for names, greetings and addresses, and confidence levels for possible duplicates (Precision).</li>
+<li><strong>Account security.</strong> Admins can set the sign-out after inactivity (15, 30 or 60 minutes), and sign-in supports a text-message second step.</li>
+<li><strong>Images and fonts.</strong> Images get a Shape option (original, rounded or circle). The font picker lists Brand Kit fonts first, and Basic blocks have Show header and Show footer switches.</li>
+<li><strong>Print-ready PDFs.</strong> The PDF builder exports at 300 DPI for print, and report PDFs get a print layout pass.</li>
+<li><strong>Analytics.</strong> See your most-read sections and the links readers clicked. Analytics now follow a report through a title change.</li>
+<li><strong>Reading.</strong> Links to another page of the same report stay in the report. Background photos are sharper on standard monitors, and tablet and phone text settings take effect.</li>
+<li><strong>Insights AI.</strong> Questions and AI summaries ask for consent and send only what they need.</li>
+</ul>
+<h2>September 2026</h2>
+<ul>
+<li><strong>Data Mapping in a chat.</strong> Describe your data and import it through a guided chat that sets up constituents, tables and photos for you.</li>
+<li><strong>Donor Signals.</strong> Server-side scoring, giving health and one-click follow-ups, organized around the work, with dollar amounts on every tile (accounts with Donor Signals).</li>
+<li><strong>Nightly sync for every CRM.</strong> Constituents re-sync every night from every connected CRM, not only Salesforce.</li>
+<li><strong>Connections.</strong><ul>
+<li>Disconnect an integration.</li>
+<li>Delete the records a disconnected CRM left behind.</li>
+<li>Salesforce asks which contacts to sync when you connect, and can sync several lists.</li>
+</ul>
+</li>
+<li><strong>Faster Constituents.</strong> The Constituents tab loads page by page, and personalized links no longer load your whole list.</li>
+<li><strong>A sample to start from.</strong> New accounts begin with a working personalized sample report.</li>
+<li><strong>Design tools for everyone.</strong> The Custom Design block and Browse backgrounds are open to all accounts, and stock icons come from a larger icon library.</li>
+<li><strong>Hidden folders.</strong> Limit a folder to the people who need it (organizations using roles).</li>
+<li><strong>Smaller fixes.</strong><ul>
+<li>Portrait now flips the PDF page, not just the preview.</li>
+<li>Link previews show your cover image at the right size.</li>
+<li>The template gallery is grouped the way our site is.</li>
+</ul>
+</li>
+</ul>
+<h2>August 2026</h2>
+<ul>
+<li><strong>Poll blocks.</strong> Ask your supporters what they think with single- or multiple-choice polls styled to match. Answers collect under Poll Results in the report&#39;s Insights, ready to export, and you decide whether voters see everyone&#39;s results.</li>
+<li><strong>Tools for the busywork before a send.</strong> Preflight a report, export a personalized PDF for every constituent, and build report links or QR codes in bulk. Data Health and reader preview come with Precision.</li>
+</ul>
+<h2>July 2026</h2>
+<ul>
+<li><strong>Share and promote.</strong> Publishing opens a launch page: copy your link, download a QR code, create a personalized email link, and make a social image and email banner from your report.</li>
+<li><strong>Charts with variables.</strong> Bind a chart to constituent fields or a collection, so every reader sees their own numbers.</li>
+<li><strong>Richer chart styling.</strong> Add prefixes and suffixes like $ or %, choose font colors for every visual, and give word clouds a title.</li>
+<li><strong>More accessible reading.</strong> Published reports work with screen readers and keyboards.</li>
+</ul>
+<h2>June 2026</h2>
+<ul>
+<li><strong>Connections and Donor Signals.</strong> Connect Salesforce, Givebutter, Donorbox, Fundraise Up, Mailchimp, CiviCRM and more. Data syncs every day, and Donor Signals shows which relationships are gaining momentum.</li>
+<li><strong>Redesigned navigation.</strong> The sidebar groups everything into Create, Audience, Insights and Toolkit.</li>
+<li><strong>Reimagined Insights.</strong> The Numbers gives highlights and trends at a glance, and The Story tells the narrative behind them.</li>
+<li><strong>AI performance summaries.</strong> Get a plain-language summary of how your report is doing, ready to export to PDF.</li>
+<li><strong>Video in story and letter blocks.</strong> Video Left and Video Right layouts put a video beside your words.</li>
+<li><strong>Gallery layouts.</strong> Carousel and slideshow galleries, plus a Divider element.</li>
+<li><strong>Brand Kit default fonts.</strong> Set your heading and body fonts once, and new templates arrive in your style.</li>
+</ul>
+<h2>May 2026</h2>
+<ul>
+<li><strong>Video upload overhaul.</strong> Uploads resume after a dropped connection, show their progress, detect the aspect ratio and can be swapped anytime.</li>
+<li><strong>Deeper engagement analytics.</strong> See which sections hold attention, where readers are, when they engage and who&#39;s leaning in.</li>
+</ul>
+<h2>April 2026</h2>
+<ul>
+<li><strong>Infographics.</strong> A visuals block with its own editor for colors, labels, word clouds and chart types.</li>
+</ul>
+<h2>Security and reliability</h2>
+<p>We ship security, privacy and reliability improvements every month, including regular dependency updates and access reviews. We don&#39;t list each one here. For how we protect your data, see <a href="/docs/resources/security-and-data/">Security and data</a>.</p>
+
+
+        <hr />
+
+        <p style="font-size:0.85rem; color:var(--text-faint);">Need help? <a href="https://storyraise.com/support">Contact our support team</a>.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="https://storyraise.com">storyraise.com</a>
+      <a href="https://storyraise.com/support">Support</a>
+      <a href="/docs/resources/security-and-data/">Security &amp; data</a>
+      <a href="/docs/resources/accessibility-conformance/">Accessibility</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://storyraise.com/privacy-policy">Privacy Policy</a>
+      <a href="https://storyraise.com/terms-conditions">Terms &amp; Conditions</a>
+    </div>
+    <div class="footer-meta">&copy; 2026 Storyraise Technology Inc.</div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="0ab64dab" data-engine-v="676be165" defer></script>
+</body>
+</html>
