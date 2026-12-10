@@ -16,11 +16,9 @@ Every block is built to adapt: columns stack, images scale, and the navigation m
 
 ## Preview and adjust for phones and tablets
 
-The top bar's **View** buttons switch the canvas between desktop, tablet, phone, and PDF:
-
-1. Click the phone icon (**View and adjust styles for mobile**) or the tablet icon.
+1. Click **Mobile** (or **Tablet**) in the device switch in the middle of the top bar.
 2. Scroll your report as a phone or tablet reader would.
-3. Select anything that looks off and adjust it. In tablet or phone view, the change applies to that device only, so the desktop layout is unaffected.
+3. Select anything that looks off, such as text that's too big or spacing that's too wide, and change it in the sidebar. The change applies to that device only, so your desktop design is unaffected.
 
 What you can set separately for each device:
 
@@ -34,9 +32,11 @@ Fonts are the exception: a font you choose applies on every device.
 
 Some settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**.
 
+For the full picture, including the PDF and undoing changes, see [Editing for each device](editing-for-each-device.md).
+
 ## Showing a block on some devices only
 
-To show a block on desktop but not phones (or the other way round), select it and use the **Control Visibility** card in the sidebar. Under **Show on**, tick **Desktop**, **Tablet**, **Mobile**, and **PDF** as needed. A note under the editor's title, such as **Only on Mobile**, reminds you it's limited. See [PDF and print](../distribution-and-engagement/pdf-export.md).
+To show a block on desktop but not phones (or the other way round), select it and use **Control Visibility** in the sidebar, or the eye at the end of the device switch. See [Hiding content on a device](editing-for-each-device.md#hiding-content-on-a-device).
 
 ## What to check in mobile view
 

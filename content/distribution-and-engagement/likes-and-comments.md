@@ -10,6 +10,8 @@ last_reviewed: 2026-12-01
 
 Let readers like your report with one tap and send your team a private note. Notes come to you by email and in the report's Analytics, never shown publicly.
 
+<video controls preload="metadata" poster="/assets/img/howto/likes-and-comments-poster.jpg" src="/assets/img/howto/likes-and-comments.mp4"><track kind="captions" src="/assets/img/howto/likes-and-comments.en.vtt" srclang="en" label="English"></video>
+
 ## What readers see
 
 When likes and comments are on, the published report shows a small **Feedback** panel. By default it reads **What did you think?** with an **I liked this** button. After a like, readers can add a note and click **Send**.
