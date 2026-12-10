@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.770
+Desktop: the story sits beside its photo.
+
+2
+00:00:02.770 --> 00:00:05.200
+On Mobile, the photo comes first
+and fills the whole screen.
+
+3
+00:00:05.200 --> 00:00:09.860
+Select the Story block. This setting
+is the same on all devices.
+
+4
+00:00:09.860 --> 00:00:13.750
+Edit on Desktop: set Content Stack Order
+(Mobile) to Content First.
+
+5
+00:00:13.750 --> 00:00:16.754
+Back on Mobile, the story comes first,
+then the photo.
+

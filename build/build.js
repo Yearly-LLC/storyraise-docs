@@ -152,7 +152,7 @@ const SECTIONS = [
       'images-and-videos', 'creating-infographics', 'build-a-line-chart',
       'adding-a-poll', 'adding-a-quiz', 'embedding-a-collect-form',
       'image-sizes-and-dimensions', 'ai-content-generation',
-      'reordering-sections', 'navigation-options', 'mobile-optimization',
+      'reordering-sections', 'navigation-options', 'editing-for-each-device', 'mobile-optimization',
       'review-comments', 'accessibility',
     ],
   },

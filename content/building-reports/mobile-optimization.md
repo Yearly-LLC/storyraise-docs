@@ -15,15 +15,13 @@ Every block is built to adapt: columns stack, images scale, and the navigation m
 
 ## Preview and adjust for mobile
 
-The builder includes a mobile preview — **view and adjust styles for mobile**:
-
-1. In the top bar's **View** buttons, click the phone icon to switch the canvas to the mobile view.
+1. Click **Mobile** in the device switch in the middle of the top bar.
 2. Scroll your report as a phone reader would.
-3. Select text that's too big or too tight and set its **Size** and **Line Height**. In mobile view, these two settings apply to phones only, so the desktop layout is unaffected.
+3. Select anything that looks wrong, such as text that's too big or spacing that's too wide, and change it in the sidebar. Changes made on Mobile apply to phones only, so your desktop design is unaffected.
 
-<!-- TEAM REVIEW: the mobile text panel also shows Letter Spacing, Weight, and Justification (data-letter-spacing-m / data-font-weight-m / data-text-align-m, app.js ~6395), but nothing in css/report-base.css reads those attributes, so they have no effect on phones. Documented only Size and Line Height. Fix the traits or hide them? -->
+For the full picture, including Tablet, the PDF, and undoing changes, see [Editing for each device](editing-for-each-device.md).
 
-Some other settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**, and any element's **Show on...** setting can limit it to one device (including **Mobile Only** content).
+Some other settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**, and any block or element can be hidden on a device with **Control Visibility** (see [Hiding content on a device](editing-for-each-device.md#hiding-content-on-a-device)).
 
 ## What to check in mobile view
 

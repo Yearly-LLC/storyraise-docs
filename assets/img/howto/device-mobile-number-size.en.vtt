@@ -1,0 +1,28 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.760
+Desktop: the total fits on one line.
+
+2
+00:00:02.760 --> 00:00:05.210
+On Mobile, the same size breaks
+the number in two.
+
+3
+00:00:05.210 --> 00:00:07.360
+Select the number: Mobile still
+uses the Desktop Size, 120.
+
+4
+00:00:07.360 --> 00:00:09.940
+Type a smaller Size, just for Mobile.
+
+5
+00:00:09.940 --> 00:00:12.980
+Now the total fits on a phone.
+
+6
+00:00:12.980 --> 00:00:15.278
+Desktop keeps its own Size: still 120.
+

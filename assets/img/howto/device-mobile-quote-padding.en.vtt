@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.790
+Desktop: wide side padding frames the quote.
+
+2
+00:00:02.790 --> 00:00:05.280
+On Mobile, the same padding squeezes it
+to a word or two per line.
+
+3
+00:00:05.280 --> 00:00:07.440
+Select the quote: Mobile still uses
+the Desktop padding, 100.
+
+4
+00:00:07.440 --> 00:00:11.190
+Set Left and Right Padding to 0,
+just for Mobile.
+
+5
+00:00:11.190 --> 00:00:14.220
+The quote reads naturally on a phone.
+
+6
+00:00:14.220 --> 00:00:16.517
+Desktop keeps its own padding: still 100.
+

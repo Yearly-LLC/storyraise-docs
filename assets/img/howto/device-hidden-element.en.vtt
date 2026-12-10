@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.580
+On Desktop, the block has a
+Make a Contribution button.
+
+2
+00:00:02.600 --> 00:00:04.380
+Click Mobile: the button is hidden there.
+
+3
+00:00:04.400 --> 00:00:06.450
+The sidebar note lists what's hidden
+in this block.
+
+4
+00:00:06.480 --> 00:00:08.900
+In the canvas, a dashed line with its name
+marks the hidden button.
+
+5
+00:00:08.930 --> 00:00:11.850
+Click it: the switch moves to Desktop,
+with the button selected and ready to edit.
