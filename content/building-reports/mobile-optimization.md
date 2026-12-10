@@ -1,8 +1,9 @@
 ---
 title: Mobile optimization
+keywords: mobile, phone, tablet, responsive, device, control visibility, show on, mobile only, font size, weight, justification
 section: Building Reports
 status: draft
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Mobile optimization
@@ -13,15 +14,29 @@ Many of your readers will open your report on a phone — often from an email or
 
 Every block is built to adapt: columns stack, images scale, and the navigation menu collapses into a mobile dropdown. You don't build a separate mobile version.
 
-## Preview and adjust for mobile
+## Preview and adjust for phones and tablets
 
-1. Click **Mobile** in the device switch in the middle of the top bar.
-2. Scroll your report as a phone reader would.
-3. Select anything that looks wrong, such as text that's too big or spacing that's too wide, and change it in the sidebar. Changes made on Mobile apply to phones only, so your desktop design is unaffected.
+1. Click **Mobile** (or **Tablet**) in the device switch in the middle of the top bar.
+2. Scroll your report as a phone or tablet reader would.
+3. Select anything that looks off, such as text that's too big or spacing that's too wide, and change it in the sidebar. The change applies to that device only, so your desktop design is unaffected.
 
-For the full picture, including Tablet, the PDF, and undoing changes, see [Editing for each device](editing-for-each-device.md).
+What you can set separately for each device:
 
-Some other settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**, and any block or element can be hidden on a device with **Control Visibility** (see [Hiding content on a device](editing-for-each-device.md#hiding-content-on-a-device)).
+- **Text** — **Size**, **Line Height**, **Weight**, and **Justification**, plus **Letter Spacing** on tablets.
+- **Colors** — text, background, icon, overlay, and border colors.
+- **Spacing and size** — padding, margins, width, height, gaps, and corner roundness.
+- **Images** — the **Size** card and **Pin to Block**. See [Images and videos](images-and-videos.md).
+- **Charts** — **Phone Layout** and font size for bar, pie, and donut charts. See [Creating infographics](creating-infographics.md).
+
+Fonts are the exception: a font you choose applies on every device.
+
+Some settings are mobile-specific by design — for example, the Intro block has **Reduce height on mobile?**.
+
+For the full picture, including the PDF and undoing changes, see [Editing for each device](editing-for-each-device.md).
+
+## Showing a block on some devices only
+
+To show a block on desktop but not phones (or the other way round), select it and use **Control Visibility** in the sidebar, or the eye at the end of the device switch. See [Hiding content on a device](editing-for-each-device.md#hiding-content-on-a-device).
 
 ## What to check in mobile view
 

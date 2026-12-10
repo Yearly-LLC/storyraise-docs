@@ -2,8 +2,8 @@
 title: Starting a report on brand
 section: Building Reports
 status: draft
-keywords: new report, create report, starter report, empty report, template, use this template, brand colors, palette, font pair, standard colors, storyraise fonts, template colors, template fonts, as designed, recolor, edit in brand kit, your brand isn't applied
-last_reviewed: 2026-10-12
+keywords: new report, create report, starter report, empty report, template, quick look, colors and fonts, use this template, brand colors, palette, font pair, standard colors, storyraise fonts, template colors, template fonts, as designed, recolor, edit in brand kit, your brand isn't applied
+last_reviewed: 2026-12-01
 ---
 
 # Starting a report on brand
@@ -40,27 +40,21 @@ For a starter report, the preview on the left updates as you change the cards. A
 
 ## Templates
 
-Open a template in the gallery and the detail panel shows the same choices. Here, the alternative to your brand is the template's own look: **Template colors** and **Template fonts**, both marked **As designed**.
+Click a template in the gallery to open **Quick look**. Its **Colors and fonts** panel shows the same choices. Here, the alternative to your brand is the template's own look: **Template colors** and **Template fonts**, both marked **As designed**.
 
-![A template detail panel with the Harbor classic palette and Classic fonts selected. The preview is recolored navy and shows a "Shown in your fonts" badge](/assets/img/howto/brandkit_template_brand.jpg)
+The preview shows the template with your choices applied, and the line under the cards says what will be applied, such as "Harbor classic and Classic will be applied." Click **Template colors** to compare it with the original.
 
-The preview shows the template with your choices applied, and a **Shown in your fonts** badge appears while your fonts are in use. Click **Template colors** to compare it with the original:
-
-![The same template with Template colors selected: the preview returns to its original purple and the summary reads "Classic will be applied."](/assets/img/howto/brandkit_template_own_colors.jpg)
-
-When you click **Use this template**, your palette is mapped onto the template's design — dark areas take your dark color, buttons take your button color, and so on — and the copy opens in the builder already on brand. **Open full preview** opens a full-page preview that uses the same choices.
+When you click **Use this template**, your palette is mapped onto the template's design — dark areas take your dark color, buttons take your button color, and so on — and the copy opens in the builder already on brand. **Open full preview** opens a full-page preview that uses the same choices. See [Using templates](using-templates.md).
 
 ### Templates that keep their own colors
 
-A few templates are designed around fixed colors and can't be recolored. For those, the Colors cards are replaced with a note:
-
-![A template panel showing "This template keeps its own colors, so your palette can't be applied. Your brand colors are still pinned in the builder." above the Fonts cards](/assets/img/howto/brandkit_template_keeps_colors.png)
+A few templates are designed around fixed colors and can't be recolored. For those, the color cards are replaced with a note: *This template keeps its own colors, so your palette can't be applied. Your brand colors are still pinned in the builder.*
 
 Your fonts can still be applied, and once you're in the builder you can still color any element with your brand colors from its color picker.
 
 ## If your brand kit is empty
 
-With no brand colors, palettes, or font pairs, there's nothing to apply yet. The panel offers only **Standard colors**, hides the Fonts cards, and says **Your brand isn't applied to this report.**
+With no brand colors, palettes, or font pairs, there's nothing to apply yet. The panel offers only **Standard colors**, hides the Fonts cards, and says **Your brand isn't applied to this report.** (In a template's Quick look you'll see **Template colors** and **Template fonts** instead, with a link to **Add your colors and fonts in Brand Kit**.)
 
 ![The New report panel with only a Standard colors card and the message "Your brand isn't applied to this report."](/assets/img/howto/brandkit_starter_no_brand.png)
 
@@ -79,12 +73,12 @@ The report is still created normally — with Storyraise's standard colors and f
 
 The report takes its own copy of these choices. Later changes to the brand kit don't change it.
 
-Your logo isn't placed automatically. Add it in the builder from the sidebar's **Assets** tab, under **Your Logos**.
+Your logo isn't placed automatically. Add it in the builder from the sidebar's **Assets** tab, under **Your logos**.
 
 ## Changing your mind later
 
-- **Colors:** in the builder, open **⋯ → Styles → More color palettes** and pick any palette under **Your Palettes**. See [Report palettes](report-palettes.md).
-- **Fonts:** in the builder, set **Heading Font** and **Body Font** under **⋯ → Styles**. See [Font pairs](font-pairs.md).
+- **Colors:** in the builder, open **Block styles** (the palette icon beside the search box in the **Blocks** panel) and pick any palette under **Colors**. See [Report palettes](report-palettes.md).
+- **Fonts:** in the same panel, pick a font pair under **Fonts**, or choose **Custom fonts**. See [Font pairs](font-pairs.md).
 - **Brand colors** are one click away for any element: select it in the builder, open its color picker, and pick from the **Your brand colors** row.
 
 ## Related

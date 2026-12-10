@@ -2,7 +2,7 @@
 title: Organization settings
 section: Account & Settings
 status: draft
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Organization settings
@@ -15,6 +15,10 @@ Open **Account** and stay on the **General** tab. Under **Your Org Info** you'll
 
 - **Organization Name** — how your organization is identified across Storyraise. Owners and Admins (anyone who can edit organization settings) can change it here and click **Save name**.
 - **Custom URL** — your reports' web address, `your-organization.yearly.report`. This address appears in every report link you've shared, so changing it would break links already sent. It isn't self-service: click **Ask us to change it** and we'll be in touch and take care of the links.
+
+## Sign-out after inactivity
+
+On the same **General** tab, Owners and Admins can set how long Storyraise waits before signing an idle person out: **15 minutes (recommended)**, **30 minutes**, or **60 minutes**. It applies to everyone in your organization. See [Your profile and security](profile-and-security.md).
 
 ## Your brand
 

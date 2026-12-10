@@ -147,11 +147,12 @@ const SECTIONS = [
     icon: 'edit_document',
     order: [
       'using-templates', 'brand-kit', 'report-palettes', 'font-pairs',
-      'brand-kit-and-new-reports', 'adding-sections', 'editing-content',
-      'element-bar', 'fonts-and-colors', 'donor-lists',
+      'brand-kit-and-new-reports', 'adding-sections', 'block-library',
+      'interactive-and-media-blocks', 'editing-content',
+      'element-bar', 'fonts-and-colors', 'looks', 'donor-lists',
       'images-and-videos', 'creating-infographics', 'build-a-line-chart',
       'adding-a-poll', 'adding-a-quiz', 'embedding-a-collect-form',
-      'image-sizes-and-dimensions', 'ai-content-generation',
+      'connecting-data-to-a-section', 'image-sizes-and-dimensions', 'ai-content-generation',
       'reordering-sections', 'navigation-options', 'editing-for-each-device', 'mobile-optimization',
       'review-comments', 'accessibility',
     ],
@@ -163,10 +164,9 @@ const SECTIONS = [
     icon: 'send',
     order: [
       'sharing-reports', 'pdf-export', 'embedding-in-wordpress', 'personalized-links',
-      'proofing-personalized-reports', 'email-distribution',
-      'sms-distribution', 'analytics-overview', 'tracking-engagement', 'likes-and-comments',
-      'analytics-exclusion',
-      'understanding-report-metrics', 'acting-on-analytics', 'reporting-to-leadership',
+      'proofing-personalized-reports', 'email-distribution', 'email-sending-limits',
+      'sms-distribution', 'analytics-overview', 'tracking-engagement', 'analytics-exclusion',
+      'understanding-report-metrics', 'likes-and-comments', 'acting-on-analytics', 'reporting-to-leadership',
       'analytics-for-older-reports', 'video-analytics',
     ],
   },
@@ -184,11 +184,12 @@ const SECTIONS = [
   {
     dir: 'storyraise-video',
     label: 'Storyraise Video',
-    blurb: 'Record one thank-you and send a personalized version to every donor, by name.',
+    blurb: 'Record one video and send a personalized version to every constituent, by name — then see who watched.',
     icon: 'videocam',
     order: [
-      'what-is-storyraise-video', 'creating-a-video-message', 'recording-your-video',
-      'scenes-and-personalization', 'sending-and-recipients',
+      'what-is-storyraise-video', 'creating-a-video-message', 'thanking-a-constituent',
+      'recording-your-video', 'scenes-and-personalization', 'sending-and-recipients',
+      'managing-your-videos',
     ],
   },
   {
@@ -222,7 +223,7 @@ const SECTIONS = [
     blurb: 'What makes a report people finish, plus FAQs, accessibility, security, and notes for your IT team.',
     icon: 'menu_book',
     order: [
-      'best-practices', 'faq', 'accessibility', 'accessibility-conformance',
+      'whats-new', 'best-practices', 'faq', 'accessibility', 'accessibility-conformance',
       'security-and-data', 'network-requirements',
     ],
   },
@@ -825,7 +826,8 @@ function buildSearchPage() {
 // /docs/building-reports/creating-visualizations/ moved to .../creating-infographics/
 // when Visualizations were renamed. Both old URLs survive as hand-written redirect
 // stubs so existing links, bookmarks and search results keep working.
-// storyraise-analytics/, automated-donor-journeys/ and donor-signals/ hold hand-written
+// storyraise-analytics/, automated-donor-journeys/, donor-signals/, personalization/
+// and collect-stories/ hold hand-written
 // landing pages (video and page sources in tools/<slug>). Listing them here gets their
 // /docs/ links checked; they sit outside docs/, so the orphan check never sees them.
 const HAND_MAINTAINED = new Set([
@@ -834,6 +836,8 @@ const HAND_MAINTAINED = new Set([
   'storyraise-analytics/index.html',
   'automated-donor-journeys/index.html',
   'donor-signals/index.html',
+  'personalization/index.html',
+  'collect-stories/index.html',
 ]);
 
 const problems = [];
@@ -947,6 +951,24 @@ for (const section of SECTIONS) {
   }
 
   console.log(`${section.label}: ${section.articles.length} articles`);
+}
+
+// The hand-written landing pages (tour video + interactive demo) are searchable
+// too. Title and description come from the page itself, so the page stays the
+// only copy; keywords are the questions people type when looking for them.
+const LANDING_SEARCH = [
+  { dir: 'storyraise-analytics', section: 'Sharing & Analytics', keywords: ['analytics', 'demo', 'video', 'tour', 'who read my report'] },
+  { dir: 'automated-donor-journeys', section: 'Sharing & Analytics', keywords: ['automation', 'journey', 'email platform', 'new donor', 'welcome'] },
+  { dir: 'donor-signals', section: 'Sharing & Analytics', keywords: ['donor signals', 'demo', 'video', 'tour', 'outreach', 'health'] },
+  { dir: 'personalization', section: 'Sharing & Analytics', keywords: ['personalization', 'personalized', 'merge tags', 'variables', 'show when', 'giving level', 'constituents', 'preview as', 'demo', 'video', 'tour'] },
+  { dir: 'collect-stories', section: 'Storyraise Collect', keywords: ['collect', 'stories', 'form', 'photos', 'repeater', 'repeat when', 'student stories', 'demo', 'video', 'tour'] },
+];
+for (const l of LANDING_SEARCH) {
+  const html = fs.readFileSync(path.join(ROOT, l.dir, 'index.html'), 'utf8');
+  const title = (html.match(/<title>([^<|]*)/) || [])[1];
+  const description = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1];
+  if (!title || !description) { problems.push(`${l.dir}/index.html: no <title> or meta description for search`); continue; }
+  searchIndex.push({ title: title.trim(), description, section: l.section, url: `/${l.dir}/`, keywords: l.keywords, body: description });
 }
 
 buildHome();

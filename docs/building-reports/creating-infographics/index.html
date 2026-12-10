@@ -147,9 +147,12 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
+      <li><a href="/docs/building-reports/looks/">Looks</a></li>
       <li><a href="/docs/building-reports/donor-lists/">Donor lists and honor rolls</a></li>
       <li><a href="/docs/building-reports/images-and-videos/">Images and videos</a></li>
       <li><a href="/docs/building-reports/creating-infographics/" class="active" aria-current="page">Creating infographics</a></li>
@@ -157,13 +160,14 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
       <li><a href="/docs/building-reports/editing-for-each-device/">Editing for each device</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -177,12 +181,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
-      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -210,9 +215,11 @@
       <li><a href="/docs/storyraise-video/">Overview</a></li>
       <li><a href="/docs/storyraise-video/what-is-storyraise-video/">What is Storyraise Video?</a></li>
       <li><a href="/docs/storyraise-video/creating-a-video-message/">Creating a video message</a></li>
+      <li><a href="/docs/storyraise-video/thanking-a-constituent/">Thanking a constituent</a></li>
       <li><a href="/docs/storyraise-video/recording-your-video/">Recording your video</a></li>
       <li><a href="/docs/storyraise-video/scenes-and-personalization/">Scenes and personalization</a></li>
-      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending and recipients</a></li>
+      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a></li>
+      <li><a href="/docs/storyraise-video/managing-your-videos/">Managing your videos</a></li>
     </ul>
   </details>
   <details class="sidenav-group">
@@ -267,6 +274,7 @@
     <summary>Best Practices &amp; Reference</summary>
     <ul>
       <li><a href="/docs/resources/">Overview</a></li>
+      <li><a href="/docs/resources/whats-new/">What's new</a></li>
       <li><a href="/docs/resources/best-practices/">Best practices</a></li>
       <li><a href="/docs/resources/faq/">Frequently asked questions</a></li>
       <li><a href="/docs/resources/accessibility/">Accessibility at Storyraise</a></li>
@@ -330,6 +338,7 @@
 <li><strong>Reorder</strong> rows with the up and down arrows — handy for putting months, quarters, or ranked items in the right order.</li>
 </ul>
 <p>Give the whole graphic a heading with the <strong>Title</strong> field.</p>
+<p>On most List and Sequence templates, each row also has a <strong>Description</strong>. Press Enter in it to start a new line, so one step can list a few sub-points.</p>
 <h3>Importing data from a CSV</h3>
 <p>Chart templates (pie, donut, bar, column, and line) can also take their rows from a spreadsheet. Above the data rows, click <strong>Import CSV</strong> and choose a <code>.csv</code> file; <strong>See CSV format</strong> shows an example. The importer reads the first two columns, a name and a number, and skips any row missing either. Importing <strong>replaces</strong> the rows already in the chart. On bar and line charts, a header row fills in the X- and Y-axis titles if you haven&#39;t set them yourself. List, Sequence, and Word Cloud templates are entered by hand.</p>
 <h3>Personalizing a value</h3>
@@ -343,12 +352,23 @@
 <li><strong>Chart options</strong> vary by type — for example, pie and donut charts offer <strong>Show labels</strong>, <strong>Hide labels below (%)</strong>, and <strong>Show slice outline</strong>; bar and line charts add <strong>X-axis title</strong>, <strong>Y-axis title</strong>, and value or axis <strong>prefix/suffix</strong> (for a <code>$</code> or <code>k</code>).</li>
 </ul>
 <p>Storyraise also protects readability: if a text color would be invisible against the background, it&#39;s automatically nudged to a legible shade. For more on brand styling, see <a href="/docs/building-reports/brand-kit/">Brand kit</a> and <a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a>.</p>
+<h3>Legends</h3>
+<p>Pie, donut, bar, and column charts can show a legend (key). In the editor, turn on <strong>Show legend</strong>, choose <strong>Include values in legend</strong>, and set the <strong>Legend position</strong> — above, below, left, right, or over a corner of the chart — and the <strong>Legend layout</strong>.</p>
+<p>You can also move a legend on the canvas: select it and drag it. Dots show where it can go, and it snaps to the nearest one when you let go. With the legend selected, the sidebar has its own <strong>Position</strong>, <strong>Columns</strong>, <strong>Values</strong>, <strong>Font</strong>, and <strong>Size</strong> settings.</p>
 <div class="tip"><p><strong>Tip:</strong> Fewer data points read better. A chart with five or six clear categories tells a stronger story than one crammed with twenty.</p></div>
 <h2>The Infographics block</h2>
 <p>The <strong>Infographics</strong> block has a single layout: a heading and body text above an infographic. To show two infographics side by side, add a second <strong>Infographic</strong> element and drop it beside the first.</p>
 <h2>In PDF and on mobile</h2>
 <p>Infographics render as crisp vector graphics, so they stay sharp when a report is exported to PDF. Two settings apply to the PDF only — <strong>Vertical alignment</strong> (top, center, or bottom on the page) and <strong>Show page number</strong> — and they live on the block&#39;s traits alongside the infographic.</p>
 <p>On smaller screens, an infographic scales to the width of its column; you can also set the block&#39;s <strong>Width (%)</strong> to give it more or less room. See <a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a>.</p>
+<h3>Charts on phones</h3>
+<p>Bar, pie, and donut charts have a <strong>Mobile Optimizations</strong> card in the sidebar (&quot;How this chart reads on phones&quot;):</p>
+<ul>
+<li><strong>Phone Layout</strong> — for bar charts, <strong>Labels above bars</strong> or <strong>Labels beside bars</strong>; for pie and donut charts, <strong>Chart with key below</strong> or <strong>Shown as bars</strong>. Choose <strong>Off</strong> to keep the desktop drawing.</li>
+<li><strong>Values in Key</strong> (pie and donut) — <strong>Show</strong> or <strong>Hide</strong> the numbers in the key.</li>
+<li>In the phone view, <strong>Font Size (%)</strong> sets the chart&#39;s text size on phones only.</li>
+</ul>
+<p>New charts start with Phone Layout on. Charts made before it was added start with it off, so turn it on for older reports. Charts that use donor variables keep the desktop drawing on phones.</p>
 <h2>Next: build one</h2>
 <p>Ready to try it? Follow the step-by-step <a href="/docs/building-reports/build-a-line-chart/">Build a line chart</a> walkthrough to create your first infographic from scratch.</p>
 
@@ -376,6 +396,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="38676060" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="1bd6e1a1" data-engine-v="676be165" defer></script>
 </body>
 </html>

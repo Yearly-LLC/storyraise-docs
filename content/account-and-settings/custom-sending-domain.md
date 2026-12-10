@@ -3,7 +3,7 @@ title: Setting up a custom sending domain
 section: Account & Settings
 status: draft
 keywords: dns, spf, dkim, dmarc, cname, deliverability, godaddy, cloudflare, from address, unsubscribe
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Setting up a custom sending domain
@@ -15,6 +15,8 @@ When you send email through Storyraise Send, your messages go out from the email
 Open **Storyraise Send** ([send.storyraise.com](https://send.storyraise.com/channels/)) and go to **Setup Sending**, then choose the **Email** card. If your organization hasn't set up email yet, sending a report from the builder takes you to this page automatically.
 
 The setup has three steps: **Your existing address**, **Add DNS records**, and **Verify**.
+
+> **Verifying raises your sending limits.** Without a verified domain, your organization can send 100 emails a day. A newly verified domain allows 1,000 a day, rising to 5,000 a day after 30 days if few of your emails bounce. See [Email sending limits](../distribution-and-engagement/email-sending-limits.md).
 
 ## What you'll need
 

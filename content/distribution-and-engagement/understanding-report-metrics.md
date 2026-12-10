@@ -19,7 +19,7 @@ Analytics has two tabs:
 - **The Numbers** — every metric, chart, and list, for when you want the detail. That's what the rest of this page covers.
 - **The Story** — a plain-English summary of your report's performance: what stood out, people worth a follow-up, and ideas for next time. Download it as a PDF to read aloud in a staff meeting or share with your board.
 
-Reports with [likes and comments](likes-and-comments.md) turned on also get a **Reader Feedback** tab.
+Reports with likes and comments turned on also get a **Reader Feedback** tab — see [Reader likes and comments](likes-and-comments.md). To take the numbers out of Storyraise, use **Export** on The Numbers — see [Analytics overview](analytics-overview.md).
 
 ## Highlights
 
@@ -114,7 +114,7 @@ Times are shown in your own time zone, so "Evening" means evening where *you* ar
 
 ## Most Engaged Constituents (personalized reports only)
 
-**What it tells you:** Which *named* readers stood out on this specific report, based on attention, depth, and action. Storyraise gives each a zero- to three-star **Engagement Score** and may add intent badges for actions like clicking a donation link. Select **See more** for every constituent, with their reading time, how much of the report they read, sections, sessions, and link clicks.
+**What it tells you:** Which *named* readers stood out on this specific report, based on attention, depth, and action. Storyraise gives each a zero- to three-star **Engagement Score** and may add intent badges for actions like clicking a donation link. Select **See more** for every constituent, with their reading time, how much of the report they read, sections, sessions, and link clicks — and **Export CSV** to download the list.
 
 This list only appears when readers arrive through [personalized links](personalized-links.md). A report shared with a plain public link records all the same activity, but there are no names to attach it to — so no stars, no badges, and no constituent list.
 

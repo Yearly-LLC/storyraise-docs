@@ -147,9 +147,12 @@
       <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
       <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
       <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
       <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
       <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
       <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
+      <li><a href="/docs/building-reports/looks/">Looks</a></li>
       <li><a href="/docs/building-reports/donor-lists/">Donor lists and honor rolls</a></li>
       <li><a href="/docs/building-reports/images-and-videos/">Images and videos</a></li>
       <li><a href="/docs/building-reports/creating-infographics/">Creating infographics</a></li>
@@ -157,13 +160,14 @@
       <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
       <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
       <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
       <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
       <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
       <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
       <li><a href="/docs/building-reports/navigation-options/" class="active" aria-current="page">Navigation options</a></li>
       <li><a href="/docs/building-reports/editing-for-each-device/">Editing for each device</a></li>
       <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
-      <li><a href="/docs/building-reports/review-comments/">Review comments</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
       <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
     </ul>
   </details>
@@ -177,12 +181,13 @@
       <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
       <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
       <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
       <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
       <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
-      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
       <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
       <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
       <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
       <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
@@ -210,9 +215,11 @@
       <li><a href="/docs/storyraise-video/">Overview</a></li>
       <li><a href="/docs/storyraise-video/what-is-storyraise-video/">What is Storyraise Video?</a></li>
       <li><a href="/docs/storyraise-video/creating-a-video-message/">Creating a video message</a></li>
+      <li><a href="/docs/storyraise-video/thanking-a-constituent/">Thanking a constituent</a></li>
       <li><a href="/docs/storyraise-video/recording-your-video/">Recording your video</a></li>
       <li><a href="/docs/storyraise-video/scenes-and-personalization/">Scenes and personalization</a></li>
-      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending and recipients</a></li>
+      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a></li>
+      <li><a href="/docs/storyraise-video/managing-your-videos/">Managing your videos</a></li>
     </ul>
   </details>
   <details class="sidenav-group">
@@ -267,6 +274,7 @@
     <summary>Best Practices &amp; Reference</summary>
     <ul>
       <li><a href="/docs/resources/">Overview</a></li>
+      <li><a href="/docs/resources/whats-new/">What's new</a></li>
       <li><a href="/docs/resources/best-practices/">Best practices</a></li>
       <li><a href="/docs/resources/faq/">Frequently asked questions</a></li>
       <li><a href="/docs/resources/accessibility/">Accessibility at Storyraise</a></li>
@@ -301,26 +309,38 @@
 <h2>How report navigation works</h2>
 <p>Your report&#39;s <strong>table of contents</strong> — the ordered list of its sections — drives a navigation menu in the published report:</p>
 <ul>
-<li>On desktop, readers see a navigation bar of your sections.</li>
-<li>On mobile, the bar always collapses into a menu button at the top right of the screen.</li>
+<li>On desktop, readers see a menu of your sections.</li>
+<li>On mobile, the menu always collapses into a menu button at the top right of the screen.</li>
 <li>The current section is highlighted as readers move through the report.</li>
+<li><a href="/docs/building-reports/adding-sections/">Subsections</a> are indented under their section, on desktop and on phones.</li>
 </ul>
 <p>You don&#39;t build this menu by hand; it follows your sections automatically. Renaming or <a href="/docs/building-reports/reordering-sections/">reordering sections</a> updates it.</p>
-<h2>Section titles are menu labels</h2>
-<p>Each section&#39;s title is its label in the navigation menu. Keep titles short and scannable — &quot;Our Impact&quot; navigates better than &quot;A Look Back at Everything We Accomplished Together This Year.&quot; You can rename sections and change their thumbnails in <strong>Report settings</strong> (the gear in the top bar) on the <strong>Sections</strong> tab.</p>
+<h2>Section titles and pictures</h2>
+<p>Each section&#39;s title is its label in the navigation menu. Keep titles short and scannable — &quot;Our Impact&quot; navigates better than &quot;A Look Back at Everything We Accomplished Together This Year.&quot;</p>
+<p>To rename sections and change their pictures, open <strong>Report settings</strong> (the gear in the top bar) and go to the <strong>Sections</strong> tab. Click a section&#39;s picture to change it, or type a new name. You can also use the pencil on a section&#39;s thumbnail in the left bar (<strong>Edit name</strong>, <strong>Add/edit thumbnail</strong>).</p>
+<p>A section without a picture shows a numbered tile in your brand colors in the reader&#39;s menu and in the previous / next links — &quot;2&quot; for the second section, &quot;2.1&quot; for its first subsection. Add a picture any time and it replaces the tile.</p>
 <h2>Navigation settings</h2>
 <p>Open <strong>Report settings</strong> and go to the <strong>Navigation</strong> tab:</p>
+<p><img src="/assets/img/howto/report_settings_navigation.png" alt="Report settings on the Navigation tab: Show the section menu switched on, a Menu title field reading Sections, Where it sits on desktop with Top, Left, Right and Bottom, Previous / next links with Standard and Slim bar, and a Right-to-left layout switch"></p>
 <ul>
-<li><strong>Navigation title</strong> — the label on the navigation bar. Leave it blank for &quot;Sections&quot;; some reports prefer &quot;Table of Contents.&quot;</li>
-<li><strong>Show section navigation bar</strong> — turn the bar off entirely, on both desktop and mobile.</li>
-<li><strong>Navigation Bar Position</strong> — place the bar at the <strong>Top</strong>, <strong>Left</strong>, <strong>Right</strong>, or <strong>Bottom</strong> of the page on desktop.</li>
-<li><strong>Section thumbnails on the right (right-to-left)</strong> — for reports in right-to-left languages.</li>
-<li><strong>Section navigation footer</strong> — the Previous / Next links at the bottom of every section. <strong>Standard</strong> shows two full-bleed image cards; <strong>Slim bar</strong> is a single short strip with a thumbnail beside each title. Republish to apply a change to your live report.</li>
+<li><strong>Show the section menu</strong> — turn the menu off entirely, on both desktop and mobile.</li>
+<li><strong>Menu title</strong> — the label on the menu. Leave it blank for &quot;Sections&quot;; some reports prefer &quot;Table of Contents.&quot;</li>
+<li><strong>Where it sits on desktop</strong> — <strong>Top</strong>, <strong>Left</strong>, <strong>Right</strong>, or <strong>Bottom</strong>.</li>
+<li><strong>Previous / next links</strong> — the links at the bottom of every section. <strong>Standard</strong> shows two large image cards; <strong>Slim bar</strong> is one short strip with small thumbnails. Most templates in the gallery start with <strong>Slim bar</strong>; new starter and empty reports start with <strong>Standard</strong>.</li>
+<li><strong>Right-to-left layout</strong> — for languages like Arabic and Hebrew. It puts section thumbnails on the right.</li>
 </ul>
-<p>Every section in your report appears in the navigation; there&#39;s no setting to hide an individual section from it.</p>
+<p>Changes save as you make them. Republish to apply them to your live report.</p>
+<h2>Showing a section to some readers only</h2>
+<p>On the <strong>Precision</strong> plan, the <strong>Sections</strong> tab has a <strong>Who sees it</strong> button beside each section. Use it to show a section only to some constituents — for example, people who gave to a particular fund:</p>
+<ol>
+<li>Click <strong>Who sees it</strong> on the section.</li>
+<li>Under <strong>Show section when…</strong>, enter the <strong>Variable</strong> — a merge tag for a field on your constituent records, such as <code>@@fund_name@@</code>. Pick a <strong>Condition</strong> (<strong>is</strong>, <strong>is not</strong>, or <strong>contains</strong>) and type the <strong>Matching value</strong>. Separate several values with commas to match any of them.</li>
+<li>Click <strong>Done</strong>.</li>
+</ol>
+<p>Leave it blank and the section shows to everyone. When a reader doesn&#39;t match, the section is left out of their report and their menu. The rule is checked against the reader&#39;s own record, so it&#39;s meant for readers on a <a href="/docs/distribution-and-engagement/personalized-links/">personalized link</a> — check it with <strong>Preview as</strong> before you send.</p>
 <h2>Tips</h2>
 <ul>
-<li><strong>Aim for 5–9 menu items.</strong> If your report has fifteen sections, consider combining the supporting ones so the menu shows just the landmarks.</li>
+<li><strong>Aim for 5–9 menu items.</strong> If your report has fifteen sections, consider combining the supporting ones, or make them subsections, so the menu shows just the landmarks.</li>
 <li><strong>Check the mobile menu.</strong> Long section titles truncate sooner on phones — preview in mobile view. See <a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a>.</li>
 </ul>
 
@@ -348,6 +368,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="38676060" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="1bd6e1a1" data-engine-v="676be165" defer></script>
 </body>
 </html>

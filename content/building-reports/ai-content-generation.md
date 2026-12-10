@@ -2,28 +2,46 @@
 title: AI content generation
 section: Building Reports
 status: draft
-keywords: ai, gpt, generate, draft, write
-last_reviewed: 2026-10-15
+keywords: ai, gpt, generate, draft, write, build a block from your words, draft a block with ai, draft it, use my exact words, polish it, rewrite, keep, discard, remix
+last_reviewed: 2026-12-01
 ---
 
 # AI content generation
 
-Storyraise has AI built in to help with the hardest part of any report: the blank page. Use it to draft new blocks and to generate imagery — then make the results your own.
+Storyraise has AI built in to help with the hardest part of any report: the blank page. Use it to build new blocks from your words and to generate imagery — then make the results your own.
 
-## Draft a block with AI
+## Build a block from your words
 
-The **Compose** bar at the bottom of the canvas builds new blocks for the section you're working on. It shows when no element is selected.
+**Build a block from your words** sits at the bottom of the builder's **Blocks** panel. It writes new blocks for the section you're working on, and nothing is added until you keep it.
+
+![The Build a block from your words card: Start from… suggestions (Thank our donors, Show our impact, Tell one person's story, Where your gift goes, Ask for a gift), Size and Goes dropdowns, a "Describe a block or paste text" box, and the Add blank block button below](/assets/img/howto/blocks_ai_draft.png)
 
 **Describe a block**
 
-1. Click into **or describe a block you want to make here...** — or pick one of the suggested prompts that appear.
+1. Click into **Describe a block or paste text** — or pick a suggestion under **Start from…**. With a block selected, **Remix** rewrites that block instead.
 2. Describe the block — for example, *"Our youth mentorship program matched 120 students with mentors this year, with 94% reporting improved confidence."*
-3. Click **Add this block** (or press Enter). Storyraise drafts the block and adds it to the section.
-4. Edit the result like any other block — adjust the words, swap images, restyle.
+3. Optionally set **Size** (**Auto**, **1 block**, or **A section (2-4 blocks)**) and where it **Goes**.
+4. Click **Draft it**. The first time, Storyraise asks a few questions **About your organization**; answer them or click **Skip**.
 
 **Turn your own text into blocks**
 
-Already have the copy? Click **Paste your content**, paste your text into the window, and click **Add to section**. Storyraise lays your content out as report blocks.
+Paste a letter, a report excerpt, or bullet notes into the same box. Longer text — a few paragraphs, a list, or more than about 60 words — is treated as your own content rather than a description. Choose how to use it:
+
+- **Use my exact words** (the default) — your sentences go in as written; only headings are added.
+- **Polish it** — light edits for flow, with no new facts.
+
+You'll see an outline of the blocks first. Click **Back** to change it, or write the blocks. Paste up to about 2,000 words at a time.
+
+**Review the draft**
+
+The draft appears on the page with a review bar above it:
+
+- **Rewrite** makes it **Shorter**, **Warmer**, or **More formal**, or **Tell it what to change…**. **Back to previous version** undoes a rewrite.
+- **Check** lists things to confirm, such as facts the draft took from your organization's details.
+- **Phone** shows the draft at phone size. **Donor** shows it as a named donor, then as a donor with no name on file, so you can check any personalization.
+- **Keep** adds the draft to your report. **Discard** throws it away.
+
+> **Numbers come from you.** Storyraise removes any statistic, chart figure, name, or quote that isn't in what you typed or pasted, rather than invent one. If a number you expected is missing, add it to your description and draft again.
 
 ### Getting good drafts
 
@@ -41,4 +59,4 @@ A word of advice: for impact storytelling, real photos of your real work will al
 
 The AI works from what you type in your prompt and the context of your report. Prompts are processed through OpenAI's API. For questions about how AI providers handle your data, contact privacy@storyraise.com.
 
-<!-- TEAM REVIEW: confirm we can make this privacy claim as written, and adjust to match our actual data policy (text and image generation go to OpenAI via gpt_chat_completion / gpt_image). Entry points verified 2026-10-15: the old "Describe & Draft a New Section" bar is unreachable (env.is_section_builder_visible is never set true, app.js:4014/4921 commented out); the Compose bar ("describe a block" / "Paste your content") and the image "Generate Image" control (builder/index.html ~1702-1750, gpt-image-1-mini) are ungated. -->
+<!-- TEAM REVIEW: confirm we can make this privacy claim as written, and adjust to match our actual data policy (text and image generation go to OpenAI via gpt_chat_completion / gpt_image). Entry points verified 2026-12-01: block drafting is "Build a block from your words" (renamed from "Draft a block with AI" in PR #434) at the bottom of the Blocks panel (composer v2, on for every org, app.js COMPOSER_V2); the image "Generate Image" control is ungated. -->

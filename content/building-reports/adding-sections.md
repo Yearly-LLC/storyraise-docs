@@ -1,24 +1,34 @@
 ---
 title: Adding sections
-keywords: donor list, honor roll, recognition levels, giving levels, donor wall, acknowledgment, block types
+keywords: donor list, honor roll, recognition levels, giving levels, donor wall, acknowledgment, block types, classic blocks, subsection, add subsection, duplicate section, delete section, edit section, repeater, show header, show footer
 section: Building Reports
 status: draft
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-01
 ---
 
 # Adding sections
 
-Reports are built from **blocks** — an intro, a story, a stats spread, a donor list. Each block has its own layout and purpose, and you choose from a range of **block types** as you build. (A **section** is a chapter of your report, made up of one or more blocks; sections are what appear in your report's navigation.) This page covers the block types available and how to add them.
+Add sections and subsections to your report, fill them with blocks, and duplicate, delete, or rearrange them. Plus the 17 classic block types.
+
+Reports are built from **blocks** — an intro, a story, a stats spread, a donor list. Each block has its own layout and purpose. A **section** is a chapter of your report, made up of one or more blocks; sections are what appear in your report's navigation.
+
+## Add a section
+
+Click the **+** (**Add new section**) button under the section thumbnails on the left. It creates an empty section called "Untitled" and opens it.
+
+A section can also have **subsections** — one level of chapters inside it. Click the pencil on a section's thumbnail and choose **Add subsection**. In the published report's menu, subsections are indented under their section, and readers move through a section's subsections before the next section. Use **Show subsections** / **Hide subsections** in the left bar to expand or collapse them while you work.
 
 ## Add a block
 
-1. To start a new section, click the **+** (**Add new section**) button under the section thumbnails on the left. It creates an empty section called "Untitled" and opens it. To add to the section you're in, skip this step.
-2. Open the **Blocks** tab in the sidebar on the right. Each block type comes with a short description.
-3. Drag a block onto the canvas. It's added with placeholder content ready to edit. A section can hold as many blocks as you like.
+1. Open the section you want to add to.
+2. Open the **Blocks** tab in the sidebar on the right.
+3. Click a block to add it after the one you have selected, or drag it onto the canvas. It's added with sample content ready to edit. A section can hold as many blocks as you like.
 
-You can also let AI draft a block for you — describe what it's about and Storyraise builds an outline. See [AI content generation](ai-content-generation.md).
+The Blocks panel has more than 200 ready-made blocks, with search and categories — see [Finding and adding blocks](block-library.md). **Add blank block**, at the bottom of the panel, adds an empty block to build yourself. Or use **Build a block from your words** to have one written from a description or your own text — see [AI content generation](ai-content-generation.md).
 
-## Block types
+## The classic block types
+
+The **Classic** chip in the Blocks panel shows the original 17 block types:
 
 **Openers and narrative**
 
@@ -37,14 +47,14 @@ You can also let AI draft a block for you — describe what it's about and Story
 
 - **Stats** — showcase achievements using key figures
 - **Infographics** — infographics with lists, sequences, and comparisons (see [Creating infographics](creating-infographics.md))
-- **Poll/Quiz** — ask readers a question, or quiz them on the answer, on a page of its own (see [Adding a poll](adding-a-poll.md) and [Adding a quiz](adding-a-quiz.md))
+- **Poll** — ask readers a question, or quiz them on the answer, on a page of its own (see [Adding a poll](adding-a-poll.md) and [Adding a quiz](adding-a-quiz.md))
 
 **People and gratitude**
 
 - **Testimonial** — share praise from supporters to boost credibility
 - **People** — introduce your team to build trust
 - **Donor List** — acknowledge and celebrate your contributors
-- **Thank-You Note** — express gratitude directly
+- **Thank-you note** — express gratitude directly
 
 **Action**
 
@@ -52,18 +62,20 @@ You can also let AI draft a block for you — describe what it's about and Story
 
 **Flexible**
 
-- **Basic** — a flexible container with column-based layouts
+- **Basic** — a flexible container with column-based layouts. **Show header** and **Show footer** in its settings hide or show the block's header and footer areas; hiding keeps their content, so you can bring it back.
 - **Custom Design** — compose a canvas of photos, text, and shapes
-- **Repeater** — create repeating blocks and elements, useful for lists of similar items
 
-> **Note:** **Repeater** needs a Precision plan with Storyraise Collect active. It won't appear in the block list otherwise.
+> **Looking for the Repeater block?** Repeating content — one card per fund, gift, or story — is now set up in the builder's **Data** tab (Precision plan). See [Filling a section from your data](connecting-data-to-a-section.md). Repeaters already in your reports keep working.
 
-## Managing blocks
+## Managing blocks and sections
 
 - **Duplicate** or **delete** a single block: select it and use the buttons on [the element bar](element-bar.md). Deleted something by mistake? Use **Undo** in the top toolbar.
-- **Duplicate** or **delete** a whole section: open the **⋯** menu at the top of the builder and choose **Duplicate section** or **Delete section**.
-- **Reorder** your blocks and sections — see [Reordering sections](reordering-sections.md).
-- **Hide** a section from the report's navigation menu while keeping it in the report — see [Navigation options](navigation-options.md).
+- **Manage a whole section** from the pencil (**Edit section**) on its thumbnail in the left bar: **Add subsection**, **Add/edit thumbnail**, **Edit name**, **Look: …** (see [Looks](looks.md)), **Duplicate section**, or **Delete section**.
+- **Deleting a section that has subsections** deletes the subsections too. Storyraise asks first: click **Delete section and subsections** to confirm. Deleted sections can be restored, along with their subsections.
+- **Reorder** your blocks and sections, or move a section in or out of another — see [Reordering sections](reordering-sections.md).
+- **Show a section only to some readers** — on the Precision plan, **Report settings → Sections → Who sees it** shows a section only when a reader's data matches a rule. See [Navigation options](navigation-options.md).
+
+![The pencil menu open on a section thumbnail, listing Add subsection, Add/edit thumbnail, Edit name, Duplicate section and Delete section](/assets/img/howto/section_menu.png)
 
 ## Tips
 
