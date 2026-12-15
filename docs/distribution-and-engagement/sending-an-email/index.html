@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sending an email — Storyraise</title>
+  <meta name="description" content="When your email is ready in the editor, click Review &amp; send. Four steps follow: Preview, Recipients, Schedule, and Send info. Nothing is sent until you click…" />
+  <link rel="canonical" href="https://docs.storyraise.com/docs/distribution-and-engagement/sending-an-email/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#803BB1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#16131c" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Storyraise Knowledge Base" />
+  <meta property="og:title" content="Sending an email — Storyraise" />
+  <meta property="og:description" content="When your email is ready in the editor, click Review &amp; send. Four steps follow: Preview, Recipients, Schedule, and Send info. Nothing is sent until you click…" />
+  <meta property="og:url" content="https://docs.storyraise.com/docs/distribution-and-engagement/sending-an-email/" />
+  <meta property="og:image" content="https://docs.storyraise.com/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Storyraise Knowledge Base" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sending an email — Storyraise" />
+  <meta name="twitter:description" content="When your email is ready in the editor, click Review &amp; send. Four steps follow: Preview, Recipients, Schedule, and Send info. Nothing is sent until you click…" />
+  <meta name="twitter:image" content="https://docs.storyraise.com/assets/og-card.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Sending an email — Storyraise",
+  "description": "When your email is ready in the editor, click Review & send. Four steps follow: Preview, Recipients, Schedule, and Send info. Nothing is sent until you click…",
+  "url": "https://docs.storyraise.com/docs/distribution-and-engagement/sending-an-email/",
+  "inLanguage": "en-US",
+  "isPartOf": {
+    "@id": "https://docs.storyraise.com/#site"
+  },
+  "publisher": {
+    "@id": "https://storyraise.com/#org"
+  }
+}
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css?v=44e25550" />
+  <script>
+    // Apply the theme before first paint: stored choice, else system setting.
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem('theme'); } catch (e) {}
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      function apply(theme) { document.documentElement.setAttribute('data-theme', theme); }
+      apply(stored === 'dark' || stored === 'light' ? stored : (mq.matches ? 'dark' : 'light'));
+      mq.addEventListener('change', function (e) {
+        var s = null;
+        try { s = localStorage.getItem('theme'); } catch (err) {}
+        if (s !== 'dark' && s !== 'light') apply(e.matches ? 'dark' : 'light');
+      });
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo-group">
+      <a href="/" class="logo">
+        <img
+          class="logo-light"
+          src="/assets/logo-light.svg"
+          alt="Storyraise Knowledge Base — home"
+        />
+        <img class="logo-dark" src="/assets/logo-dark.svg" alt="" />
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+    <div class="nav-right">
+      <!-- NAV-SEARCH -->
+      <div class="search-wrap nav-search" id="searchWrap">
+        <svg class="search-icon" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" focusable="false"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+        <input
+          type="search"
+          id="searchInput"
+          role="combobox"
+          aria-haspopup="listbox"
+          placeholder="Search docs…"
+          autocomplete="off"
+          aria-label="Search the knowledge base"
+          aria-autocomplete="list"
+          aria-controls="searchDropdown"
+          aria-expanded="false"
+        />
+        <div class="search-dropdown" id="searchDropdown" role="listbox"></div>
+      </div>
+      <!-- /NAV-SEARCH -->
+      <input type="checkbox" id="navmenu" class="navmenu-cb" />
+      <label for="navmenu" class="navmenu-btn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </label>
+      <div class="nav-menu">
+      <a href="/search/" class="nav-link nav-menu-search">Search</a>
+      <a href="https://storyraise.com" class="nav-link">Home</a>
+      <a href="https://storyraise.com/support" class="nav-link">Support</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="https://app.storyraise.com" class="nav-cta">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LAYOUT: sidebar tree + main column -->
+  <div class="layout">
+    <input type="checkbox" id="navtoggle" class="navtoggle-cb" />
+
+    <!-- SIDEBAR -->
+    <aside class="sidenav-wrap">
+      <nav class="sidenav" aria-label="Documentation">
+  <details class="sidenav-group">
+    <summary>Getting Started</summary>
+    <ul>
+      <li><a href="/docs/getting-started/">Overview</a></li>
+      <li><a href="/docs/getting-started/what-is-storyraise/">What is Storyraise?</a></li>
+      <li><a href="/docs/getting-started/creating-your-first-report/">Creating your first report</a></li>
+      <li><a href="/docs/getting-started/first-report-in-90-minutes/">Your first report in 90 minutes</a></li>
+      <li><a href="/docs/getting-started/what-goes-in-an-annual-report/">What goes in an annual report</a></li>
+      <li><a href="/docs/getting-started/understanding-templates/">Understanding templates</a></li>
+      <li><a href="/docs/getting-started/publishing-and-sharing/">Publishing and sharing reports</a></li>
+      <li><a href="/docs/getting-started/report-folders/">Report folders</a></li>
+      <li><a href="/docs/getting-started/user-roles-and-permissions/">User roles and permissions</a></li>
+      <li><a href="/docs/getting-started/common-terminology/">Common terminology</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Building Reports</summary>
+    <ul>
+      <li><a href="/docs/building-reports/">Overview</a></li>
+      <li><a href="/docs/building-reports/using-templates/">Using templates</a></li>
+      <li><a href="/docs/building-reports/brand-kit/">Brand kit</a></li>
+      <li><a href="/docs/building-reports/report-palettes/">Report palettes</a></li>
+      <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
+      <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
+      <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
+      <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
+      <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
+      <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
+      <li><a href="/docs/building-reports/looks/">Looks</a></li>
+      <li><a href="/docs/building-reports/donor-lists/">Donor lists and honor rolls</a></li>
+      <li><a href="/docs/building-reports/images-and-videos/">Images and videos</a></li>
+      <li><a href="/docs/building-reports/creating-infographics/">Creating infographics</a></li>
+      <li><a href="/docs/building-reports/build-a-line-chart/">Build a line chart</a></li>
+      <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
+      <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
+      <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
+      <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
+      <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
+      <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
+      <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
+      <li><a href="/docs/building-reports/editing-for-each-device/">Editing for each device</a></li>
+      <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
+      <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group" open>
+    <summary>Sharing &amp; Analytics</summary>
+    <ul>
+      <li><a href="/docs/distribution-and-engagement/">Overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/sharing-reports/">Sharing reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/pdf-export/">PDF and print</a></li>
+      <li><a href="/docs/distribution-and-engagement/embedding-in-wordpress/">Embedding in WordPress</a></li>
+      <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
+      <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/building-an-email/">Building an email</a></li>
+      <li><a href="/docs/distribution-and-engagement/sending-an-email/" class="active" aria-current="page">Sending an email</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
+      <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
+      <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
+      <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
+      <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/video-analytics/">Video analytics</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Collect</summary>
+    <ul>
+      <li><a href="/docs/storyraise-collect/">Overview</a></li>
+      <li><a href="/docs/storyraise-collect/what-is-storyraise-collect/">What is Storyraise Collect?</a></li>
+      <li><a href="/docs/storyraise-collect/creating-a-collection/">Creating a collection</a></li>
+      <li><a href="/docs/storyraise-collect/form-field-types/">Form field types</a></li>
+      <li><a href="/docs/storyraise-collect/multi-step-forms/">Multi-step forms</a></li>
+      <li><a href="/docs/storyraise-collect/sharing-your-form/">Sharing your form</a></li>
+      <li><a href="/docs/storyraise-collect/what-respondents-experience/">What respondents experience</a></li>
+      <li><a href="/docs/storyraise-collect/consent-and-permissions/">Consent, releases, and dignity</a></li>
+      <li><a href="/docs/storyraise-collect/managing-responses/">Managing responses</a></li>
+      <li><a href="/docs/storyraise-collect/using-responses-in-a-report/">Using responses in a report</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Video</summary>
+    <ul>
+      <li><a href="/docs/storyraise-video/">Overview</a></li>
+      <li><a href="/docs/storyraise-video/what-is-storyraise-video/">What is Storyraise Video?</a></li>
+      <li><a href="/docs/storyraise-video/creating-a-video-message/">Creating a video message</a></li>
+      <li><a href="/docs/storyraise-video/thanking-a-constituent/">Thanking a constituent</a></li>
+      <li><a href="/docs/storyraise-video/recording-your-video/">Recording your video</a></li>
+      <li><a href="/docs/storyraise-video/scenes-and-personalization/">Scenes and personalization</a></li>
+      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a></li>
+      <li><a href="/docs/storyraise-video/managing-your-videos/">Managing your videos</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Donor Data &amp; CRM</summary>
+    <ul>
+      <li><a href="/docs/crm-and-data/">Overview</a></li>
+      <li><a href="/docs/crm-and-data/connecting-a-crm/">Connecting a CRM</a></li>
+      <li><a href="/docs/crm-and-data/importing-constituent-data/">Importing constituent data</a></li>
+      <li><a href="/docs/crm-and-data/mapping-fields/">Mapping fields</a></li>
+      <li><a href="/docs/crm-and-data/data-refreshes/">Data refreshes</a></li>
+      <li><a href="/docs/crm-and-data/data-governance/">Data governance and CRM flags</a></li>
+      <li><a href="/docs/crm-and-data/troubleshooting-sync-issues/">Troubleshooting sync issues</a></li>
+      <li><a href="/docs/crm-and-data/supported-integrations/">Supported integrations</a></li>
+      <li><a href="/docs/crm-and-data/connections-overview/">The Connections tab</a></li>
+      <li><a href="/docs/crm-and-data/syncing-data-to-collections/">Syncing data to collections</a></li>
+      <li><a href="/docs/crm-and-data/managing-connections/">Managing connections</a></li>
+      <li><a href="/docs/crm-and-data/integrations/blackbaud-raisers-edge-nxt/">Blackbaud (Raiser's Edge NXT)</a></li>
+      <li><a href="/docs/crm-and-data/integrations/bloomerang/">Bloomerang</a></li>
+      <li><a href="/docs/crm-and-data/integrations/salesforce/">Salesforce / Nonprofit Cloud</a></li>
+      <li><a href="/docs/crm-and-data/integrations/virtuous/">Virtuous</a></li>
+      <li><a href="/docs/crm-and-data/integrations/civicrm/">CiviCRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/slate/">Slate for Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/ellucian/">Ellucian Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/little-green-light/">Little Green Light</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorperfect/">DonorPerfect</a></li>
+      <li><a href="/docs/crm-and-data/integrations/neon-crm/">Neon CRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/everyaction/">EveryAction</a></li>
+      <li><a href="/docs/crm-and-data/integrations/funraise/">Funraise</a></li>
+      <li><a href="/docs/crm-and-data/integrations/givebutter/">Givebutter</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorbox/">Donorbox</a></li>
+      <li><a href="/docs/crm-and-data/integrations/fundraise-up/">Fundraise Up</a></li>
+      <li><a href="/docs/crm-and-data/integrations/mailchimp/">Mailchimp</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Account &amp; Settings</summary>
+    <ul>
+      <li><a href="/docs/account-and-settings/">Overview</a></li>
+      <li><a href="/docs/account-and-settings/setting-up-your-account/">Setting up your account</a></li>
+      <li><a href="/docs/account-and-settings/organization-settings/">Organization settings</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-team/">Managing your team</a></li>
+      <li><a href="/docs/account-and-settings/single-sign-on/">Single sign-on (SSO)</a></li>
+      <li><a href="/docs/account-and-settings/profile-and-security/">Your profile and security</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-subscription/">Managing your subscription</a></li>
+      <li><a href="/docs/account-and-settings/email-subdomain-setup/">Setting up your email sending subdomain</a></li>
+      <li><a href="/docs/account-and-settings/custom-sending-domain/">Setting up a custom sending domain</a></li>
+      <li><a href="/docs/account-and-settings/email-compliance/">Email compliance and deliverability</a></li>
+      <li><a href="/docs/account-and-settings/custom-portal-subdomain/">Setting up a custom subdomain for your portal</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Best Practices &amp; Reference</summary>
+    <ul>
+      <li><a href="/docs/resources/">Overview</a></li>
+      <li><a href="/docs/resources/whats-new/">What's new</a></li>
+      <li><a href="/docs/resources/best-practices/">Best practices</a></li>
+      <li><a href="/docs/resources/faq/">Frequently asked questions</a></li>
+      <li><a href="/docs/resources/accessibility/">Accessibility at Storyraise</a></li>
+      <li><a href="/docs/resources/accessibility-conformance/">Accessibility conformance</a></li>
+      <li><a href="/docs/resources/security-and-data/">Security and data governance</a></li>
+      <li><a href="/docs/resources/network-requirements/">Network requirements and troubleshooting</a></li>
+    </ul>
+  </details>
+</nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="doc-main" id="main">
+      <label for="navtoggle" class="navtoggle-btn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        Documentation menu
+      </label>
+
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/">Knowledge Base</a>
+    <span>›</span>
+    <a href="/docs/distribution-and-engagement/">Sharing &amp; Analytics</a>
+    <span>›</span>
+    Sending an email
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <h1>Sending an email</h1>
+<p class="lead">When your email is ready in the editor, click <strong>Review &amp; send</strong>. Four steps follow: <strong>Preview</strong>, <strong>Recipients</strong>, <strong>Schedule</strong>, and <strong>Send info</strong>. Nothing is sent until you click <strong>Send now</strong> at the very end.</p>
+<p>New to the editor? Start with <a href="/docs/distribution-and-engagement/building-an-email/">Building an email</a>.</p>
+<h2>Before you send</h2>
+<ul>
+<li><strong>Your constituents are in Storyraise.</strong> Recipients come from your constituent list. See <a href="/docs/crm-and-data/importing-constituent-data/">Importing constituent data</a>.</li>
+<li><strong>Your sending domain is set up.</strong> Until it is, emails come from a shared Storyraise address with a low daily limit. See <a href="/docs/account-and-settings/custom-sending-domain/">Setting up a custom sending domain</a>.</li>
+<li><strong>You have a mailing address.</strong> Every email must include your organization&#39;s postal address, and Send won&#39;t send without one.</li>
+</ul>
+<h2>The four steps</h2>
+<p>The steps run across the top of the page. Click <strong>Next</strong> to move on, or click any step&#39;s name to jump straight to it. <strong>Back to editor</strong>, at the bottom left of the first step, takes you back to make changes, and your recipients are kept.</p>
+<p>The bar at the bottom always shows how many people you&#39;ve chosen, for example <strong>Email · 7 recipients</strong>.</p>
+<h2>Step 1: Preview</h2>
+<p>Preview shows the email exactly as one recipient will get it, with their merge tags filled in.</p>
+<p><img src="/assets/img/howto/send_step_preview.png" alt="The Preview step: Preview, the device buttons with Widescreen 1920px selected, 4 links, and the recipient picker set to Elena Park, 1 of 7; below, the email reading Elena, see the difference you&#39;ve made"></p>
+<ul>
+<li><strong>Switch devices</strong> to see the email on <strong>Widescreen</strong>, <strong>Desktop</strong>, <strong>Square</strong>, <strong>Tablet</strong>, or <strong>Phone</strong>.</li>
+<li><strong>Check another recipient.</strong> Open the picker at the top right and choose or search for anyone you&#39;ve selected. Look at a few people whose records are least complete, since a missing field shows as a blank.</li>
+<li><strong>Refresh the preview</strong> with the ↻ button if you&#39;ve changed something.</li>
+</ul>
+<p><video controls preload="metadata" poster="/assets/img/howto/send-preview-recipients-poster.jpg" src="/assets/img/howto/send-preview-recipients.mp4"><track kind="captions" src="/assets/img/howto/send-preview-recipients.en.vtt" srclang="en" label="English"></video></p>
+<p>Until you pick recipients in step 2, the preview reads <strong>No recipients yet — merge tags will stay literal</strong>, and you&#39;ll see the tags themselves, such as <code>@@first_name@@</code>.</p>
+<h3>Check your links</h3>
+<p>Click <strong>links</strong> (for example <strong>4 links</strong>) to see every link in the email in one list. Click any of them to open it and make sure it goes where you expect.</p>
+<p><img src="/assets/img/howto/send_preview_links.png" alt="Links in this email: Read the full story, https://example.org/stories/maya; Continue your impact, https://example.org/give; Unsubscribe and Manage preferences, each marked Becomes a real link when the email is sent"></p>
+<p>Some links come with a note:</p>
+<ul>
+<li><strong>Becomes a real link when the email is sent.</strong> Unsubscribe and similar links are filled in per person when the email goes out.</li>
+<li><strong>Contains a merge tag — it resolves per recipient at send time.</strong> For example, a <a href="/docs/distribution-and-engagement/personalized-links/">personalized report link</a> ending in <code>?for=@@email@@</code>.</li>
+<li><strong>Opens without personalization — the real link is per recipient.</strong> Opening it here shows the general version.</li>
+</ul>
+<h2>Step 2: Recipients</h2>
+<p>Pick who gets the email. Click anyone under <strong>Available</strong> to add them to <strong>Selected</strong>, and click the <strong>×</strong> next to someone under <strong>Selected</strong> to take them off.</p>
+<p><img src="/assets/img/howto/send_step_recipients.png" alt="The Recipients step: Add a recipient; the search box; Lists with Spring Gala 2026 guests (6), Monthly donors (5) and Board members (3); Filter by tag; Available with 5 people and Add all; Selected with 7 people and Clear"></p>
+<ul>
+<li><strong>Search</strong> by name or email.</li>
+<li><strong>Lists</strong> narrows Available to the people on one of your organization&#39;s saved lists, with how many are on each. Lists are set up under Constituents in Storyraise.</li>
+<li><strong>Filter by tag</strong> narrows Available to people who have a field filled in, such as <code>donor_type</code>.</li>
+<li><strong>Add all</strong> adds everyone Available shows right now, so filter first to add a whole list at once. <strong>Clear</strong> empties Selected.</li>
+</ul>
+<p><video controls preload="metadata" poster="/assets/img/howto/send-pick-recipients-poster.jpg" src="/assets/img/howto/send-pick-recipients.mp4"><track kind="captions" src="/assets/img/howto/send-pick-recipients.en.vtt" srclang="en" label="English"></video></p>
+<p>Each person appears once, however many lists they&#39;re on. Only people with an email address can be selected.</p>
+<h3>Add someone new</h3>
+<p>Click <strong>Add a recipient</strong>. Enter a <strong>First name</strong>, <strong>Last name</strong>, and <strong>Email address</strong>, and keep <strong>Select this recipient for this message</strong> ticked. Click <strong>Add &amp; select</strong>. They&#39;re saved as a new constituent, so merge tags other than their name and email will be blank for them.</p>
+<p>If that address already belongs to a constituent, Send tells you, and the button changes to <strong>Add &amp; update</strong>. Saving updates that person&#39;s name rather than creating a second record.</p>
+<p>Please only send to people who have agreed to hear from you by email.</p>
+<h2>Step 3: Schedule</h2>
+<p>This step is optional. Everyone starts in <strong>On send</strong> and gets the email as soon as you send. To send to some people later, move them into a scheduled group.</p>
+<p><video controls preload="metadata" poster="/assets/img/howto/send-schedule-group-poster.jpg" src="/assets/img/howto/send-schedule-group.mp4"><track kind="captions" src="/assets/img/howto/send-schedule-group.en.vtt" srclang="en" label="English"></video></p>
+<ol>
+<li>Under <strong>On send</strong>, tick the people to send to later. Search or <strong>Filter by tag</strong> to find them, and <strong>Select all visible</strong> ticks everyone shown.</li>
+<li>Click <strong>Schedule group</strong>.</li>
+<li>Choose the <strong>Date</strong> and <strong>Time</strong>, then click <strong>Schedule 2 selected</strong> (the number matches how many you ticked). <strong>Or schedule all</strong> puts everyone in On send into the group.</li>
+</ol>
+<p><img src="/assets/img/howto/send_step_schedule.png" alt="The Schedule step: 5 sending now, 2 scheduled; On send with 5 people; Scheduled with a group for Fri, Dec 18, 9:00 AM holding Marcus Bell and Grace Whitfield"></p>
+<ul>
+<li><strong>Add more people to a group:</strong> tick them and pick the group from <strong>Add to existing</strong>.</li>
+<li><strong>Take someone out of a group:</strong> click the <strong>×</strong> next to them, and they go back to On send.</li>
+<li><strong>Remove a whole group:</strong> click its trash icon. Everyone in it goes back to On send.</li>
+</ul>
+<p>Times use your computer&#39;s time zone, and you can&#39;t pick a time that has already passed.</p>
+<h3>Schedule by date tag</h3>
+<p><strong>Schedule by date tag</strong> sends to each person on a date from their own record, such as a birthday or the anniversary of their first gift. Pick the date field, choose a <strong>Time of day</strong>, and click <strong>Schedule</strong>. Each person gets the email the next time that date comes around, and Send makes a scheduled group for each date.</p>
+<p>The fields Send lists here are the ones that hold dates. If you see <strong>No date-like fields found</strong>, none of your selected recipients has a date field filled in.</p>
+<h2>Step 4: Send info</h2>
+<p>Fill in the details recipients see in their inbox. Send remembers the subject, display name, and mailing address for your next email.</p>
+<ul>
+<li><strong>Subject:</strong> the subject line. Merge tags work here too, for example <code>@@first_name@@, see the difference you made in 2026</code>.</li>
+<li><strong>From email:</strong> comes from your verified sending domain, so you can&#39;t change it here. Without one, it&#39;s a shared Storyraise address.</li>
+<li><strong>Display name:</strong> the name inboxes show as the sender, usually your organization&#39;s name.</li>
+<li><strong>Mailing address:</strong> your organization&#39;s postal address, which goes in every email&#39;s footer. It&#39;s required by law.</li>
+</ul>
+<p>When you click <strong>Send</strong>, Send checks these first. If anything is missing, it&#39;s marked in red and listed below the fields. Fix it and click <strong>Send</strong> again.</p>
+<p><img src="/assets/img/howto/send_step_info_missing.png" alt="Send info with Subject, From email noreply@message.storyraise.com, Display name Storyraise Demo, and an empty Mailing address outlined in red, with Mailing address required below"></p>
+<p>If your sending domain has no DMARC record, or more than one, a warning appears here with a link to <strong>Open email setup</strong>. You can still send, but some inboxes may treat your email as spam until it&#39;s fixed.</p>
+<h2>Ready to send?</h2>
+<p><strong>Ready to send?</strong> sums up the send: how many people, how many go now and how many are scheduled, and how many emails your organization has left today and this month.</p>
+<p><img src="/assets/img/howto/send_ready_to_send.png" alt="Ready to send?: Email, 7 recipients · 5 sending now, 2 scheduled; 100 of 100 emails left today · 476 of 500 this month; Cancel and Send now"></p>
+<p>Click <strong>Send now</strong>. A progress bar shows <strong>Sending…</strong>, then <strong>Sent ✓</strong>. <strong>Keep the tab open until it finishes.</strong></p>
+<p>If the send needs more emails than you have left, Send explains why and how many you have. Send to fewer people, or schedule some for another day. See <a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a>.</p>
+<h2>After you send: Sent campaigns</h2>
+<p>When the send finishes, Send opens its <strong>Campaign Delivery Status</strong> page. You can find every email you&#39;ve sent under <strong>Sent campaigns</strong> at the top of the send steps, or <strong>Sent messages</strong> in the editor.</p>
+<p><img src="/assets/img/howto/send_sent_campaigns.png" alt="Sent campaigns: a list of sent emails with the subject and the date and time each was sent, sorted by Date"></p>
+<p>Click an email to see how its delivery went.</p>
+<p><img src="/assets/img/howto/send_campaign_status_full.png" alt="Campaign Delivery Status: 9 Delivered, 1 Processing, 1 Failed and 1 Unsubscribed; Delivery in progress — this page updates on its own; then the Delivered list, Processing with one address Sent to SendGrid, Failed with a bounce and its reason and a Resend button, Unsubscribed, and Re-use Message at the bottom"></p>
+<ul>
+<li><strong>Delivered:</strong> the email reached the recipient&#39;s inbox provider.</li>
+<li><strong>Processing:</strong> it&#39;s on its way. The page checks again on its own.</li>
+<li><strong>Failed:</strong> it couldn&#39;t be delivered. The <strong>Reason</strong> column says why, for example an address that doesn&#39;t exist.</li>
+<li><strong>Unsubscribed:</strong> the person clicked Unsubscribe in this email. Send won&#39;t email them again.</li>
+</ul>
+<p><strong>Filter by Email</strong> finds one person. Send doesn&#39;t track whether people open the email or click its links. To see who read your report, use <a href="/docs/distribution-and-engagement/understanding-report-metrics/">Analytics</a>, which tracks each personalized link.</p>
+<h3>Resending failed emails</h3>
+<p>Click <strong>Resend</strong> next to a failed address, or <strong>Resend All</strong> to try every one again. Each address can be resent up to three times. An address that bounced will usually fail again, so check it&#39;s correct in your constituent records first.</p>
+<h3>Sending it again</h3>
+<p><strong>Re-use Message</strong>, at the bottom of the page, opens a new email in the editor with the same content and recipients, ready to change and send again.</p>
+<h2>Sending yourself a test</h2>
+<p>There&#39;s no separate test button. To see the real email in your own inbox:</p>
+<ol>
+<li>In <strong>Recipients</strong>, click <strong>Add a recipient</strong> and add yourself, or search for yourself if you&#39;re already a constituent.</li>
+<li>Select only yourself, and send.</li>
+<li>Check it in your inbox, on your phone too, then come back and choose your real recipients.</li>
+</ol>
+<p>Sends to three people or fewer show as <strong>Test sent</strong> on the draft rather than <strong>Sent</strong>, so your drafts list stays clear.</p>
+<h2>If something goes wrong</h2>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Nothing to send yet</strong></td>
+<td>The email is empty. Click <strong>Open the editor</strong> and add content.</td>
+</tr>
+<tr>
+<td><strong>No recipients selected — add them in step 2</strong></td>
+<td>Go to <strong>Recipients</strong> and select at least one person.</td>
+</tr>
+<tr>
+<td><strong>No sending address — connect a sending domain first</strong></td>
+<td>Set up your sending domain. See <a href="/docs/account-and-settings/custom-sending-domain/">Setting up a custom sending domain</a>.</td>
+</tr>
+<tr>
+<td><strong>That time is in the past — pick a date and time in the future.</strong></td>
+<td>Choose a later date or time for the schedule group.</td>
+</tr>
+<tr>
+<td><strong>Send failed — no emails were sent.</strong></td>
+<td>Nothing went out. Check your connection and try again. If it keeps happening, click <strong>Copy diagnostics</strong> and send that to Storyraise support.</td>
+</tr>
+<tr>
+<td>A message that your organization has <em>N</em> of its daily or monthly emails left</td>
+<td>The send is bigger than your limit. See <a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a>.</td>
+</tr>
+<tr>
+<td><strong>Someone else changed this draft.</strong></td>
+<td>A colleague saved the draft while you were sending. Your recipient choices are still used for this send but aren&#39;t saved to the draft.</td>
+</tr>
+</tbody></table>
+<p>See also <a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a> and <a href="/docs/account-and-settings/email-compliance/">Email compliance</a>.</p>
+
+
+        <hr />
+
+        <p style="font-size:0.85rem; color:var(--text-faint);">Need help? <a href="https://storyraise.com/support">Contact our support team</a>.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="https://storyraise.com">storyraise.com</a>
+      <a href="https://storyraise.com/support">Support</a>
+      <a href="/docs/resources/security-and-data/">Security &amp; data</a>
+      <a href="/docs/resources/accessibility-conformance/">Accessibility</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://storyraise.com/privacy-policy">Privacy Policy</a>
+      <a href="https://storyraise.com/terms-conditions">Terms &amp; Conditions</a>
+    </div>
+    <div class="footer-meta">&copy; 2026 Storyraise Technology Inc.</div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="91e0a59c" data-engine-v="676be165" defer></script>
+</body>
+</html>

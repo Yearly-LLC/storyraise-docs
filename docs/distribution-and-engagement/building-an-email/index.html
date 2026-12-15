@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building an email — Storyraise</title>
+  <meta name="description" content="The Storyraise Send editor is where you write and design an email: pick a template or start blank, add blocks of text, photos and buttons, lay them out in…" />
+  <link rel="canonical" href="https://docs.storyraise.com/docs/distribution-and-engagement/building-an-email/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#803BB1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#16131c" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Storyraise Knowledge Base" />
+  <meta property="og:title" content="Building an email — Storyraise" />
+  <meta property="og:description" content="The Storyraise Send editor is where you write and design an email: pick a template or start blank, add blocks of text, photos and buttons, lay them out in…" />
+  <meta property="og:url" content="https://docs.storyraise.com/docs/distribution-and-engagement/building-an-email/" />
+  <meta property="og:image" content="https://docs.storyraise.com/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Storyraise Knowledge Base" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Building an email — Storyraise" />
+  <meta name="twitter:description" content="The Storyraise Send editor is where you write and design an email: pick a template or start blank, add blocks of text, photos and buttons, lay them out in…" />
+  <meta name="twitter:image" content="https://docs.storyraise.com/assets/og-card.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Building an email — Storyraise",
+  "description": "The Storyraise Send editor is where you write and design an email: pick a template or start blank, add blocks of text, photos and buttons, lay them out in…",
+  "url": "https://docs.storyraise.com/docs/distribution-and-engagement/building-an-email/",
+  "inLanguage": "en-US",
+  "isPartOf": {
+    "@id": "https://docs.storyraise.com/#site"
+  },
+  "publisher": {
+    "@id": "https://storyraise.com/#org"
+  }
+}
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css?v=44e25550" />
+  <script>
+    // Apply the theme before first paint: stored choice, else system setting.
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem('theme'); } catch (e) {}
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      function apply(theme) { document.documentElement.setAttribute('data-theme', theme); }
+      apply(stored === 'dark' || stored === 'light' ? stored : (mq.matches ? 'dark' : 'light'));
+      mq.addEventListener('change', function (e) {
+        var s = null;
+        try { s = localStorage.getItem('theme'); } catch (err) {}
+        if (s !== 'dark' && s !== 'light') apply(e.matches ? 'dark' : 'light');
+      });
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo-group">
+      <a href="/" class="logo">
+        <img
+          class="logo-light"
+          src="/assets/logo-light.svg"
+          alt="Storyraise Knowledge Base — home"
+        />
+        <img class="logo-dark" src="/assets/logo-dark.svg" alt="" />
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+    <div class="nav-right">
+      <!-- NAV-SEARCH -->
+      <div class="search-wrap nav-search" id="searchWrap">
+        <svg class="search-icon" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" focusable="false"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+        <input
+          type="search"
+          id="searchInput"
+          role="combobox"
+          aria-haspopup="listbox"
+          placeholder="Search docs…"
+          autocomplete="off"
+          aria-label="Search the knowledge base"
+          aria-autocomplete="list"
+          aria-controls="searchDropdown"
+          aria-expanded="false"
+        />
+        <div class="search-dropdown" id="searchDropdown" role="listbox"></div>
+      </div>
+      <!-- /NAV-SEARCH -->
+      <input type="checkbox" id="navmenu" class="navmenu-cb" />
+      <label for="navmenu" class="navmenu-btn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </label>
+      <div class="nav-menu">
+      <a href="/search/" class="nav-link nav-menu-search">Search</a>
+      <a href="https://storyraise.com" class="nav-link">Home</a>
+      <a href="https://storyraise.com/support" class="nav-link">Support</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="https://app.storyraise.com" class="nav-cta">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- LAYOUT: sidebar tree + main column -->
+  <div class="layout">
+    <input type="checkbox" id="navtoggle" class="navtoggle-cb" />
+
+    <!-- SIDEBAR -->
+    <aside class="sidenav-wrap">
+      <nav class="sidenav" aria-label="Documentation">
+  <details class="sidenav-group">
+    <summary>Getting Started</summary>
+    <ul>
+      <li><a href="/docs/getting-started/">Overview</a></li>
+      <li><a href="/docs/getting-started/what-is-storyraise/">What is Storyraise?</a></li>
+      <li><a href="/docs/getting-started/creating-your-first-report/">Creating your first report</a></li>
+      <li><a href="/docs/getting-started/first-report-in-90-minutes/">Your first report in 90 minutes</a></li>
+      <li><a href="/docs/getting-started/what-goes-in-an-annual-report/">What goes in an annual report</a></li>
+      <li><a href="/docs/getting-started/understanding-templates/">Understanding templates</a></li>
+      <li><a href="/docs/getting-started/publishing-and-sharing/">Publishing and sharing reports</a></li>
+      <li><a href="/docs/getting-started/report-folders/">Report folders</a></li>
+      <li><a href="/docs/getting-started/user-roles-and-permissions/">User roles and permissions</a></li>
+      <li><a href="/docs/getting-started/common-terminology/">Common terminology</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Building Reports</summary>
+    <ul>
+      <li><a href="/docs/building-reports/">Overview</a></li>
+      <li><a href="/docs/building-reports/using-templates/">Using templates</a></li>
+      <li><a href="/docs/building-reports/brand-kit/">Brand kit</a></li>
+      <li><a href="/docs/building-reports/report-palettes/">Report palettes</a></li>
+      <li><a href="/docs/building-reports/font-pairs/">Font pairs</a></li>
+      <li><a href="/docs/building-reports/brand-kit-and-new-reports/">Starting a report on brand</a></li>
+      <li><a href="/docs/building-reports/adding-sections/">Adding sections</a></li>
+      <li><a href="/docs/building-reports/block-library/">Finding and adding blocks</a></li>
+      <li><a href="/docs/building-reports/interactive-and-media-blocks/">Interactive and media blocks</a></li>
+      <li><a href="/docs/building-reports/editing-content/">Editing content</a></li>
+      <li><a href="/docs/building-reports/element-bar/">The element bar</a></li>
+      <li><a href="/docs/building-reports/fonts-and-colors/">Fonts and colors</a></li>
+      <li><a href="/docs/building-reports/looks/">Looks</a></li>
+      <li><a href="/docs/building-reports/donor-lists/">Donor lists and honor rolls</a></li>
+      <li><a href="/docs/building-reports/images-and-videos/">Images and videos</a></li>
+      <li><a href="/docs/building-reports/creating-infographics/">Creating infographics</a></li>
+      <li><a href="/docs/building-reports/build-a-line-chart/">Build a line chart</a></li>
+      <li><a href="/docs/building-reports/adding-a-poll/">Adding a poll</a></li>
+      <li><a href="/docs/building-reports/adding-a-quiz/">Adding a quiz</a></li>
+      <li><a href="/docs/building-reports/embedding-a-collect-form/">Embedding a Collect form</a></li>
+      <li><a href="/docs/building-reports/connecting-data-to-a-section/">Filling a section from your data</a></li>
+      <li><a href="/docs/building-reports/image-sizes-and-dimensions/">Image sizes and dimensions</a></li>
+      <li><a href="/docs/building-reports/ai-content-generation/">AI content generation</a></li>
+      <li><a href="/docs/building-reports/reordering-sections/">Reordering sections</a></li>
+      <li><a href="/docs/building-reports/navigation-options/">Navigation options</a></li>
+      <li><a href="/docs/building-reports/editing-for-each-device/">Editing for each device</a></li>
+      <li><a href="/docs/building-reports/mobile-optimization/">Mobile optimization</a></li>
+      <li><a href="/docs/building-reports/review-comments/">Team comments</a></li>
+      <li><a href="/docs/building-reports/accessibility/">Accessibility considerations</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group" open>
+    <summary>Sharing &amp; Analytics</summary>
+    <ul>
+      <li><a href="/docs/distribution-and-engagement/">Overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/sharing-reports/">Sharing reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/pdf-export/">PDF and print</a></li>
+      <li><a href="/docs/distribution-and-engagement/embedding-in-wordpress/">Embedding in WordPress</a></li>
+      <li><a href="/docs/distribution-and-engagement/personalized-links/">Personalized links</a></li>
+      <li><a href="/docs/distribution-and-engagement/proofing-personalized-reports/">Proofing a personalized report</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/building-an-email/" class="active" aria-current="page">Building an email</a></li>
+      <li><a href="/docs/distribution-and-engagement/sending-an-email/">Sending an email</a></li>
+      <li><a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a></li>
+      <li><a href="/docs/distribution-and-engagement/sms-distribution/">SMS distribution</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-overview/">Analytics overview</a></li>
+      <li><a href="/docs/distribution-and-engagement/tracking-engagement/">Tracking engagement</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-exclusion/">Analytics exclusion</a></li>
+      <li><a href="/docs/distribution-and-engagement/understanding-report-metrics/">Understanding report metrics</a></li>
+      <li><a href="/docs/distribution-and-engagement/likes-and-comments/">Reader likes and comments</a></li>
+      <li><a href="/docs/distribution-and-engagement/acting-on-analytics/">Acting on analytics</a></li>
+      <li><a href="/docs/distribution-and-engagement/reporting-to-leadership/">Reporting your numbers to leadership</a></li>
+      <li><a href="/docs/distribution-and-engagement/analytics-for-older-reports/">Analytics for older reports</a></li>
+      <li><a href="/docs/distribution-and-engagement/video-analytics/">Video analytics</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Collect</summary>
+    <ul>
+      <li><a href="/docs/storyraise-collect/">Overview</a></li>
+      <li><a href="/docs/storyraise-collect/what-is-storyraise-collect/">What is Storyraise Collect?</a></li>
+      <li><a href="/docs/storyraise-collect/creating-a-collection/">Creating a collection</a></li>
+      <li><a href="/docs/storyraise-collect/form-field-types/">Form field types</a></li>
+      <li><a href="/docs/storyraise-collect/multi-step-forms/">Multi-step forms</a></li>
+      <li><a href="/docs/storyraise-collect/sharing-your-form/">Sharing your form</a></li>
+      <li><a href="/docs/storyraise-collect/what-respondents-experience/">What respondents experience</a></li>
+      <li><a href="/docs/storyraise-collect/consent-and-permissions/">Consent, releases, and dignity</a></li>
+      <li><a href="/docs/storyraise-collect/managing-responses/">Managing responses</a></li>
+      <li><a href="/docs/storyraise-collect/using-responses-in-a-report/">Using responses in a report</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Storyraise Video</summary>
+    <ul>
+      <li><a href="/docs/storyraise-video/">Overview</a></li>
+      <li><a href="/docs/storyraise-video/what-is-storyraise-video/">What is Storyraise Video?</a></li>
+      <li><a href="/docs/storyraise-video/creating-a-video-message/">Creating a video message</a></li>
+      <li><a href="/docs/storyraise-video/thanking-a-constituent/">Thanking a constituent</a></li>
+      <li><a href="/docs/storyraise-video/recording-your-video/">Recording your video</a></li>
+      <li><a href="/docs/storyraise-video/scenes-and-personalization/">Scenes and personalization</a></li>
+      <li><a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a></li>
+      <li><a href="/docs/storyraise-video/managing-your-videos/">Managing your videos</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Donor Data &amp; CRM</summary>
+    <ul>
+      <li><a href="/docs/crm-and-data/">Overview</a></li>
+      <li><a href="/docs/crm-and-data/connecting-a-crm/">Connecting a CRM</a></li>
+      <li><a href="/docs/crm-and-data/importing-constituent-data/">Importing constituent data</a></li>
+      <li><a href="/docs/crm-and-data/mapping-fields/">Mapping fields</a></li>
+      <li><a href="/docs/crm-and-data/data-refreshes/">Data refreshes</a></li>
+      <li><a href="/docs/crm-and-data/data-governance/">Data governance and CRM flags</a></li>
+      <li><a href="/docs/crm-and-data/troubleshooting-sync-issues/">Troubleshooting sync issues</a></li>
+      <li><a href="/docs/crm-and-data/supported-integrations/">Supported integrations</a></li>
+      <li><a href="/docs/crm-and-data/connections-overview/">The Connections tab</a></li>
+      <li><a href="/docs/crm-and-data/syncing-data-to-collections/">Syncing data to collections</a></li>
+      <li><a href="/docs/crm-and-data/managing-connections/">Managing connections</a></li>
+      <li><a href="/docs/crm-and-data/integrations/blackbaud-raisers-edge-nxt/">Blackbaud (Raiser's Edge NXT)</a></li>
+      <li><a href="/docs/crm-and-data/integrations/bloomerang/">Bloomerang</a></li>
+      <li><a href="/docs/crm-and-data/integrations/salesforce/">Salesforce / Nonprofit Cloud</a></li>
+      <li><a href="/docs/crm-and-data/integrations/virtuous/">Virtuous</a></li>
+      <li><a href="/docs/crm-and-data/integrations/civicrm/">CiviCRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/slate/">Slate for Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/ellucian/">Ellucian Advancement</a></li>
+      <li><a href="/docs/crm-and-data/integrations/little-green-light/">Little Green Light</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorperfect/">DonorPerfect</a></li>
+      <li><a href="/docs/crm-and-data/integrations/neon-crm/">Neon CRM</a></li>
+      <li><a href="/docs/crm-and-data/integrations/everyaction/">EveryAction</a></li>
+      <li><a href="/docs/crm-and-data/integrations/funraise/">Funraise</a></li>
+      <li><a href="/docs/crm-and-data/integrations/givebutter/">Givebutter</a></li>
+      <li><a href="/docs/crm-and-data/integrations/donorbox/">Donorbox</a></li>
+      <li><a href="/docs/crm-and-data/integrations/fundraise-up/">Fundraise Up</a></li>
+      <li><a href="/docs/crm-and-data/integrations/mailchimp/">Mailchimp</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Account &amp; Settings</summary>
+    <ul>
+      <li><a href="/docs/account-and-settings/">Overview</a></li>
+      <li><a href="/docs/account-and-settings/setting-up-your-account/">Setting up your account</a></li>
+      <li><a href="/docs/account-and-settings/organization-settings/">Organization settings</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-team/">Managing your team</a></li>
+      <li><a href="/docs/account-and-settings/single-sign-on/">Single sign-on (SSO)</a></li>
+      <li><a href="/docs/account-and-settings/profile-and-security/">Your profile and security</a></li>
+      <li><a href="/docs/account-and-settings/managing-your-subscription/">Managing your subscription</a></li>
+      <li><a href="/docs/account-and-settings/email-subdomain-setup/">Setting up your email sending subdomain</a></li>
+      <li><a href="/docs/account-and-settings/custom-sending-domain/">Setting up a custom sending domain</a></li>
+      <li><a href="/docs/account-and-settings/email-compliance/">Email compliance and deliverability</a></li>
+      <li><a href="/docs/account-and-settings/custom-portal-subdomain/">Setting up a custom subdomain for your portal</a></li>
+    </ul>
+  </details>
+  <details class="sidenav-group">
+    <summary>Best Practices &amp; Reference</summary>
+    <ul>
+      <li><a href="/docs/resources/">Overview</a></li>
+      <li><a href="/docs/resources/whats-new/">What's new</a></li>
+      <li><a href="/docs/resources/best-practices/">Best practices</a></li>
+      <li><a href="/docs/resources/faq/">Frequently asked questions</a></li>
+      <li><a href="/docs/resources/accessibility/">Accessibility at Storyraise</a></li>
+      <li><a href="/docs/resources/accessibility-conformance/">Accessibility conformance</a></li>
+      <li><a href="/docs/resources/security-and-data/">Security and data governance</a></li>
+      <li><a href="/docs/resources/network-requirements/">Network requirements and troubleshooting</a></li>
+    </ul>
+  </details>
+</nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="doc-main" id="main">
+      <label for="navtoggle" class="navtoggle-btn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        Documentation menu
+      </label>
+
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/">Knowledge Base</a>
+    <span>›</span>
+    <a href="/docs/distribution-and-engagement/">Sharing &amp; Analytics</a>
+    <span>›</span>
+    Building an email
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <h1>Building an email</h1>
+<p class="lead">The <strong>Storyraise Send</strong> editor is where you write and design an email: pick a template or start blank, add blocks of text, photos and buttons, lay them out in columns, and personalize them for each person. When it looks right, click <strong>Review &amp; send</strong> to choose recipients and send it. See <a href="/docs/distribution-and-engagement/sending-an-email/">Sending an email</a>.</p>
+<p><img src="/assets/img/howto/send_builder_overview.png" alt="The Storyraise Send editor: the top bar with Back to dashboard, Manage messaging, Preview, Review &amp; send and Sent messages; the email in the middle with its toolbar of blocks above it; the Edit, Drafts and Templates tabs on the right"></p>
+<h2>The editor at a glance</h2>
+<ul>
+<li><strong>The top bar.</strong> <strong>Preview</strong> shows the email as a recipient will see it. <strong>Review &amp; send</strong> takes it to the send steps. <strong>Sent messages</strong> opens what you&#39;ve already sent.</li>
+<li><strong>The toolbar</strong> above the email. On the left, the draft&#39;s name, which you click to rename. Then a button for each kind of block, and <strong>Columns</strong>. On the right, <strong>Resize editor</strong>, <strong>Undo</strong>, <strong>Redo</strong>, and <strong>@</strong> for merge tags.</li>
+<li><strong>The sidebar.</strong> <strong>Edit</strong> holds the settings for the block you&#39;ve selected. <strong>Drafts</strong> lists your organization&#39;s emails in progress, and <strong>Templates</strong> is where you start from a design.</li>
+</ul>
+<p>Your email saves itself as you work, so there&#39;s no Save button.</p>
+<h2>Ways to start</h2>
+<ul>
+<li><strong>From a template.</strong> Open <strong>Templates</strong> in the sidebar and click one. See <a href="#starting-from-a-template">Starting from a template</a>.</li>
+<li><strong>From a report.</strong> Open a published report, click <strong>Share</strong>, and choose <strong>Draft the email</strong>. The email arrives with the report&#39;s cover and a personalized link for each recipient. See <a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a>.</li>
+<li><strong>From a video.</strong> Click <strong>Send to constituents</strong> on a Storyraise Video. If you already have a draft for that video, Send asks whether to <strong>Open saved draft</strong> or <strong>Start new</strong>. See <a href="/docs/storyraise-video/sending-and-recipients/">Sending, sharing, and downloading</a>.</li>
+<li><strong>From a sent email.</strong> On a campaign in <strong>Sent messages</strong>, click <strong>Re-use Message</strong> to start a new email with the same content and recipients.</li>
+<li><strong>From scratch.</strong> Click <strong>Compose new message</strong> at the top of <strong>Drafts</strong>, or pick the <strong>Blank</strong> template.</li>
+</ul>
+<h2>Starting from a template</h2>
+<p>Open the <strong>Templates</strong> tab. <strong>Official Templates</strong> has eight designs to start from: <strong>Blank</strong>, <strong>Thank-you Note</strong>, <strong>Fundraising Appeal</strong>, <strong>Newsletter</strong>, <strong>Announcement</strong>, <strong>Invitation</strong>, <strong>Impact</strong>, and <strong>Donor Report</strong>. Each has placeholder text in brackets, such as <strong>[Beneficiary Name]</strong>, and empty image spaces for your own photos.</p>
+<img src="/assets/img/howto/send_template_impact.png" width="480" alt="The Impact template just after loading: a heading reading @@first_name@@, see the difference you've made; three [#] stats for individuals served, programs delivered and communities reached; an empty image space beside A story of impact, [How one life changed]; a quote from [Beneficiary Name]; a bulleted list; and a Continue your impact button">
+
+<p>If your current email has content, Send asks <strong>Hold on a moment!</strong> before replacing it. Click <strong>Save &amp; Load</strong> to keep your email as a template first, <strong>Yes Load</strong> to replace it, or <strong>No Thanks</strong> to stay where you are.</p>
+<h3>Your own templates</h3>
+<p>Made a design you&#39;ll want again, like a monthly newsletter layout? Under <strong>Your Templates</strong>, click <strong>Save template</strong> and give it a name. Your templates show up for everyone in your organization. Each one&#39;s <strong>⋮</strong> menu has <strong>Rename</strong> and <strong>Delete</strong>.</p>
+<h2>Adding and arranging blocks</h2>
+<p>Click a block to select it, then click a block type in the toolbar. The new block goes right below the one you selected. You can also drag a block type from the toolbar to exactly where you want it.</p>
+<p><video controls preload="metadata" poster="/assets/img/howto/send-add-blocks-poster.jpg" src="/assets/img/howto/send-add-blocks.mp4"><track kind="captions" src="/assets/img/howto/send-add-blocks.en.vtt" srclang="en" label="English"></video></p>
+<ul>
+<li><strong>Edit a block:</strong> click it. Its settings open in the <strong>Edit</strong> tab.</li>
+<li><strong>Move a block:</strong> drag it, or use <strong>Move up</strong> and <strong>Move down</strong> at the top of its settings. For text blocks, drag the grip that appears to the left of the block.</li>
+<li><strong>Delete a block:</strong> click <strong>Delete</strong> at the top of its settings.</li>
+<li><strong>Undo a change:</strong> <strong>Undo</strong> and <strong>Redo</strong> in the toolbar, or Ctrl+Z and Ctrl+Y (⌘Z and ⌘Y on a Mac).</li>
+</ul>
+<p>To copy a block, add a new one of the same kind and set it up the same way. Only whole emails can be duplicated, from <strong>Drafts</strong>.</p>
+<h2>The blocks</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it&#39;s for</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Text</strong></td>
+<td>Paragraphs</td>
+<td>Alignment, font, size, and bold, italic, underline. Highlight words to style just those.</td>
+</tr>
+<tr>
+<td><strong>Heading</strong></td>
+<td>Titles</td>
+<td>The same as Text.</td>
+</tr>
+<tr>
+<td><strong>List</strong></td>
+<td>Bulleted, numbered, or lettered points</td>
+<td>The same as Text, plus <strong>Bullet</strong>, <strong>Number</strong>, or <strong>Alpha</strong>.</td>
+</tr>
+<tr>
+<td><strong>Quote</strong></td>
+<td>A pull quote or testimonial</td>
+<td>The same as Text.</td>
+</tr>
+<tr>
+<td><strong>Link</strong></td>
+<td>A line of linked text</td>
+<td>The web address, the link text, alignment, font, size, and color. <strong>Open Link</strong> tests it.</td>
+</tr>
+<tr>
+<td><strong>Button</strong></td>
+<td>A call to action, like Give or Read more</td>
+<td>The web address, the button text, alignment, background and text color, roundness, and outline.</td>
+</tr>
+<tr>
+<td><strong>Image</strong></td>
+<td>Photos and graphics</td>
+<td>See <a href="#images">Images</a>.</td>
+</tr>
+<tr>
+<td><strong>Divider</strong></td>
+<td>Space, with an optional line</td>
+<td>Height, and whether to show a line, with its thickness, color, width, and alignment.</td>
+</tr>
+<tr>
+<td><strong>Social</strong></td>
+<td>Icons that link to your social pages</td>
+<td>Facebook, X, Instagram, YouTube, LinkedIn, and TikTok links; color or mono icons; size, spacing, and alignment.</td>
+</tr>
+<tr>
+<td><strong>Columns</strong></td>
+<td>Put blocks side by side</td>
+<td>See <a href="#columns">Columns</a>.</td>
+</tr>
+</tbody></table>
+<p>Fonts are limited to ones that look the same in every inbox: Arial, Courier New, Georgia, Helvetica, Palatino, Tahoma, Times New Roman, Trebuchet MS, and Verdana. Email programs don&#39;t load web fonts reliably, so a brand font could look different, or fall back to a default, for many of your recipients.</p>
+<h3>Images</h3>
+<p>An empty image block offers <strong>Upload an image</strong> from your computer, <strong>Your library</strong> for images you&#39;ve used before, and <strong>Use a link</strong> for an image already on the web.</p>
+<p><img src="/assets/img/howto/send_image_settings.png" alt="An image in a column selected, with the breadcrumb Email › Row › Column 1 › Image above the email and the Image settings: Move up, Move down, Delete, Move left, Move right; Image Source with Image URL and Select File; Size with Resize Image; Corners with Square, Soft, Round and Circle; and Link"></p>
+<p>Select the image to change it:</p>
+<ul>
+<li><strong>Image Source:</strong> paste a new <strong>Image URL</strong> or click <strong>Select File</strong>. Uploaded images are stored for you, so they keep working in every inbox.</li>
+<li><strong>Size:</strong> click <strong>Resize Image</strong> and drag the handles. <strong>Lock aspect ratio</strong> is on, so the photo doesn&#39;t stretch.</li>
+<li><strong>Corners:</strong> <strong>Square</strong>, <strong>Soft</strong>, <strong>Round</strong>, or <strong>Circle</strong>.</li>
+<li><strong>Link:</strong> add a web address to make the image clickable. <strong>Add a play button</strong> draws a play icon on the image, which is handy for a thumbnail that links to a video.</li>
+<li><strong>Your Library:</strong> pick from images you&#39;ve uploaded before, or <strong>Browse all</strong>.</li>
+<li><strong>Alt Text:</strong> a short description of the image, up to 125 characters. Screen readers read it aloud, and some inboxes show it when images are turned off.</li>
+</ul>
+<h2>Columns</h2>
+<p><strong>Columns</strong> puts text, photos, and buttons side by side. Click <strong>Columns</strong> in the toolbar and pick a layout: <strong>1 : 1</strong>, <strong>1 : 1 : 1</strong>, <strong>2 : 1</strong>, <strong>1 : 2</strong>, <strong>4 up</strong>, or <strong>Image | text</strong>. <strong>Starter sections</strong> add a ready-made <strong>Footer</strong> or <strong>Card grid</strong>.</p>
+<p><img src="/assets/img/howto/send_row_picker.png" alt="The Insert row picker: layouts 1:1, 1:1:1, 2:1, 1:2, 4 up and Image | text, then Starter sections Footer and Card grid"></p>
+<p>Each column has its own <strong>+ Add a block</strong>. A column can hold any block except another set of columns.</p>
+<p><video controls preload="metadata" poster="/assets/img/howto/send-columns-row-poster.jpg" src="/assets/img/howto/send-columns-row.mp4"><track kind="captions" src="/assets/img/howto/send-columns-row.en.vtt" srclang="en" label="English"></video></p>
+<p>When you select a block inside columns, a trail above the email shows where you are, for example <strong>Email › Row › Column 2 › Text</strong>. Click <strong>Row</strong> in it to select the whole row. The row&#39;s settings are:</p>
+<ul>
+<li><strong>Layout:</strong> switch to a different arrangement. Going to fewer columns moves the extra blocks into the last column, so nothing is lost.</li>
+<li><strong>Gap</strong> between columns, and <strong>Vertical align</strong>: <strong>Top</strong>, <strong>Middle</strong>, or <strong>Bottom</strong>.</li>
+<li><strong>Mobile:</strong> <strong>Stack columns</strong> (on by default) puts the columns one above the other on phones. <strong>Reverse order</strong> flips which one comes first.</li>
+<li><strong>Style:</strong> a <strong>Background</strong> color, <strong>Padding</strong>, <strong>Full width</strong>, and <strong>Columns as cards</strong>.</li>
+</ul>
+<p>To move a block to the next column, select it and use <strong>Move left</strong> or <strong>Move right</strong>.</p>
+<h2>Personalizing with merge tags</h2>
+<p>A merge tag is a placeholder that Send fills in for each recipient. <code>@@first_name@@</code> becomes &quot;Elena&quot; for Elena and &quot;Marcus&quot; for Marcus.</p>
+<p>Click <strong>@</strong> in the toolbar to see your organization&#39;s merge tags. They come from the fields on your constituent records, and the number next to each one is how many people have that field filled in. Click a tag to copy it, then paste it into any text, heading, button, or link.</p>
+<p><img src="/assets/img/howto/send_merge_tags.png" alt="The Merge Tags menu open from the @ button: @@birthday@@ (6), @@donor_type@@ (12), @@email@@ (12), @@first_name@@ (12), @@id@@ (12), @@last_gift_amount@@ (12), @@last_name@@ (12)"></p>
+<ul>
+<li>A low number means some people don&#39;t have that field, and they&#39;ll see a blank where the tag is. Check them in Preview before you send.</li>
+<li>Merge tags work in the subject line too.</li>
+<li>In a link, <code>?for=@@email@@</code> at the end of a report address gives each person their own <a href="/docs/distribution-and-engagement/personalized-links/">personalized link</a>.</li>
+</ul>
+<h2>Width</h2>
+<p>Most emails are 600 pixels wide, the width that suits the most inboxes. To change it, click <strong>Resize editor</strong> in the toolbar, drag the handles (anywhere from 400 to 1200 pixels), and click <strong>Confirm Size</strong>. Templates you save keep their width.</p>
+<h2>Drafts</h2>
+<p>Every email is a draft that saves itself a few seconds after you change something. A new one is called <strong>Untitled draft</strong> until you click its name in the toolbar and rename it.</p>
+<p>Drafts are shared with everyone in your organization. Open <strong>Drafts</strong> in the sidebar to switch between them or pick one up later.</p>
+<p><img src="/assets/img/howto/send_drafts_tab.png" alt="The Drafts tab: Compose new message, Search drafts, the filters All 4, Mine 3 and Not sent 2, the open draft Year-end impact update at the top, then Monthly donor welcome (Not sent, Test sent 1×) and 2026 Annual Report (Report, Not sent); under Sent from a draft, Spring Gala invitation (Sent to 342 · Dec 13, Test sent 2×) and Thank you from our team (Video, Sent to 58 · Dec 11)"></p>
+<ul>
+<li><strong>Find a draft:</strong> search by name, or filter by <strong>All</strong>, <strong>Mine</strong>, or <strong>Not sent</strong>.</li>
+<li><strong>Read the labels:</strong> <strong>Video</strong> and <strong>Report</strong> show where a draft started. <strong>Sent to 342 · Dec 13</strong> shows its last send, and <strong>Test sent 2×</strong> counts sends to three people or fewer. Sent drafts move down to <strong>Sent from a draft</strong>.</li>
+<li><strong>The ⋮ menu:</strong> <strong>Rename</strong>, <strong>Edit subject</strong>, <strong>Duplicate</strong>, and <strong>Delete</strong>. Deleting removes the draft for everyone in your organization.</li>
+</ul>
+<p>If a colleague saves the draft you have open, a banner tells you, and saving pauses so neither of you loses work. Click <strong>Load <em>their</em> version</strong> to switch to their copy, or <strong>Save mine as a copy</strong> to keep yours as a separate draft.</p>
+<h2>Previewing</h2>
+<p>Click <strong>Preview</strong> in the top bar to see the email at different screen sizes, from <strong>Widescreen</strong> down to <strong>Phone</strong>. Pick a constituent in the menu at the top right to see the email with their details filled in.</p>
+<p><img src="/assets/img/howto/send_builder_preview_phone.png" alt="The Preview window on Phone (375px), previewing as Elena Park: the subject and sender, then the email with the heading Elena, see the difference you&#39;ve made; Email Tips on the right"></p>
+<p>Every email also gets a footer with your mailing address and an <strong>Unsubscribe</strong> link, which Send adds when it sends. And Send includes a plain-text version of the email automatically, for inboxes that don&#39;t show designs.</p>
+<h2>Next: send it</h2>
+<p>When the email is ready, click <strong>Review &amp; send</strong>. Nothing goes out until you confirm on the last step. See <a href="/docs/distribution-and-engagement/sending-an-email/">Sending an email</a>.</p>
+<h2>Tips</h2>
+<ul>
+<li><strong>Keep the key message near the top.</strong> Many people only read what&#39;s on screen when they open an email, especially on a phone.</li>
+<li><strong>Don&#39;t send one big image.</strong> An email that&#39;s mostly images can land in spam, and nothing shows when images are off. Use real text for anything people need to read, and add alt text to every image.</li>
+<li><strong>Use one main button.</strong> A single clear call to action, like <strong>Give</strong> or <strong>Read the report</strong>, gets more clicks than several competing ones.</li>
+<li><strong>Check on a phone.</strong> Use <strong>Preview</strong> at <strong>Phone</strong> size, especially after building columns.</li>
+</ul>
+
+
+        <hr />
+
+        <p style="font-size:0.85rem; color:var(--text-faint);">Need help? <a href="https://storyraise.com/support">Contact our support team</a>.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="https://storyraise.com">storyraise.com</a>
+      <a href="https://storyraise.com/support">Support</a>
+      <a href="/docs/resources/security-and-data/">Security &amp; data</a>
+      <a href="/docs/resources/accessibility-conformance/">Accessibility</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://storyraise.com/privacy-policy">Privacy Policy</a>
+      <a href="https://storyraise.com/terms-conditions">Terms &amp; Conditions</a>
+    </div>
+    <div class="footer-meta">&copy; 2026 Storyraise Technology Inc.</div>
+  </footer>
+
+  <script src="/assets/theme.js"></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="91e0a59c" data-engine-v="676be165" defer></script>
+</body>
+</html>

@@ -164,7 +164,8 @@ const SECTIONS = [
     icon: 'send',
     order: [
       'sharing-reports', 'pdf-export', 'embedding-in-wordpress', 'personalized-links',
-      'proofing-personalized-reports', 'email-distribution', 'email-sending-limits',
+      'proofing-personalized-reports', 'email-distribution', 'building-an-email', 'sending-an-email',
+      'email-sending-limits',
       'sms-distribution', 'analytics-overview', 'tracking-engagement', 'analytics-exclusion',
       'understanding-report-metrics', 'likes-and-comments', 'acting-on-analytics', 'reporting-to-leadership',
       'analytics-for-older-reports', 'video-analytics',

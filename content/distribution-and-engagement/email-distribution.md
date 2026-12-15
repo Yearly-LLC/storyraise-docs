@@ -3,7 +3,7 @@ title: Email distribution
 section: Sharing & Analytics
 status: draft
 keywords: send, campaign, newsletter, blast, schedule, storyraise send, limit, emails left today
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-14
 ---
 
 # Email distribution
@@ -29,25 +29,10 @@ If your organization hasn't set up a sending address yet, the button reads **Set
 - **Set up your sending domain.** Send delivers from your organization's own verified domain. See [Setting up a custom sending domain](../account-and-settings/custom-sending-domain.md).
 - **Have a mailing address ready.** Every email carries your organization's postal address in its footer (a CAN-SPAM requirement), and Send won't send without one.
 
-## Composing a message
+## Building and sending
 
-1. Write or adjust your message in the editor.
-2. **Personalize with merge tags.** Use `@@field_name@@` anywhere in your subject or body — `@@first_name@@`, `@@last_name@@`, or any custom field from your constituent records. Each recipient sees their own values.
-3. **Link to your report.** When you start from a report, the personalized link is already in the draft. You can also paste a report link into the body yourself.
-4. When the message is ready, click **Review & send**.
-
-## Review & send: four steps
-
-**Review & send** opens a short flow. It doesn't send anything until the very end.
-
-1. **Preview** — see the message as each recipient will receive it. Step through recipients or search for a specific person, and switch device sizes. Every merge tag is shown resolved with that recipient's real data — the single best way to catch a missing field before it goes out.
-2. **Recipients** — pick who receives the message from your constituents. Narrow the list by your saved **Lists** or by tag, click a person to add them, and click again to remove them. **Add a recipient** creates a new constituent on the spot (merge tags beyond name and email will be blank for them).
-3. **Schedule** — send everyone **On send**, or create schedule groups with their own date and time and move recipients into them. **Schedule by date tag** spreads a send across a date field on your records, such as a birthday.
-4. **Send info** — confirm the **Subject**, **Display name**, and **Mailing address**. The **From email** is filled in from your verified sending domain.
-
-Click **Send**, review the summary under **Ready to send?**, and click **Send now**. Keep the tab open until the progress bar finishes.
-
-The summary also shows how many emails your organization has left — for example, **4,200 of 5,000 emails left today · 21,300 of 25,000 this month**. If a send won't fit, **Email** is turned off and the window explains why. See [Email sending limits](email-sending-limits.md).
+1. **Build the email** in the editor: start from a template or your report's draft, add text, photos and buttons, and personalize it with merge tags such as `@@first_name@@`. See [Building an email](building-an-email.md).
+2. **Click Review & send.** Four steps follow: **Preview** the email for each recipient, choose **Recipients**, optionally **Schedule** some of them for later, and confirm the **Send info**. Nothing goes out until you click **Send now**. See [Sending an email](sending-an-email.md).
 
 Please send only to constituents who have agreed to hear from you by email.
 
