@@ -317,9 +317,13 @@
 <p>Storyraise Send handles unsubscribes for you:</p>
 <ul>
 <li><strong>Every email includes an unsubscribe link.</strong> The footer of each message has <strong>Unsubscribe</strong> and <strong>Manage preferences</strong> links.</li>
+<li><strong>One-click unsubscribe in the inbox.</strong> Every email also carries a one-click unsubscribe header, so Gmail, Yahoo, and Apple Mail can show their own <strong>Unsubscribe</strong> button next to your From name. Gmail and Yahoo require this for bulk senders.</li>
 <li><strong>Unsubscribes are honored automatically.</strong> Once someone unsubscribes using those links, Storyraise doesn&#39;t email them from your organization again.</li>
 <li><strong>Bring your past opt-outs.</strong> If you sent from the same address with another tool, import that tool&#39;s unsubscribe list during setup or later from the Email page in Send. See <a href="/docs/account-and-settings/custom-sending-domain/">Custom sending domain</a>. Importing it is your organization&#39;s responsibility.</li>
 </ul>
+<h2>Bounces and spam reports</h2>
+<p>If an address hard-bounces, or a recipient marks your email as spam, Storyraise stops sending to that address. Later sends skip it automatically, so you don&#39;t need to remove it from your list yourself.</p>
+<p>If too many emails in one send bounce or are reported as spam, Storyraise pauses the send so your domain&#39;s reputation isn&#39;t damaged. See <a href="/docs/distribution-and-engagement/email-sending-limits/">Email sending limits</a>.</p>
 <h2>What the law requires</h2>
 <p>Not legal advice, but the requirements that catch nonprofits out most often:</p>
 <ul>
@@ -338,10 +342,10 @@
 <h2>Protecting deliverability</h2>
 <ul>
 <li><strong>Send to people who know you.</strong> The single biggest driver of deliverability is engagement. A clean list of engaged donors outperforms a large stale one.</li>
-<li><strong>Clean out hard bounces.</strong> Repeatedly mailing dead addresses damages your sending reputation.</li>
+<li><strong>Clean out hard bounces.</strong> Repeatedly mailing dead addresses damages your sending reputation. Storyraise skips addresses that bounced on an earlier Storyraise send, but it can&#39;t know which addresses bounced in a tool you used before. Clean those out before your first send.</li>
 <li><strong>Start with an address that already sends.</strong> Send uses an address your organization already sends from, because a brand-new address that suddenly sends 40,000 messages looks exactly like a compromised one. If you do start fresh, begin with smaller, engaged segments.</li>
 <li><strong>Test before the real send.</strong> See <a href="/docs/distribution-and-engagement/email-distribution/">Email distribution</a>.</li>
-<li><strong>Watch what happens after.</strong> Note that Storyraise does not currently provide email open and click tracking, so deliverability signals will come from your own domain monitoring rather than from Storyraise reporting.</li>
+<li><strong>Watch what happens after.</strong> Send&#39;s delivery report shows which emails were delivered and which weren&#39;t, and report and video analytics show how people engaged with what you sent. Storyraise doesn&#39;t track email opens or clicks, so for inbox placement, watch your own domain monitoring, such as Google Postmaster Tools.</li>
 </ul>
 <h2>Related</h2>
 <ul>
@@ -374,6 +378,6 @@
   </footer>
 
   <script src="/assets/theme.js"></script>
-  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="91e0a59c" data-engine-v="676be165" defer></script>
+  <script src="/assets/search-boot.js?v=676be165" data-controller="/assets/search.js" data-eager="false" data-index-v="c8f8b3eb" data-engine-v="676be165" defer></script>
 </body>
 </html>
